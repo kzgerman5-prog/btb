@@ -92,6 +92,42 @@
       update();
     }
 
+    // Body-fat calculator (US Navy method, Body page)
+    var bf = document.getElementById("bf-calc");
+    if (bf) {
+      var g = function (id) { return document.getElementById(id); };
+      var num = function (id) { return parseFloat(g(id).value); };
+      var setAll = function (v) { ["r-bf", "r-lbm", "r-ffmi", "r-whr", "r-whtr"].forEach(function (id) { g(id).textContent = v; }); };
+      var bfUpdate = function () {
+        var male = g("b-sex").value === "m";
+        var h = num("b-height"), w = num("b-weight"), neck = num("b-neck"), waist = num("b-waist"), hip = num("b-hip");
+        if (!(h > 0 && w > 0 && neck > 0 && waist > 0 && hip > 0)) { setAll("–"); return; }
+        var pct;
+        if (male) {
+          if (waist - neck <= 0) { setAll("–"); return; }
+          pct = 495 / (1.0324 - 0.19077 * Math.log10(waist - neck) + 0.15456 * Math.log10(h)) - 450;
+        } else {
+          if (waist + hip - neck <= 0) { setAll("–"); return; }
+          pct = 495 / (1.29579 - 0.35004 * Math.log10(waist + hip - neck) + 0.22100 * Math.log10(h)) - 450;
+        }
+        pct = Math.max(2, Math.min(60, pct));
+        var lbm = w * (1 - pct / 100);
+        var m = h / 100;
+        var whr = waist / hip, whtr = waist / h;
+        g("r-bf").textContent = pct.toFixed(1) + "%";
+        g("r-lbm").textContent = lbm.toFixed(1);
+        g("r-ffmi").textContent = (lbm / (m * m)).toFixed(1);
+        g("r-whr").textContent = whr.toFixed(2);
+        g("r-whtr").textContent = whtr.toFixed(2);
+        var whrLimit = male ? 0.90 : 0.85;
+        g("r-whr-l").textContent = "Waist-to-hip " + (whr > whrLimit ? "· high" : "· healthy");
+        g("r-whtr-l").textContent = "Waist-to-height " + (whtr >= 0.5 ? "· high" : "· healthy");
+      };
+      bf.addEventListener("input", bfUpdate);
+      bf.addEventListener("change", bfUpdate);
+      bfUpdate();
+    }
+
     // Footer year
     var y = document.querySelector("[data-year]");
     if (y) y.textContent = new Date().getFullYear();
