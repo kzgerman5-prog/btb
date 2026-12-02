@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTB — Option A: Dark &amp; bold</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{--bg:#0b0a08;--s1:#141210;--s2:#1c1915;--ink:#f4eee3;--mut:#a9a091;--line:#2b2720;--acc:#f2a40c;--acc-ink:#0b0a08;--ok:#8fc27a;--adv:#ef6a43;
+--d:"Big Shoulders Display",Impact,sans-serif;--b:"Inter",system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace;--max:1200px;--g:clamp(16px,4vw,40px)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--b);overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--g)}
+.tag{font:500 .72rem/1 var(--m);letter-spacing:.14em;text-transform:uppercase}
+.ico{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* nav */
+header{position:absolute;top:0;left:0;right:0;z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{font:900 1.9rem/1 var(--d);text-decoration:none}.logo b{color:var(--acc)}
+nav{display:flex;gap:6px}nav a{font:500 .78rem/1 var(--m);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:10px 12px;border-radius:999px;color:#e9e2d4;background:rgba(0,0,0,.25);backdrop-filter:blur(6px)}
+nav a:hover{background:var(--acc);color:var(--acc-ink)}
+@media(max-width:700px){nav{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:min(92vh,820px);display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 25%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,10,8,.95) 0%,rgba(11,10,8,.7) 45%,rgba(11,10,8,.1) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 35%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:72px;width:100%}
+.hero h1{font:900 clamp(3.4rem,10vw,8.5rem)/.86 var(--d);text-transform:uppercase;margin:16px 0 22px;max-width:9ch}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{font-size:clamp(1.05rem,2vw,1.25rem);max-width:44ch;color:#e6dfd2;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 .95rem/1 var(--b);padding:16px 22px;border-radius:999px;text-decoration:none;background:var(--acc);color:var(--acc-ink)}
+.btn.ghost{background:rgba(255,255,255,.08);color:var(--ink);border:1px solid rgba(255,255,255,.2)}
+.credit{position:absolute;right:12px;bottom:10px;z-index:3;font:500 .62rem var(--m);color:rgba(255,255,255,.55)}
+
+/* quick start */
+.qs{margin-top:-28px;position:relative;z-index:4}
+.qs-card{background:var(--s1);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;grid-template-columns:260px 1fr;gap:28px}
+.qs-card h2{font:800 2.2rem/1 var(--d);text-transform:uppercase;margin:8px 0 10px}
+.qs-card p{color:var(--mut);margin:0;font-size:.95rem}
+.qs-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.qs-list li{background:var(--s2);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.qs-list .n{font:900 1.6rem/1 var(--d);color:var(--acc)}
+.qs-list b{font-weight:600;font-size:.98rem;line-height:1.3}
+.qs-list span{font-size:.85rem;color:var(--mut);line-height:1.4}
+@media(max-width:1000px){.qs-card{grid-template-columns:1fr}.qs-list{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.qs-list{grid-template-columns:1fr}}
+
+/* section */
+section{padding:clamp(64px,9vw,110px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.sec-head h2{font:900 clamp(2.4rem,5.5vw,4rem)/.95 var(--d);text-transform:uppercase;margin:10px 0 0}
+.sec-head p{color:var(--mut);max-width:44ch;margin:0}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pillar{position:relative;border-radius:18px;overflow:hidden;min-height:470px;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;isolation:isolate;border:1px solid var(--line)}
+.pillar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+.pillar::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(11,10,8,.97) 30%,rgba(11,10,8,.35) 70%,rgba(11,10,8,.1))}
+.pillar:hover img{transform:scale(1.05)}
+.pillar .in{padding:22px}
+.pillar .top{display:flex;align-items:center;gap:10px;margin-bottom:10px;color:var(--acc)}
+.pillar h3{font:900 2.6rem/.9 var(--d);text-transform:uppercase;margin:0 0 10px}
+.pillar p{font-size:.93rem;color:#d9d1c3;margin:0 0 14px;line-height:1.5}
+.lv{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font:500 .66rem/1 var(--m);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:999px;border:1px solid}
+.chip.beg{color:var(--ok);border-color:rgba(143,194,122,.45)}.chip.adv{color:var(--adv);border-color:rgba(239,106,67,.45)}
+.pillar .go{margin-top:16px;font:600 .9rem var(--b);color:var(--acc)}
+@media(max-width:1000px){.pillars{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.pillars{grid-template-columns:1fr}.pillar{min-height:380px}}
+
+/* level explainer */
+.levels{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.level{border-radius:18px;padding:28px;background:var(--s1);border:1px solid var(--line)}
+.level .tag{display:inline-flex;gap:8px;align-items:center;padding:7px 11px;border-radius:999px}
+.level.b .tag{background:rgba(143,194,122,.12);color:var(--ok)}.level.a .tag{background:rgba(239,106,67,.12);color:var(--adv)}
+.level h3{font:800 2rem/1 var(--d);text-transform:uppercase;margin:16px 0 10px}
+.level ul{margin:0;padding-left:18px;color:#d9d1c3}.level li{margin-bottom:6px}
+@media(max-width:760px){.levels{grid-template-columns:1fr}}
+
+/* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.person{border-radius:18px;padding:30px;background:var(--s1);border:1px solid var(--line);position:relative;overflow:hidden}
+.person .big{position:absolute;right:-10px;top:-30px;font:900 9rem/1 var(--d);color:transparent;-webkit-text-stroke:1px var(--line)}
+.person h3{font:900 2.6rem/.9 var(--d);text-transform:uppercase;margin:12px 0 4px;position:relative}
+.person .arc{font:500 .78rem var(--m);color:var(--acc);margin-bottom:14px;position:relative}
+.person p{color:#d9d1c3;margin:0 0 10px;position:relative}
+@media(max-width:760px){.story{grid-template-columns:1fr}}
+
+.open{display:flex;gap:16px;align-items:flex-start;background:linear-gradient(90deg,rgba(242,164,12,.12),transparent);border-left:3px solid var(--acc);border-radius:12px;padding:20px 22px;margin-top:22px}
+.open p{margin:0;color:#e6dfd2}
+
+footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--mut);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.banner{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:20;background:var(--acc);color:var(--acc-ink);font:600 .8rem var(--b);padding:10px 16px;border-radius:999px;box-shadow:0 8px 30px rgba(0,0,0,.4);white-space:nowrap}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V4.5A2.5 2.5 0 0 0 9 4z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/><path d="M12 8h2M12 13h3"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+  <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-egg" viewBox="0 0 24 24"><path d="M12 3c3.5 0 7 6 7 10.5A7 7 0 0 1 5 13.5C5 9 8.5 3 12 3z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+</svg>
+
+<header><div class="wrap"><a class="logo" href="#">BT<b>B</b></a><nav><a href="#">Brain</a><a href="#">Behaviour</a><a href="#">Looks</a><a href="#">Body</a></nav></div></header>
+
+<div class="hero">
+  <img src="https://images.unsplash.com/photo-1606572519922-a4517c7c398c?w=1800&q=75&auto=format&fit=crop" alt="Bearded man after training, lit from the side">
+  <div class="wrap">
+    <span class="tag" style="color:var(--acc)">Becoming the Best</span>
+    <h1>Nothing about you is <em>fixed.</em></h1>
+    <p>Rebuild your brain, behaviour, looks and body, one rep at a time. Primarily focused on brown people, open to everyone.</p>
+    <div class="btns"><a class="btn" href="#start">Start your first week <svg class="ico"><use href="#i-arrow"/></svg></a><a class="btn ghost" href="#pillars">See the 4 pillars</a></div>
+  </div>
+  <span class="credit">Photo: Ashish Sangai / Unsplash</span>
+</div>
+
+<div class="wrap qs" id="start">
+  <div class="qs-card">
+    <div>
+      <span class="tag" style="color:var(--ok)">Quick start &middot; Beginner</span>
+      <h2>Your first week</h2>
+      <p>New here? Ignore everything else and do just these five things for 7 days.</p>
+    </div>
+    <ol class="qs-list">
+      <li><svg class="ico" style="color:var(--acc)"><use href="#i-moon"/></svg><b>Sleep 8 hours</b><span>Same bedtime and wake time, every day.</span></li>
+      <li><svg class="ico" style="color:var(--acc)"><use href="#i-dumbbell"/></svg><b>Lift 3 times</b><span>The beginner full-body plan. 45 minutes.</span></li>
+      <li><svg class="ico" style="color:var(--acc)"><use href="#i-egg"/></svg><b>Hit your protein</b><span>About 1.6 g per kg. Paneer, eggs, chicken, dal.</span></li>
+      <li><svg class="ico" style="color:var(--acc)"><use href="#i-sun"/></svg><b>Sunscreen daily</b><span>SPF 30+, every morning. Even indoors.</span></li>
+      <li><svg class="ico" style="color:var(--acc)"><use href="#i-check"/></svg><b>Check in nightly</b><span>Write 3 things you got done. 2 minutes.</span></li>
+    </ol>
+  </div>
+</div>
+
+<section id="pillars">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="tag" style="color:var(--acc)">The four pillars</span><h2>Pick one.<br>Then do all four.</h2></div>
+      <p>Each pillar starts with a beginner path. Advanced sections are clearly marked, so you only go deeper when you're ready.</p>
+    </div>
+    <div class="pillars">
+      <a class="pillar" href="#"><img src="https://images.unsplash.com/photo-1637589308599-3478cc55510d?w=800&q=70&auto=format&fit=crop" alt="Young man studying at a laptop"><div class="in"><div class="top"><svg class="ico"><use href="#i-brain"/></svg><span class="tag">01</span></div><h3>Brain</h3><p>Train memory and focus. Study and think like a top student.</p><div class="lv"><span class="chip beg">Beginner &middot; 4</span><span class="chip adv">Advanced &middot; 5</span></div><div class="go">Open Brain &rarr;</div></div></a>
+      <a class="pillar" href="#"><img src="https://images.unsplash.com/photo-1724225618359-a1d2763326f9?w=800&q=70&auto=format&fit=crop" alt="Close-up of a determined young man"><div class="in"><div class="top"><svg class="ico"><use href="#i-target"/></svg><span class="tag">02</span></div><h3>Behaviour</h3><p>Self-control, discipline, speaking and the Grind Check-in.</p><div class="lv"><span class="chip beg">Beginner &middot; 5</span><span class="chip adv">Advanced &middot; 4</span></div><div class="go">Open Behaviour &rarr;</div></div></a>
+      <a class="pillar" href="#"><img src="https://images.unsplash.com/photo-1590322739578-fb3d9ff41465?w=800&q=70&auto=format&fit=crop" alt="Man applying a face mask"><div class="in"><div class="top"><svg class="ico"><use href="#i-spark"/></svg><span class="tag">03</span></div><h3>Looks</h3><p>Skin, hair, beard, posture, style and makeup for brown features.</p><div class="lv"><span class="chip beg">Beginner &middot; 6</span><span class="chip adv">Advanced &middot; 5</span></div><div class="go">Open Looks &rarr;</div></div></a>
+      <a class="pillar" href="#"><img src="https://images.unsplash.com/photo-1707900285737-09a42c837118?w=800&q=70&auto=format&fit=crop" alt="Man resting on a gym bench"><div class="in"><div class="top"><svg class="ico"><use href="#i-dumbbell"/></svg><span class="tag">04</span></div><h3>Body</h3><p>Sleep, training, desi protein, calories and body-fat tools.</p><div class="lv"><span class="chip beg">Beginner &middot; 6</span><span class="chip adv">Advanced &middot; 5</span></div><div class="go">Open Body &rarr;</div></div></a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="tag" style="color:var(--acc)">How the site works</span><h2>Two levels</h2></div></div>
+    <div class="levels">
+      <div class="level b"><span class="tag"><svg class="ico" style="width:16px;height:16px"><use href="#i-check"/></svg>Beginner</span><h3>Start here</h3><ul><li>The few habits that do 80% of the work</li><li>Plain language, no jargon</li><li>Simple routines with exact times and amounts</li></ul></div>
+      <div class="level a"><span class="tag"><svg class="ico" style="width:16px;height:16px"><use href="#i-cards"/></svg>Advanced</span><h3>When you're ready</h3><ul><li>Research, studies and the reasons why</li><li>Protocols like the beard routine and calipers</li><li>Extra supplements, clinic treatments, deeper training</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="tag" style="color:var(--acc)">The manifesto</span><h2>Two men who rebuilt themselves</h2></div></div>
+    <div class="story">
+      <div class="person"><span class="big">BC</span><span class="tag" style="color:var(--mut)">Athens, 4th century BC</span><h3>Demosthenes</h3><div class="arc">Stammerer &rarr; greatest orator of Athens</div><p>Mocked as a boy for his speech. He trained with pebbles in his mouth, spoke over the roar of the sea, and shaved half his head so he'd stay in and practise.</p></div>
+      <div class="person"><span class="big">22</span><span class="tag" style="color:var(--mut)">Sydney, 2000s</span><h3>Zyzz</h3><div class="arc">Skinny kid &rarr; face of a generation</div><p>Aziz Shavershian rebuilt his body and confidence from scratch, and showed millions they could too. He died in 2011, at 22. <strong>We're all gonna make it.</strong></p></div>
+    </div>
+    <div class="open"><svg class="ico" style="color:var(--acc)"><use href="#i-globe"/></svg><p><strong>Open to everyone.</strong> BTB is primarily focused on brown people, because most advice ignores brown skin and South Asian health. But the science works for every body, whatever your background.</p></div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>BTB &middot; Becoming the Best &middot; A GZ Media project</span><span>Photos from Unsplash</span></div></footer>
+<div class="banner">Option A &middot; Dark &amp; bold</div>
+</body>
+</html>
