@@ -44,6 +44,68 @@
       apply(store.get("btb-level") === "beginner" ? "beginner" : "all");
     }
 
+    // Money: three tracks, tap or swipe to switch, remembered per visitor
+    var tracks = document.querySelector("[data-tracks]");
+    if (tracks) {
+      var tabs = Array.prototype.slice.call(tracks.querySelectorAll('[role="tab"]'));
+      var panels = Array.prototype.slice.call(tracks.querySelectorAll('[role="tabpanel"]'));
+      var order = tabs.map(function (t) { return t.dataset.track; });
+      var current = order[0];
+      var show = function (name, dir, focus) {
+        if (order.indexOf(name) === -1) name = order[0];
+        tabs.forEach(function (t) {
+          var on = t.dataset.track === name;
+          t.setAttribute("aria-selected", on ? "true" : "false");
+          t.tabIndex = on ? 0 : -1;
+          if (on && focus) t.focus();
+        });
+        panels.forEach(function (p) {
+          var on = p.dataset.track === name;
+          p.hidden = !on;
+          p.classList.remove("enter-left", "enter-right");
+          if (on && dir) { void p.offsetWidth; p.classList.add(dir > 0 ? "enter-right" : "enter-left"); }
+        });
+        current = name;
+        store.set("btb-track", name);
+      };
+      var step = function (d, focus) {
+        var i = order.indexOf(current) + d;
+        if (i < 0 || i >= order.length) return;
+        show(order[i], d, focus);
+      };
+      tabs.forEach(function (t) {
+        t.addEventListener("click", function () {
+          var d = order.indexOf(t.dataset.track) - order.indexOf(current);
+          show(t.dataset.track, d);
+        });
+        t.addEventListener("keydown", function (e) {
+          if (e.key === "ArrowRight") { e.preventDefault(); step(1, true); }
+          if (e.key === "ArrowLeft") { e.preventDefault(); step(-1, true); }
+        });
+      });
+      var sx = 0, sy = 0, tracking = false;
+      panels.forEach(function (p) {
+        p.addEventListener("touchstart", function (e) { var t = e.touches[0]; sx = t.clientX; sy = t.clientY; tracking = true; }, { passive: true });
+        p.addEventListener("touchend", function (e) {
+          if (!tracking) return; tracking = false;
+          var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+          if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+            step(dx < 0 ? 1 : -1);
+            tracks.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        }, { passive: true });
+      });
+      show(store.get("btb-track") || order[0], 0);
+    }
+
+    // Nav dropdown: tap to open on touch screens
+    document.querySelectorAll(".nav-group > a").forEach(function (a) {
+      a.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowDown") { e.preventDefault(); a.parentElement.classList.add("open"); var f = a.parentElement.querySelector(".nav-drop a"); if (f) f.focus(); }
+        if (e.key === "Escape") a.parentElement.classList.remove("open");
+      });
+    });
+
     // Copy buttons
     document.querySelectorAll(".copy-btn").forEach(function (btn) {
       btn.addEventListener("click", function () {
