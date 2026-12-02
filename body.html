@@ -47,6 +47,8 @@
       <li><a href="#sleep">1. Sleep</a></li>
       <li><a href="#training">2. Exercise</a></li>
       <li><a href="#food">3. Diet</a></li>
+      <li><a href="#calories">Calories &amp; fat loss</a></li>
+      <li><a href="#diets">Choosing a diet</a></li>
       <li><a href="#water">4. Hydration</a></li>
       <li><a href="#supplements">5. Supplements</a></li>
       <li><a href="#meditation">6. Meditation</a></li>
@@ -93,6 +95,11 @@
         <div class="routine-row"><div>Progress</div><div>When you hit 12 reps on every set with good form, add weight next time.</div></div>
       </div>
       <p>Cardio can be running, cycling, swimming, sport, or brisk walking uphill: 20&ndash;40 minutes at a pace where talking is hard but possible. Learn exercise form from a coach or good videos before going heavy.</p>
+      <h4>Ready for more than the beginner plan?</h4>
+      <div class="tools">
+        <a class="tool" href="https://liftvault.com/" target="_blank" rel="noopener"><span class="t-name">Lift Vault</span><span class="t-what">Hundreds of free programs and spreadsheets for bodybuilding, powerlifting, general strength and running.</span><span class="t-link">liftvault.com</span></a>
+        <a class="tool" href="https://strengthlevel.com/one-rep-max-calculator" target="_blank" rel="noopener"><span class="t-name">1RM calculator</span><span class="t-what">Work out your one-rep max from any set, so you can follow percentage-based programs.</span><span class="t-link">strengthlevel.com</span></a>
+      </div>
     </section>
 
     <section id="food">
@@ -120,6 +127,94 @@
           </tbody>
         </table>
       </div>
+    </section>
+
+    <section id="calories">
+      <h2>Calories &amp; fat loss</h2>
+      <p>Whether you gain or lose weight comes down to <strong>energy balance</strong>, often called "calories in, calories out". Picture a scale: food on one side, the energy you burn on the other.</p>
+      <h4>What you burn in a day (TDEE)</h4>
+      <ul>
+        <li><strong>BMR</strong>, basal metabolic rate: what your organs burn just keeping you alive. The biggest part.</li>
+        <li><strong>NEAT</strong>, non-exercise activity: fidgeting, talking with your hands, walking around the house, chores. It varies hugely between people.</li>
+        <li><strong>EAT</strong>, exercise activity: training, brisk walks, cardio, sport.</li>
+        <li><strong>TEF</strong>, thermic effect of food: the energy spent digesting what you eat. Protein costs the most to digest.</li>
+      </ul>
+      <p>Eat the same as your TDEE and you're at <strong>maintenance</strong>. Eat less and you're in a <strong>deficit</strong> (you lose weight). Eat more and you're in a <strong>surplus</strong> (you gain). How fast depends on how far the scale tips.</p>
+
+      <div class="calc" id="tdee-calc">
+        <div class="routine-head"><h4>Maintenance calculator</h4><span>Mifflin-St Jeor formula</span></div>
+        <div class="calc-grid">
+          <label>Sex
+            <select id="c-sex"><option value="m">Male</option><option value="f">Female</option></select>
+          </label>
+          <label>Age (years)
+            <input id="c-age" type="number" inputmode="numeric" min="13" max="90" value="22">
+          </label>
+          <label>Weight (kg)
+            <input id="c-weight" type="number" inputmode="decimal" min="30" max="250" value="70">
+          </label>
+          <label>Height (cm)
+            <input id="c-height" type="number" inputmode="decimal" min="120" max="230" value="172">
+          </label>
+          <label class="wide">Activity
+            <select id="c-act">
+              <option value="1.2">Little to no exercise</option>
+              <option value="1.375">Light: exercise 1&ndash;3 times a week</option>
+              <option value="1.55" selected>Moderate: exercise 3&ndash;5 times a week</option>
+              <option value="1.725">Very active: hard exercise or sport most days</option>
+              <option value="1.9">Extra: physical job or training twice a day</option>
+            </select>
+          </label>
+        </div>
+        <div class="calc-out" aria-live="polite">
+          <div><b id="o-bmr">&ndash;</b><span>BMR (kcal/day)</span></div>
+          <div class="hl"><b id="o-tdee">&ndash;</b><span>Maintenance (kcal/day)</span></div>
+          <div><b id="o-cut">&ndash;</b><span>Fat loss, &minus;500 kcal</span></div>
+          <div><b id="o-bulk">&ndash;</b><span>Lean bulk, +250 kcal</span></div>
+          <div><b id="o-protein">&ndash;</b><span>Protein target (g/day)</span></div>
+        </div>
+      </div>
+      <h4>How to find your real maintenance</h4>
+      <ol>
+        <li>Eat at the calculator's number for <strong>5&ndash;10 days</strong> and weigh yourself every morning.</li>
+        <li>Look at the weekly average, not single days. Water, salt and carbs make daily weight jump around.</li>
+        <li>If it's going up, drop <strong>100 kcal</strong> and wait a week. Repeat until your weight holds steady. That's your true maintenance.</li>
+        <li>Then decide: cut, bulk or maintain, depending on your goal and body fat.</li>
+      </ol>
+      <p>A deficit of about 500 kcal a day usually means losing around 0.5 kg (about 1 lb) a week. Expect a quick drop in the first week from water, then a slower, steadier trend.</p>
+      <div class="callout">
+        <span class="tag">Why muscle matters even more for us</span>
+        <p>Muscle isn't just vanity. It acts as a "metabolic sink": it soaks up glucose and fat from your blood and burns them. Resistance training adds insulin receptors to muscle, and months of lifting have been shown to substantially improve insulin sensitivity, even in people with obesity. Building muscle is also linked to lower death rates from heart disease, cancer and respiratory disease, and lower Alzheimer's risk. With South Asians' higher risk of insulin resistance and diabetes (see <a href="#brown">below</a>), lifting is one of the best health habits you can have.</p>
+      </div>
+    </section>
+
+    <section id="diets">
+      <h2>Choosing a diet</h2>
+      <p>Every diet that works does it the same way: it puts you in a deficit. The best diet is the one you can stick to. Here's how the popular ones compare.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Diet</th><th>Upsides</th><th>Downsides</th></tr></thead>
+          <tbody>
+            <tr><td>Flexible dieting ("if it fits your macros")</td><td>Set calories and protein, mostly whole foods, but no food is banned. Works with any style of eating and is very sustainable. Think of it as a budget.</td><td>Needs tracking and self-control. People slip when meals aren't planned.</td></tr>
+            <tr><td>Mediterranean</td><td>Vegetables, fruit, whole grains, legumes, nuts, olive oil, fish, poultry, eggs and some dairy. The strongest evidence of any diet for preventing heart disease, plus better insulin sensitivity and lower cancer risk.</td><td>Costs more and is less flexible. Needs adapting for vegetarians.</td></tr>
+            <tr><td>Plant-based (vegan, vegetarian, pescatarian)</td><td>Lower risk of heart disease, some cancers and early death.</td><td>Easy to fall short on protein, iron and B12. Plant protein is less digestible, so you need more of it. One large study found slightly higher haemorrhagic stroke risk in vegetarians. Many vegan products are ultra-processed.</td></tr>
+            <tr><td>Low-carb / keto</td><td>Fast early weight loss (mostly water, and people tend to eat less). Lower triglycerides and fasting insulin. Less calorie tracking.</td><td>No extra fat loss long term. Can raise LDL cholesterol, especially with lots of saturated fat. Can feed an unhealthy fear of carbs and sugar.</td></tr>
+            <tr><td>Carnivore</td><td>Easy to follow, very filling, lots of high-quality protein.</td><td>Zero fibre, which is linked to higher heart disease, cancer and mortality risk, plus gut problems.</td></tr>
+            <tr><td>Intermittent fasting (16:8, one meal a day)</td><td>Simple, no foods banned, easy to stick to. People naturally eat less. Can improve insulin and blood lipids.</td><td>Hard to eat enough protein in a short window, so you can lose muscle. Can feed unhealthy eating patterns.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h4>Calories matter more than "bad foods"</h4>
+      <ul>
+        <li>In a 1997 study by Surwit and colleagues, two groups ate the same calories, one with 100 g of sugar a day and one with under 10 g. Both lost the same weight, with the same drop in blood pressure and almost identical blood markers.</li>
+        <li>In 2010, nutrition professor Mark Haub ate about 1,800 kcal a day, mostly from convenience-store snacks, for 10 weeks. He lost about 12 kg (27 lb) and his cholesterol improved.</li>
+      </ul>
+      <p>That doesn't make junk food healthy. It means it's usually <em>how much</em> you eat, not one specific food, that decides your weight. Eat mostly whole foods for health, and keep the treats inside your calorie budget.</p>
+      <div class="callout">
+        <span class="tag">For vegetarians</span>
+        <p>Plenty of South Asians are vegetarian, and you can build an excellent physique on it. Hit your protein target with dairy, paneer, curd, soy, dal and whey, combine different protein sources across the day, and test for B12 and iron regularly.</p>
+      </div>
+      <p class="muted" style="font-size:.95rem">Calorie, diet and muscle sections adapted from the education posts of the Sets N Reps fitness community.</p>
     </section>
 
     <section id="water">
