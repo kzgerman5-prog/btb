@@ -1,11 +1,10 @@
 // BTB — shared behaviour for every page
 (function () {
-  // Theme: remember the visitor's choice if storage is available
   var root = document.documentElement;
-  try {
-    var saved = localStorage.getItem("btb-theme");
-    if (saved === "light" || saved === "dark") root.setAttribute("data-theme", saved);
-  } catch (e) {}
+  var store = {
+    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
 
   document.addEventListener("DOMContentLoaded", function () {
     // Mobile nav
@@ -19,31 +18,41 @@
       });
     }
 
-    // Theme toggle
-    var themeBtn = document.querySelector(".theme-btn");
+    // Look toggle: dark (bold) <-> light (magazine)
+    var themeBtn = document.querySelector(".theme-toggle");
     if (themeBtn) {
       themeBtn.addEventListener("click", function () {
-        var current = root.getAttribute("data-theme");
-        if (!current) current = "dark";
-        var next = current === "light" ? "dark" : "light";
+        var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
         root.setAttribute("data-theme", next);
-        try { localStorage.setItem("btb-theme", next); } catch (e) {}
+        store.set("btb-look", next);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", next === "light" ? "#f7f2ea" : "#0b0a08");
       });
+    }
+
+    // Beginner / everything filter on pillar pages
+    var seg = document.querySelector("[data-level-filter]");
+    if (seg) {
+      var buttons = seg.querySelectorAll("button");
+      var apply = function (mode) {
+        document.body.classList.toggle("only-beginner", mode === "beginner");
+        buttons.forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.mode === mode ? "true" : "false"); });
+      };
+      buttons.forEach(function (b) {
+        b.addEventListener("click", function () { apply(b.dataset.mode); store.set("btb-level", b.dataset.mode); });
+      });
+      apply(store.get("btb-level") === "beginner" ? "beginner" : "all");
     }
 
     // Copy buttons
     document.querySelectorAll(".copy-btn").forEach(function (btn) {
       btn.addEventListener("click", function () {
         var target = btn.parentElement.querySelector(".copy-target");
-        if (!target) return;
-        var text = target.innerText.trim();
-        var done = function () {
+        if (!target || !navigator.clipboard) return;
+        navigator.clipboard.writeText(target.innerText.trim()).then(function () {
           btn.textContent = "Copied";
           setTimeout(function () { btn.textContent = "Copy"; }, 1600);
-        };
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(done, function () {});
-        }
+        }, function () {});
       });
     });
 
@@ -119,13 +128,55 @@
         g("r-ffmi").textContent = (lbm / (m * m)).toFixed(1);
         g("r-whr").textContent = whr.toFixed(2);
         g("r-whtr").textContent = whtr.toFixed(2);
-        var whrLimit = male ? 0.90 : 0.85;
-        g("r-whr-l").textContent = "Waist-to-hip " + (whr > whrLimit ? "· high" : "· healthy");
+        g("r-whr-l").textContent = "Waist-to-hip " + (whr > (male ? 0.90 : 0.85) ? "· high" : "· healthy");
         g("r-whtr-l").textContent = "Waist-to-height " + (whtr >= 0.5 ? "· high" : "· healthy");
       };
       bf.addEventListener("input", bfUpdate);
       bf.addEventListener("change", bfUpdate);
       bfUpdate();
+    }
+
+    // Protocol library: search + area filter
+    var lib = document.querySelector(".lib");
+    if (lib) {
+      var input = document.querySelector(".lib-search");
+      var areaBtns = document.querySelectorAll(".lib-filters button");
+      var countEl = document.querySelector(".lib-count");
+      var empty = document.querySelector(".lib-empty");
+      var groups = Array.prototype.slice.call(lib.querySelectorAll(".lib-group"));
+      var area = "all";
+      var run = function () {
+        var q = (input.value || "").trim().toLowerCase();
+        var shown = 0;
+        groups.forEach(function (gr) {
+          var inArea = area === "all" || gr.dataset.area === area;
+          var groupShown = 0;
+          gr.querySelectorAll(".lib-list").forEach(function (ul) {
+            var listShown = 0;
+            ul.querySelectorAll("li").forEach(function (li) {
+              var ok = inArea && (!q || li.textContent.toLowerCase().indexOf(q) !== -1);
+              li.hidden = !ok;
+              if (ok) listShown++;
+            });
+            ul.hidden = listShown === 0;
+            var sub = ul.previousElementSibling;
+            if (sub && sub.classList.contains("lib-sub")) sub.hidden = listShown === 0;
+            groupShown += listShown;
+          });
+          gr.hidden = groupShown === 0;
+          shown += groupShown;
+        });
+        countEl.textContent = shown === 700 ? "Showing all 700 methods" : "Showing " + shown + " of 700 methods";
+        empty.hidden = shown !== 0;
+      };
+      input.addEventListener("input", run);
+      areaBtns.forEach(function (b) {
+        b.addEventListener("click", function () {
+          area = b.dataset.area;
+          areaBtns.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+          run();
+        });
+      });
     }
 
     // Footer year

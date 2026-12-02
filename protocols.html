@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protocol library — BTB</title>
+<meta name="description" content="All 700 methods from our self-improvement research compilation, in plain English. Search or filter by area.">
+<meta property="og:title" content="Protocol library — BTB">
+<meta property="og:description" content="All 700 methods from our self-improvement research compilation, in plain English. Search or filter by area.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://becomingthebest.vercel.app/og.png">
+<meta property="og:url" content="https://becomingthebest.vercel.app/protocols">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://becomingthebest.vercel.app/og.png">
+<link rel="canonical" href="https://becomingthebest.vercel.app/protocols">
+<meta name="theme-color" content="#0b0a08">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2a40c'/%3E%3Ctext x='32' y='47' font-family='Impact,Arial Black,sans-serif' font-size='40' font-weight='900' text-anchor='middle' fill='%230d0c0a'%3EB%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem("btb-look");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script src="/main.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V4.5A2.5 2.5 0 0 0 9 4z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/><path d="M12 8h2M12 13h3"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+  <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-egg" viewBox="0 0 24 24"><path d="M12 3c3.5 0 7 6 7 10.5A7 7 0 0 1 5 13.5C5 9 8.5 3 12 3z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 1 2-2h13v2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/><path d="M3 3l18 18"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.5 7-12 7-12z"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-3a2 2 0 0 0-4 0"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v7M8 22l4-7 4 7M7 11h10"/></symbol>
+  <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8 3l4 3 4-3 5 4-3 4-2-1v11H8V10l-2 1-3-4z"/></symbol>
+  <symbol id="i-steps" viewBox="0 0 24 24"><path d="M4 16c0-3 1-6 3-6s2 3 2 5-1 4-3 4-2-1-2-3zM15 9c0-3 1-6 3-6s2 3 2 5-1 4-3 4-2-1-2-3z"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h1M12 12h1M16 12h0M8 16h1M12 16h1M16 16h0"/></symbol>
+</svg>
+<a class="sr-skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="BTB home"><span class="mark">BT<b>B</b></span><span class="sub">Becoming the Best</span></a>
+    <nav class="nav" id="site-nav" aria-label="Pillars">
+      <a href="/brain">Brain</a>
+      <a href="/behaviour">Behaviour</a>
+      <a href="/looks">Looks</a>
+      <a href="/body">Body</a>
+      <a href="/blog">Blog</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch between dark and light look">
+      <span class="when-dark"><svg class="ico"><use href="#i-sun"/></svg><span class="label">Light look</span></span>
+      <span class="when-light"><svg class="ico"><use href="#i-moon"/></svg><span class="label">Dark look</span></span>
+    </button>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  </div>
+</header>
+<main id="main">
+<section class="blog-head">
+  <div class="wrap">
+    <span class="eyebrow">Protocol library</span>
+    <h1>700 methods, <em>one page.</em></h1>
+    <p class="lead">Every method from our research compilation across seven areas, rewritten in plain English. Search for anything, or filter by area. Red-edged items have a note: the evidence is weak, or we've corrected the original.</p>
+  </div>
+</section>
+<div class="lib-tools">
+  <div class="wrap">
+    <input class="lib-search" type="search" placeholder="Search 700 methods: try &quot;sunscreen&quot;, &quot;protein&quot;, &quot;beard&quot;, &quot;exam&quot;" aria-label="Search methods">
+    <div class="lib-filters" role="group" aria-label="Filter by area"><button type="button" data-area="all" aria-pressed="true">All</button><button type="button" data-area="looks" aria-pressed="false">Looks &amp; grooming</button><button type="button" data-area="smarter" aria-pressed="false">Getting smarter</button><button type="button" data-area="style" aria-pressed="false">Fashion</button><button type="button" data-area="makeup" aria-pressed="false">Makeup</button><button type="button" data-area="physique" aria-pressed="false">Physique &amp; nutrition</button><button type="button" data-area="study" aria-pressed="false">Study methods</button><button type="button" data-area="grind" aria-pressed="false">The Grind Check-in</button></div>
+    <p class="lib-count" aria-live="polite">Showing all 700 methods</p>
+  </div>
+</div>
+<div class="wrap lib">
+<p class="muted" style="font-size:.95rem">New here? The <a href="/blog/first-30-days">first 30 days</a> post is a better starting point. This page is a reference, not a to-do list. Nobody needs to do all 700.</p>
+<section class="lib-group" data-area="looks" id="looks">
+<h2><svg class="ico" style="color:var(--accent)"><use href="#i-spark"/></svg> Looks &amp; grooming <small>100 methods</small></h2>
+<h3 class="lib-sub">Skin barrier</h3><ul class="lib-list">
+<li><code>LG-001</code><span>Use a ceramide moisturiser on slightly damp skin to keep your skin barrier strong.</span></li>
+<li><code>LG-002</code><span>Ditch regular bar soap on your face. Use a gentle cleanser around pH 5.5.</span></li>
+<li><code>LG-003</code><span>Only put hyaluronic acid on a wet face. On dry skin it can pull water out and dry you further.</span></li>
+<li><code>LG-004</code><span>No face scrubs. On brown skin, the tiny tears they cause turn into dark marks.</span></li>
+<li><code>LG-005</code><span>Use a 5% niacinamide serum. It strengthens the skin barrier and calms inflammation.</span></li>
+<li><code>LG-006</code><span>Wash your face with lukewarm water, never hot.</span></li>
+<li><code>LG-007</code><span>Wash your face twice a day at most. Over-washing makes your skin produce more oil.</span></li>
+<li><code>LG-008</code><span>In very dry weather or AC, put a thin layer of petroleum jelly over your night routine ("slugging").</span></li>
+<li><code>LG-009</code><span>Start any new active slowly, once or twice a week, and watch for redness.</span></li>
+<li><code>LG-010</code><span>If your skin feels tight after washing, your cleanser is too harsh.</span></li>
+</ul>
+<h3 class="lib-sub">Dark marks &amp; pigmentation</h3><ul class="lib-list">
+<li><code>LG-011</code><span>Use 2–5% tranexamic acid at night to fade dark marks gently.</span></li>
+<li><code>LG-012</code><span>Kojic acid (1–2%) slows down pigment production. Good for stubborn marks.</span></li>
+<li><code>LG-013</code><span>Swap glycolic acid for mandelic acid. It works more slowly and is much less likely to cause marks on brown skin. Strong mandelic peels only at a clinic.</span></li>
+<li><code>LG-014</code><span>Never use strong hydroquinone without a dermatologist. Long unsupervised use can cause permanent blue-grey patches.</span></li>
+<li><code>LG-015</code><span>Pair alpha arbutin with vitamin C to fade pigment without irritation.</span></li>
+<li><code>LG-016</code><span>Azelaic acid (10–15%) treats both post-acne redness and dark marks at the same time.</span></li>
+<li><code>LG-017</code><span>If you get a chemical peel, ask what the clinic uses to calm inflammation afterwards.</span></li>
+<li><code>LG-018</code><span>Give brightening products 8–12 weeks before judging them. Skin takes that long to renew.</span></li>
+<li><code>LG-019</code><span>Treat melasma as a long-term condition. Gentle and consistent beats aggressive.</span></li>
+<li><code>LG-020</code><span>For stubborn melasma, a doctor can prescribe tranexamic acid tablets after blood tests.</span></li>
+</ul>
+<h3 class="lib-sub">Sun protection</h3><ul class="lib-list">
+<li><code>LG-021</code><span>SPF 30+ every day, indoors or out.</span></li>
+<li><code>LG-022</code><span>Use a tinted sunscreen with iron oxides. It also blocks visible light, a big trigger for melasma on brown skin.</span></li>
+<li><code>LG-023</code><span>Reapply sunscreen every 2–3 hours when you're outdoors.</span></li>
+<li><code>LG-024</code><span>Sensitive, easily red skin? Use a mineral (zinc oxide) sunscreen.</span></li>
+<li><code>LG-025</code><span>Use enough sunscreen: about a quarter teaspoon for face and neck.</span></li>
+<li><code>LG-026</code><span>Put a vitamin C serum under your sunscreen for extra protection.</span></li>
+<li><code>LG-027</code><span>Wear a wide-brimmed hat in strong sun.</span></li>
+<li><code>LG-028</code><span>Avoid midday sun (10am to 4pm) when you're using exfoliating acids.</span></li>
+<li><code>LG-029</code><span>Check your sunscreen says non-comedogenic, so it won't clog pores.</span></li>
+<li><code>LG-030</code><span>Remove heavy sunscreen at night with an oil cleanser, then your regular face wash.</span></li>
+</ul>
+<h3 class="lib-sub">Beard growth</h3><ul class="lib-list">
+<li><code>LG-031</code><span>Beard minoxidil: 1 ml of 5% solution on completely dry skin, twice a day. Check with a doctor before starting.</span></li>
+<li><code>LG-032</code><span>Wait at least 4 hours after minoxidil before washing your face or using beard oil.</span></li>
+<li><code>LG-033</code><span>If liquid minoxidil irritates your skin, switch to the foam.</span></li>
+<li><code>LG-034</code><span>Use a 0.5 mm derma roller on the beard area every 1–2 weeks.</span></li>
+<li><code>LG-035</code><span>Skip minoxidil for 24 hours after microneedling, so less gets into your bloodstream.</span></li>
+<li><code>LG-036</code><span>Tretinoin 0.05% a couple of times a week may boost minoxidil. It's prescription-only, so ask a dermatologist.</span></li>
+<li><code>LG-037</code><span>Expect some shedding in weeks 2–4 of minoxidil. Keep going; it usually means it's working.</span></li>
+<li><code>LG-038</code><span>A few drops of jojoba oil fixes the dryness alcohol-based minoxidil causes.</span></li>
+<li><code>LG-039</code><span>Stick with it for 6–12 months. That's how long thin hairs take to turn into thick ones.</span></li>
+<li><code>LG-040</code><span>Wash your hands right after applying minoxidil, or you'll grow hair where you don't want it.</span></li>
+</ul>
+<h3 class="lib-sub">Hair &amp; scalp</h3><ul class="lib-list">
+<li><code>LG-041</code><span>Use 2% ketoconazole shampoo twice a week for dandruff.</span></li>
+<li><code>LG-042</code><span>Don't use heavy pomade every day. It causes spots along your forehead and hairline.</span></li>
+<li><code>LG-043</code><span>Swap oily styling products for lighter water- or silicone-based ones.</span></li>
+<li><code>LG-044</code><span>A 2% salicylic acid scalp serum clears buildup and unclogs follicles.</span></li>
+<li><code>LG-045</code><span>Keep the hair dryer off high heat. It damages hair.</span></li>
+<li><code>LG-046</code><span>PRP injections at a clinic can help hair loss alongside minoxidil.</span></li>
+<li><code>LG-047</code><span>Wash your hair with lukewarm water. Hot water strips the scalp's natural oils.</span></li>
+<li><code>LG-048</code><span>Make sure you're getting enough iron, zinc and biotin. Deficiencies cause hair loss.</span></li>
+<li><code>LG-049</code><span>Massage your scalp for 5–10 minutes a day. It may help a little and it's free.</span></li>
+<li><code>LG-050</code><span>A boar bristle brush spreads your scalp's natural oil along the hair.</span></li>
+</ul>
+<h3 class="lib-sub">Posture: neck &amp; shoulders</h3><ul class="lib-list">
+<li><code>LG-051</code><span>Stretch your chest daily (doorway stretch) to undo hunched shoulders.</span></li>
+<li><code>LG-052</code><span>Do chin tucks lying on your back, holding 10 seconds each, to fix forward head posture.</span></li>
+<li><code>LG-053</code><span>Do face-down Y-T-W raises to strengthen the muscles that pull your shoulders back.</span></li>
+<li><code>LG-054</code><span>Loosen the base of your skull with a massage ball.</span></li>
+<li><code>LG-055</code><span>Squeeze your shoulder blades back regularly while sitting.</span></li>
+<li><code>LG-056</code><span>Raise your screen to eye level to stop tech neck.</span></li>
+</ul>
+<h3 class="lib-sub">Posture: hips &amp; lower back</h3><ul class="lib-list">
+<li><code>LG-057</code><span>Stretch your hip flexors daily with a kneeling lunge stretch.</span></li>
+<li><code>LG-058</code><span>Strengthen your glutes with bridges and hip thrusts to fix an arched lower back.</span></li>
+<li><code>LG-059</code><span>Practise bracing your abs during the day to support your lower back.</span></li>
+<li><code>LG-060</code><span>Do cat-cow to keep your spine mobile.</span></li>
+</ul>
+<h3 class="lib-sub">Clinic &amp; laser treatments</h3><ul class="lib-list">
+<li><code>LG-061</code><span>At a laser clinic, ask for settings meant for darker skin (longer pulses, lower energy).</span></li>
+<li><code>LG-062</code><span>For pigmentation on brown skin, the Q-switched Nd:YAG (1064 nm) laser is a safer choice.</span></li>
+<li><code>LG-063</code><span>Picosecond lasers break up pigment with very little heat. Good for brown skin.</span></li>
+<li><code>LG-064</code><span>Avoid ablative CO2 lasers on dark brown skin unless done by an expert with proper prep and aftercare.</span></li>
+<li><code>LG-065</code><span>Always get a laser test spot and wait 48 hours to see how your skin reacts.</span></li>
+<li><code>LG-066</code><span>RF microneedling treats scars and texture without relying on light, so it's safer for brown skin.</span></li>
+<li><code>LG-067</code><span>Use a pigment-fading cream for 2–4 weeks before any laser treatment.</span></li>
+<li><code>LG-068</code><span>Cool the skin properly after laser treatment.</span></li>
+<li><code>LG-069</code><span>Stay out of the sun for 2 weeks after a laser or peel.</span></li>
+<li><code>LG-070</code><span>Several gentle laser sessions are safer than one aggressive one.</span></li>
+</ul>
+<h3 class="lib-sub">Shaving &amp; grooming</h3><ul class="lib-list">
+<li><code>LG-071</code><span>Shave right after a hot shower, when hair is softest.</span></li>
+<li><code>LG-072</code><span>Use a single- or double-blade razor to avoid ingrown hairs.</span></li>
+<li><code>LG-073</code><span>Shave with the grain, in the direction your hair grows.</span></li>
+<li><code>LG-074</code><span>Use a clear pre-shave oil or gel so the blade glides.</span></li>
+<li><code>LG-075</code><span>Change blades every 5–7 shaves.</span></li>
+<li><code>LG-076</code><span>Don't pull your skin tight while shaving. It makes ingrown hairs more likely.</span></li>
+<li><code>LG-077</code><span>Skip stinging alcohol aftershaves. Use a soothing, alcohol-free balm.</span></li>
+<li><code>LG-078</code><span>For razor bumps, use a 2% salicylic acid product on the area.</span></li>
+<li><code>LG-079</code><span>For constant painful ingrown hairs on the neck, consider Nd:YAG laser hair removal.</span></li>
+<li><code>LG-080</code><span>Patchy beard? Trim it all to an even 3–5 mm so the gaps don't show.</span></li>
+</ul>
+<h3 class="lib-sub">Everyday habits</h3><ul class="lib-list">
+<li><code>LG-081</code><span>Drink enough water that your urine is pale, more in heat. You don't need to force down 4 litres.</span></li>
+<li><code>LG-082</code><span>Use a humidifier if you sit in AC all day. It stops your skin drying out.</span></li>
+<li><code>LG-083</code><span>Change your pillowcase twice a week.</span></li>
+<li><code>LG-084</code><span>Silk or satin pillowcases are gentler on your skin and hair.</span></li>
+<li><code>LG-085</code><span>Wipe your phone screen daily. It touches your cheek and jawline all day.</span></li>
+<li><code>LG-086</code><span>Don't rest your face on your hands while studying.</span></li>
+<li><code>LG-087</code><span>Use a separate clean towel just for your face.</span></li>
+<li><code>LG-088</code><span>If you get a rash around your mouth, try switching toothpaste.</span></li>
+<li><code>LG-089</code><span>Do around 150 minutes of cardio a week. Lower stress means fewer stress breakouts.</span></li>
+<li><code>LG-090</code><span>A few minutes of upward facial massage in the morning reduces puffiness.</span></li>
+</ul>
+<h3 class="lib-sub">Acne</h3><ul class="lib-list">
+<li><code>LG-091</code><span>Adapalene 0.1% at night treats acne and stops new clogged pores forming.</span></li>
+<li><code>LG-092</code><span>Use 2.5% benzoyl peroxide. Stronger versions irritate more without working better.</span></li>
+<li><code>LG-093</code><span>Never pick or squeeze spots. On brown skin, they leave marks for months.</span></li>
+<li><code>LG-094</code><span>Put hydrocolloid patches on spots overnight to help them heal.</span></li>
+<li><code>LG-095</code><span>Dark velvety patches on your neck alongside acne? Get checked for insulin resistance.</span></li>
+<li><code>LG-096</code><span>Dairy and sugary food make acne worse for some people. Try cutting them for a few weeks.</span></li>
+<li><code>LG-097</code><span>Shower straight after workouts so sweat doesn't clog your pores.</span></li>
+<li><code>LG-098</code><span>Rest your skin from strong actives now and then so it doesn't get irritated.</span></li>
+<li><code>LG-099</code><span>Don't use strong acids and retinoids on the same night.</span></li>
+<li><code>LG-100</code><span>For deep, painful or scarring acne, see a dermatologist. Isotretinoin works very well for severe cases.</span></li>
+</ul></section>
+<section class="lib-group" data-area="smarter" id="smarter">
+<h2><svg class="ico" style="color:var(--accent)"><use href="#i-brain"/></svg> Getting smarter <small>100 methods</small></h2>
+<h3 class="lib-sub">Mental models</h3><ul class="lib-list">
+<li><code>GS-001</code><span>Inversion: work out what would guarantee failure, then avoid exactly that.</span></li>
+<li><code>GS-002</code><span>Think in odds ("about 70% likely"), not certainties.</span></li>
+<li><code>GS-003</code><span>Occam's razor: the explanation with the fewest assumptions is usually the best bet.</span></li>
+<li><code>GS-004</code><span>First principles: break a problem down to the basic facts you're sure of, and build up from there.</span></li>
+<li><code>GS-005</code><span>Look for evidence that would prove you wrong, not just evidence that agrees with you.</span></li>
+<li><code>GS-006</code><span>Survivorship bias: for every success story there are many failures you never hear about.</span></li>
+<li><code>GS-007</code><span>Don't decide until you've honestly looked at the evidence against your view.</span></li>
+<li><code>GS-008</code><span>Second-order thinking: ask "and then what?" before you act.</span></li>
+<li><code>GS-009</code><span>If all you have is a hammer, everything looks like a nail. Don't force your favourite tool onto every problem.</span></li>
+<li><code>GS-010</code><span>Run thought experiments: play out a plan in your head before you commit to it.</span></li>
+</ul>
+<h3 class="lib-sub">Body clock</h3><ul class="lib-list">
+<li><code>GS-011</code><span>Work out if you're a morning or night person, and do your hardest thinking at your peak.</span></li>
+<li><code>GS-012</code><span>Get outside light within 30 minutes of waking. It sets your body clock.</span></li>
+<li><code>GS-013</code><span>Dim screens and bright lights for 2 hours before bed.</span></li>
+<li><code>GS-014</code><span>Keep your bedroom cool. Your body needs to cool down to sleep deeply.</span></li>
+<li><code>GS-015</code><span>Stop caffeine 8–10 hours before bed.</span></li>
+<li><code>GS-016</code><span>Eat your meals at roughly the same times each day. It helps your body clock.</span></li>
+<li><code>GS-017</code><span>Afternoon slump? A 20-minute NSDR or yoga nidra session restores alertness.</span></li>
+<li><code>GS-018</code><span>Wake up at the same time every day, weekends included.</span></li>
+<li><code>GS-019</code><span>Late afternoon is a good time for hard cardio, when your body is warmest.</span></li>
+<li><code>GS-020</code><span>Travelling across time zones? Use bright light at the right times, and a small dose of melatonin, to adjust faster.</span></li>
+</ul>
+<h3 class="lib-sub">Building the brain</h3><ul class="lib-list">
+<li><code>GS-021</code><span>Learn new, demanding physical skills. They're good for the brain too.</span></li>
+<li><code>GS-022</code><span>Mix different subjects in one study session instead of doing one for hours.</span></li>
+<li><code>GS-023</code><span>Get enough omega-3 (fish or algae oil). It's part of what brain cells are made of.</span></li>
+<li><code>GS-024</code><span>Work in focused blocks of about 90 minutes, then take a real break.</span></li>
+<li><code>GS-025</code><span>Mistakes are part of learning. Each one tells you what to fix.</span></li>
+<li><code>GS-026</code><span>Learning a second language is a great workout for the brain.</span></li>
+<li><code>GS-027</code><span>Find your way without GPS sometimes. Navigation exercises your memory.</span></li>
+<li class="flag"><code>GS-028</code><span>Long fasts (16+ hours) are claimed to help clear waste from the brain.<span class="note">Weak evidence in humans: fasting for brain 'cleanup' is mostly based on animal studies.</span></span></li>
+<li class="flag"><code>GS-029</code><span>Quiet, low-stimulation time may sharpen your senses temporarily.<span class="note">Weak evidence: effects of sensory deprivation on everyday thinking are unclear.</span></span></li>
+<li><code>GS-030</code><span>Learn a musical instrument. It uses both sides of the brain together.</span></li>
+</ul>
+<h3 class="lib-sub">Thinking about your thinking</h3><ul class="lib-list">
+<li><code>GS-031</code><span>Keep a decision journal: for big choices, write your reasoning, your mood and what you expect to happen.</span></li>
+<li><code>GS-032</code><span>Reread your decision journal twice a year to spot patterns in your mistakes.</span></li>
+<li><code>GS-033</code><span>Feynman technique: explain the idea in simple words. Where you get stuck is your gap.</span></li>
+<li><code>GS-034</code><span>Steel-man: explain the other side's argument better than they can before arguing against it.</span></li>
+<li><code>GS-035</code><span>After a failure, do a post-mortem: what broke, without defending your ego.</span></li>
+<li><code>GS-036</code><span>Before a project, do a pre-mortem: imagine it failed and list why.</span></li>
+<li><code>GS-037</code><span>Give yourself 15 minutes a day to think with no input: a walk, no phone.</span></li>
+<li><code>GS-038</code><span>Test your predictions against reality to learn how accurate your gut actually is.</span></li>
+<li><code>GS-039</code><span>Don't tie your identity to your opinions, so you can change your mind when the facts change.</span></li>
+<li><code>GS-040</code><span>Notice distorted self-talk like catastrophising or black-and-white thinking.</span></li>
+</ul>
+<h3 class="lib-sub">Attention</h3><ul class="lib-list">
+<li><code>GS-041</code><span>Turn off every notification you don't truly need.</span></li>
+<li><code>GS-042</code><span>Do one thing at a time. "Multitasking" is just switching badly.</span></li>
+<li class="flag"><code>GS-043</code><span>Some people find 40 Hz binaural beats help them focus.<span class="note">Weak evidence: studies on binaural beats for focus are mixed and mostly small.</span></span></li>
+<li><code>GS-044</code><span>Use one desk only for focused work.</span></li>
+<li><code>GS-045</code><span>Time how long you can focus, then add 5 minutes a week.</span></li>
+<li><code>GS-046</code><span>Eat meals that don't spike and crash your blood sugar: protein, fibre, fewer refined carbs.</span></li>
+<li><code>GS-047</code><span>Ten minutes of meditation a day trains your focus.</span></li>
+<li><code>GS-048</code><span>Clear your desk of everything you don't need for the task.</span></li>
+<li><code>GS-049</code><span>Batch small admin tasks like messages and emails into one slot a day.</span></li>
+<li><code>GS-050</code><span>Before deep work, stare at one fixed point for a minute or two to settle your attention.</span></li>
+</ul>
+<h3 class="lib-sub">Information diet</h3><ul class="lib-list">
+<li><code>GS-051</code><span>Treat gossip, outrage and clickbait like junk food for your brain.</span></li>
+<li><code>GS-052</code><span>Go to the original source (the study, the data) rather than someone's summary of it.</span></li>
+<li><code>GS-053</code><span>Read books that have stayed relevant for decades over this week's hot take.</span></li>
+<li><code>GS-054</code><span>Follow a few high-quality sources and drop the noisy ones.</span></li>
+<li><code>GS-055</code><span>Wait 24 hours before believing breaking news.</span></li>
+<li><code>GS-056</code><span>Audit your social feeds monthly and unfollow outrage and clickbait accounts.</span></li>
+<li><code>GS-057</code><span>Use text-to-speech to listen to long articles while commuting or cleaning.</span></li>
+<li><code>GS-058</code><span>Sort what you read into skim, read, or study deeply.</span></li>
+<li><code>GS-059</code><span>Keep key ideas in a linked notes system (like Obsidian).</span></li>
+<li><code>GS-060</code><span>Use an RSS reader or newsletters so you choose what you read, not an algorithm.</span></li>
+</ul>
+<h3 class="lib-sub">Memory</h3><ul class="lib-list">
+<li><code>GS-061</code><span>Memory palace: place things to remember along a route you know well, and walk it in your mind.</span></li>
+<li><code>GS-062</code><span>Turn long lists into acronyms.</span></li>
+<li><code>GS-063</code><span>Picture important facts as weird, vivid images. Weird sticks.</span></li>
+<li><code>GS-064</code><span>Don't re-read. Test yourself instead.</span></li>
+<li><code>GS-065</code><span>Stay sober when you're learning important things. Alcohol and weed disrupt memory.</span></li>
+<li><code>GS-066</code><span>Sleep well after learning. A lot of memory consolidation happens while you sleep.</span></li>
+<li><code>GS-067</code><span>You remember best in conditions like the ones you learned in. Practise in exam-like conditions.</span></li>
+<li><code>GS-068</code><span>Teach what you learned straight after learning it.</span></li>
+<li><code>GS-069</code><span>Take notes by hand. It forces you to process instead of copying.</span></li>
+<li><code>GS-070</code><span>Connect new information to things you already know well.</span></li>
+</ul>
+<h3 class="lib-sub">Thinking traps</h3><ul class="lib-list">
+<li><code>GS-071</code><span>When someone attacks the person instead of the argument, bring it back to the argument.</span></li>
+<li><code>GS-072</code><span>Something happening after something else doesn't mean it was caused by it.</span></li>
+<li><code>GS-073</code><span>Sunk cost: decide based on future value, not what you've already put in.</span></li>
+<li><code>GS-074</code><span>When told it's A or B, look for C and D.</span></li>
+<li><code>GS-075</code><span>Update your beliefs bit by bit as new evidence comes in.</span></li>
+<li><code>GS-076</code><span>Look at actual statistics, not the most memorable story.</span></li>
+<li><code>GS-077</code><span>Beginners often overrate themselves. Get real proof of your skill in a new area.</span></li>
+<li><code>GS-078</code><span>Someone being good at one thing doesn't make them good at everything.</span></li>
+<li><code>GS-079</code><span>Make huge numbers concrete. "100,000 people" is about two cricket stadiums.</span></li>
+<li><code>GS-080</code><span>80/20 rule: find the 20% of effort that gets 80% of the result.</span></li>
+</ul>
+<h3 class="lib-sub">Problem solving</h3><ul class="lib-list">
+<li><code>GS-081</code><span>Break a problem into parts and try new combinations of the options for each.</span></li>
+<li><code>GS-082</code><span>TRIZ is a toolkit of patterns for solving engineering and design problems. Worth learning if you build things.</span></li>
+<li><code>GS-083</code><span>Five Whys: ask "why?" five times to get to the real cause.</span></li>
+<li><code>GS-084</code><span>Push a problem to extremes (zero, infinity) to see where it breaks.</span></li>
+<li><code>GS-085</code><span>Stuck? Walk away on purpose. Your brain keeps working on it.</span></li>
+<li><code>GS-086</code><span>Change how the problem looks: draw it, graph it, or write it a different way.</span></li>
+<li><code>GS-087</code><span>Limit your time or resources on purpose. Constraints force creative solutions.</span></li>
+<li><code>GS-088</code><span>Start from the goal and work backwards to today.</span></li>
+<li><code>GS-089</code><span>Borrow solutions from a completely different field.</span></li>
+<li><code>GS-090</code><span>Work with a harsh critic. Your idea comes out stronger.</span></li>
+</ul>
+<h3 class="lib-sub">Communication</h3><ul class="lib-list">
+<li><code>GS-091</code><span>If you can't explain your point in 30 seconds, you don't understand it well enough.</span></li>
+<li><code>GS-092</code><span>In negotiations, stop talking after your point. Let the silence work.</span></li>
+<li><code>GS-093</code><span>End your sentences with your voice going down, not up. It sounds sure.</span></li>
+<li><code>GS-094</code><span>Start with the conclusion, then give the reasons.</span></li>
+<li><code>GS-095</code><span>Use precise terms with experts in your field.</span></li>
+<li><code>GS-096</code><span>Cut filler words like "um" and "like".</span></li>
+<li><code>GS-097</code><span>Make claims that could be tested, not vague absolutes.</span></li>
+<li><code>GS-098</code><span>Drop the jargon when talking to people outside your field.</span></li>
+<li><code>GS-099</code><span>Explain new ideas with analogies to things people already know.</span></li>
+<li><code>GS-100</code><span>Write in active voice: "I did it", not "it was done".</span></li>
+</ul></section>
+<section class="lib-group" data-area="style" id="style">
+<h2><svg class="ico" style="color:var(--accent)"><use href="#i-shirt"/></svg> Fashion <small>100 methods</small></h2>
+<h3 class="lib-sub">Colour</h3><ul class="lib-list">
+<li><code>F-001</code><span>Find your undertone: in daylight, greenish wrist veins mean warm, blue or purple mean cool, a mix means neutral.</span></li>
+<li><code>F-002</code><span>If you have high contrast (dark hair, lighter skin), high-contrast outfits like black and white suit you.</span></li>
+<li><code>F-003</code><span>Warm undertone? Wear earth tones: terracotta, mustard, brick red.</span></li>
+<li><code>F-004</code><span>Cool undertone? Wear jewel tones: sapphire, emerald, amethyst.</span></li>
+<li><code>F-005</code><span>Olive and golden-brown skin looks great in olive green and khaki.</span></li>
+<li><code>F-006</code><span>Pastels can wash out deep brown skin. Wear them on purpose, not by default.</span></li>
+<li><code>F-007</code><span>One colour head to toe makes you look taller.</span></li>
+<li><code>F-008</code><span>Put the boldest colour where you want people to look, like near your face.</span></li>
+<li><code>F-009</code><span>Match your leathers: shoes, belt and watch strap in the same colour.</span></li>
+<li><code>F-010</code><span>Pick accessory colours from opposite or neighbouring spots on the colour wheel.</span></li>
+</ul>
+<h3 class="lib-sub">Fit &amp; shape</h3><ul class="lib-list">
+<li><code>F-011</code><span>A jacket's shoulder seam should sit exactly where your shoulder bone ends.</span></li>
+<li><code>F-012</code><span>Trousers that taper from knee to ankle make your shoulders look wider.</span></li>
+<li><code>F-013</code><span>Higher-waisted trousers make your legs look longer.</span></li>
+<li><code>F-014</code><span>A jacket should cover about half your seat.</span></li>
+<li><code>F-015</code><span>Long torso? Avoid low-rise trousers.</span></li>
+<li><code>F-016</code><span>Some shoulder structure in a jacket widens your frame and helps the V-shape.</span></li>
+<li><code>F-017</code><span>Match lapel width to your tie width and the size of your face.</span></li>
+<li><code>F-018</code><span>Show about 1 cm of shirt cuff below your jacket sleeve.</span></li>
+<li><code>F-019</code><span>Not too skinny. Clothes should drape, not pull.</span></li>
+<li><code>F-020</code><span>Big legs from squats? Pleated trousers fit better.</span></li>
+</ul>
+<h3 class="lib-sub">Fabric</h3><ul class="lib-list">
+<li><code>F-021</code><span>Natural fabrics (cotton, linen, wool, silk) breathe best, especially in Indian heat.</span></li>
+<li><code>F-022</code><span>Slim frame? Heavier fabrics like flannel and corduroy add bulk.</span></li>
+<li><code>F-023</code><span>For travel, a breathable wool that resists wrinkles is ideal.</span></li>
+<li><code>F-024</code><span>Avoid clothes with more than about 20% polyester. They trap sweat and wear out fast.</span></li>
+<li><code>F-025</code><span>Match the weight of layers: no heavy flannel shirt under a light linen blazer.</span></li>
+<li><code>F-026</code><span>Raw denim lasts for years and fades to fit you.</span></li>
+<li><code>F-027</code><span>For your first good suit, choose a smooth worsted wool. It works all year.</span></li>
+<li><code>F-028</code><span>Use cashmere in small doses, like a scarf or sweater, for texture.</span></li>
+<li><code>F-029</code><span>Save shiny fabrics for evening events, not daytime.</span></li>
+<li><code>F-030</code><span>Wash clothes the way the care label says, or they'll shrink.</span></li>
+</ul>
+<h3 class="lib-sub">Shoes</h3><ul class="lib-list">
+<li><code>F-031</code><span>One pair of well-made leather shoes that can be resoled will last years.</span></li>
+<li><code>F-032</code><span>Put cedar shoe trees in good leather shoes after wearing them.</span></li>
+<li><code>F-033</code><span>Don't wear the same leather shoes two days running. Let them dry out.</span></li>
+<li><code>F-034</code><span>Sleeker shoes (Oxfords) go with formal trousers; chunkier ones (Derbies) go with casual.</span></li>
+<li><code>F-035</code><span>Condition leather shoes every couple of months so they don't crack.</span></li>
+<li><code>F-036</code><span>Spray suede with a protector before the first wear.</span></li>
+<li><code>F-037</code><span>Choose rounded or almond-shaped toes. Avoid very square or very pointy shoes.</span></li>
+<li><code>F-038</code><span>Trousers should meet your shoes cleanly, with little or no bunching.</span></li>
+<li><code>F-039</code><span>Clean white leather sneakers go with almost everything casual.</span></li>
+<li><code>F-040</code><span>Shine the toe and heel of dress shoes, not the part that bends.</span></li>
+</ul>
+<h3 class="lib-sub">Accessories</h3><ul class="lib-list">
+<li><code>F-041</code><span>Watch size: 36–40 mm if your wrist is under about 18 cm (7 inches), 40–44 mm if it's bigger.</span></li>
+<li><code>F-042</code><span>Match metals: watch, rings and belt buckle all silver or all gold.</span></li>
+<li><code>F-043</code><span>A pocket square should complement the tie, not match it exactly.</span></li>
+<li><code>F-044</code><span>Pick glasses that contrast with your face shape: angular frames for round faces, round frames for square ones.</span></li>
+<li><code>F-045</code><span>Wide collars suit a big tie knot; narrow collars suit a small one.</span></li>
+<li><code>F-046</code><span>With formal suits, braces keep the trouser line cleaner than a belt.</span></li>
+<li><code>F-047</code><span>Keep jewellery minimal and intentional.</span></li>
+<li><code>F-048</code><span>Pick one signature fragrance and apply it lightly to your neck and wrists.</span></li>
+<li><code>F-049</code><span>A leather bag should roughly match your shoes.</span></li>
+<li><code>F-050</code><span>Use metal collar stays to keep shirt collars sharp all day.</span></li>
+</ul>
+<h3 class="lib-sub">Layering</h3><ul class="lib-list">
+<li><code>F-051</code><span>Three layers (shirt, knit, jacket) add depth to an outfit.</span></li>
+<li><code>F-052</code><span>Layer thinnest on the inside, thickest on the outside.</span></li>
+<li><code>F-053</code><span>Mix textures between layers, like a smooth shirt under a ribbed knit.</span></li>
+<li><code>F-054</code><span>Each layer should be slightly roomier than the one under it, so nothing bunches.</span></li>
+<li><code>F-055</code><span>Let a little of the inner layers show, like cuffs and collar.</span></li>
+<li><code>F-056</code><span>In cold places, a tailored overcoat past the knee looks sharp.</span></li>
+<li><code>F-057</code><span>Layering in one colour with different textures looks put-together.</span></li>
+<li><code>F-058</code><span>Your outer layer should cover the hems of the layers underneath.</span></li>
+<li><code>F-059</code><span>A cardigan or waistcoat works well between a shirt and a structured jacket.</span></li>
+<li><code>F-060</code><span>At work, take layers off outside-in.</span></li>
+</ul>
+<h3 class="lib-sub">Clothing care</h3><ul class="lib-list">
+<li><code>F-061</code><span>Brush wool clothes after wearing them to remove dust.</span></li>
+<li><code>F-062</code><span>Steam suits instead of dry-cleaning. Dry-clean only for stains or smell.</span></li>
+<li><code>F-063</code><span>Hang jackets on wide, shaped wooden hangers to keep the shoulders' shape.</span></li>
+<li><code>F-064</code><span>Fold knitwear. Hanging stretches it.</span></li>
+<li><code>F-065</code><span>Use a fabric shaver to remove bobbles from wool.</span></li>
+<li><code>F-066</code><span>Store seasonal clothes in breathable cotton bags, never plastic.</span></li>
+<li><code>F-067</code><span>Iron shirts while they're still slightly damp.</span></li>
+<li><code>F-068</code><span>Rotate raw denim and let it fade naturally.</span></li>
+<li><code>F-069</code><span>Ask your tailor to reinforce seams that take a lot of stress.</span></li>
+<li><code>F-070</code><span>Find a good tailor. Off-the-rack clothes are a starting point, not the finish.</span></li>
+</ul>
+<h3 class="lib-sub">Dressing for the occasion</h3><ul class="lib-list">
+<li><code>F-071</code><span>Dress one level smarter than everyone else in the room.</span></li>
+<li><code>F-072</code><span>Black tie rules: peak or shawl lapels, one button, no belt.</span></li>
+<li><code>F-073</code><span>Pack fabrics that suit the weather where you're going.</span></li>
+<li><code>F-074</code><span>Navy and charcoal suits look the most professional.</span></li>
+<li><code>F-075</code><span>In hot places, wear unstructured, unlined blazers.</span></li>
+<li><code>F-076</code><span>Avoid busy small patterns on camera. They shimmer and distract.</span></li>
+<li><code>F-077</code><span>For travel, wear muted colours that hide wear and stains.</span></li>
+<li><code>F-078</code><span>Respect local dress codes in religious or conservative places.</span></li>
+<li><code>F-079</code><span>Lighter colours by day, darker by evening.</span></li>
+<li><code>F-080</code><span>Never sacrifice being able to move or sit comfortably for a look.</span></li>
+</ul>
+<h3 class="lib-sub">Buying smart</h3><ul class="lib-list">
+<li><code>F-081</code><span>Work out cost per wear: price divided by how many times you'll wear it.</span></li>
+<li><code>F-082</code><span>For suits, canvassed construction lasts and looks better than glued (fused).</span></li>
+<li><code>F-083</code><span>Check what you already own before buying something new.</span></li>
+<li><code>F-084</code><span>Pay for good fabric and construction, not logos.</span></li>
+<li><code>F-085</code><span>Buy out of season, like winter coats in summer, for better prices.</span></li>
+<li><code>F-086</code><span>Buy trousers with extra fabric in the seams so a tailor can adjust them if your weight changes.</span></li>
+<li><code>F-087</code><span>Buy basics in multiples (same white tees, same socks) to cut daily decisions.</span></li>
+<li><code>F-088</code><span>Spend most on what's between you and the ground: shoes and your mattress.</span></li>
+<li><code>F-089</code><span>Don't buy clothes you'll only fit into after a diet.</span></li>
+<li><code>F-090</code><span>One in, one out: every new item replaces an old one.</span></li>
+</ul>
+<h3 class="lib-sub">Details</h3><ul class="lib-list">
+<li><code>F-091</code><span>Make a small dimple under your tie knot.</span></li>
+<li><code>F-092</code><span>On a two-button jacket, fasten only the top button.</span></li>
+<li><code>F-093</code><span>Don't wear a belt with a waistcoat.</span></li>
+<li><code>F-094</code><span>Socks should bridge your trouser and shoe colours.</span></li>
+<li><code>F-095</code><span>A tie bar goes between the 3rd and 4th shirt buttons and should be narrower than the tie.</span></li>
+<li><code>F-096</code><span>Don't wear a plain suit, plain shirt and plain tie together. Add one subtle pattern.</span></li>
+<li><code>F-097</code><span>Trouser cuffs of 4–5 cm help them hang well.</span></li>
+<li><code>F-098</code><span>Leave the bottom button of a waistcoat undone.</span></li>
+<li><code>F-099</code><span>Choose shirt collars stiff enough to stand up under a jacket.</span></li>
+<li><code>F-100</code><span>Learn the military tuck to stop your shirt billowing at the back.</span></li>
+</ul></section>
+<section class="lib-group" data-area="makeup" id="makeup">
+<h2><svg class="ico" style="color:var(--accent)"><use href="#i-drop"/></svg> Makeup <small>100 methods</small></h2>
+<h3 class="lib-sub">Prep</h3><ul class="lib-list">
+<li><code>M-001</code><span>Start with a clean face so makeup grips properly.</span></li>
+<li><code>M-002</code><span>Use a light hyaluronic acid moisturiser so makeup doesn't settle into lines.</span></li>
+<li><code>M-003</code><span>Use a silicone primer on large pores (cheeks, nose).</span></li>
+<li><code>M-004</code><span>Use a tinted sunscreen with iron oxides as your base. It protects against melasma and evens your tone.</span></li>
+<li><code>M-005</code><span>Wait about 3 minutes after skincare before starting makeup.</span></li>
+<li><code>M-006</code><span>Exfoliate your lips gently before a matte lipstick.</span></li>
+<li><code>M-007</code><span>A caffeine eye serum before makeup reduces puffiness.</span></li>
+<li><code>M-008</code><span>Mattify an oily T-zone first so makeup doesn't slide.</span></li>
+<li><code>M-009</code><span>Do your makeup in light that matches where you're going.</span></li>
+<li><code>M-010</code><span>Use a gripping primer on areas that move a lot, like smile lines.</span></li>
+</ul>
+<h3 class="lib-sub">Colour correction</h3><ul class="lib-list">
+<li><code>M-011</code><span>Work out if your dark circles are blue-purple (blood vessels) or brown (pigment).</span></li>
+<li><code>M-012</code><span>Blue-purple circles: neutralise with peach or orange.</span></li>
+<li><code>M-013</code><span>Brown circles on medium to deep skin: neutralise with brick red or terracotta.</span></li>
+<li><code>M-014</code><span>Only put corrector exactly where the darkness is.</span></li>
+<li><code>M-015</code><span>Green corrector cancels redness from acne.</span></li>
+<li><code>M-016</code><span>Lavender corrector brightens dull, sallow skin.</span></li>
+<li><code>M-017</code><span>Let corrector set for a minute before foundation.</span></li>
+<li><code>M-018</code><span>Dab corrector on with a dense brush; don't drag it.</span></li>
+<li><code>M-019</code><span>Use thin layers of corrector under the eyes so it doesn't crease.</span></li>
+<li><code>M-020</code><span>Check your colour correction in daylight.</span></li>
+</ul>
+<h3 class="lib-sub">Foundation</h3><ul class="lib-list">
+<li><code>M-021</code><span>Match foundation at your jawline, never your wrist.</span></li>
+<li><code>M-022</code><span>Choose foundations with iron oxides for extra pigment protection.</span></li>
+<li><code>M-023</code><span>Blend foundation with a damp sponge.</span></li>
+<li><code>M-024</code><span>Start at the centre of your face and blend outwards.</span></li>
+<li><code>M-025</code><span>Can't find your olive or deep shade? Mix in yellow or blue adjuster drops.</span></li>
+<li><code>M-026</code><span>Keep foundation light around the eyes.</span></li>
+<li><code>M-027</code><span>Oily or acne-prone? Use water-based foundation.</span></li>
+<li><code>M-028</code><span>If your face is lighter than your neck from sunscreen use, match your neck and chest.</span></li>
+<li><code>M-029</code><span>Pat foundation over colour-corrected areas; don't swipe.</span></li>
+<li><code>M-030</code><span>A light mist of setting spray before foundation helps it grip.</span></li>
+</ul>
+<h3 class="lib-sub">Concealer</h3><ul class="lib-list">
+<li><code>M-031</code><span>Pick a concealer one or two shades lighter than your foundation to brighten.</span></li>
+<li><code>M-032</code><span>Put concealer only in the deepest part of the under-eye hollow.</span></li>
+<li><code>M-033</code><span>For a lifted look, blend concealer up from the outer eye towards the temple.</span></li>
+<li><code>M-034</code><span>Cover spots with a matte concealer that matches your skin exactly, using a tiny brush.</span></li>
+<li><code>M-035</code><span>Let concealer sit for 30 seconds before blending.</span></li>
+<li><code>M-036</code><span>Don't sweep concealer under the whole eye. Target the dark line only.</span></li>
+<li><code>M-037</code><span>Blend the edges with the leftover product on your sponge.</span></li>
+<li><code>M-038</code><span>Mature skin? Use a creamier concealer so it doesn't crack in lines.</span></li>
+<li><code>M-039</code><span>Oily skin? Set concealer straight away so it doesn't crease.</span></li>
+<li><code>M-040</code><span>A touch of lighter concealer in the smile lines softens them.</span></li>
+</ul>
+<h3 class="lib-sub">Contour &amp; highlight</h3><ul class="lib-list">
+<li><code>M-041</code><span>Contour in the hollows under your cheekbones.</span></li>
+<li><code>M-042</code><span>Contour with cool grey-brown shades. Warm bronzer doesn't look like a shadow.</span></li>
+<li><code>M-043</code><span>Blend contour upwards to lift; downwards drags your face down.</span></li>
+<li><code>M-044</code><span>Contour the sides of your nose to slim it, blending into the brows.</span></li>
+<li><code>M-045</code><span>Contour along your jawline to sharpen it.</span></li>
+<li><code>M-046</code><span>Use cream contour before powder for a natural finish.</span></li>
+<li><code>M-047</code><span>Shade along the hairline to make a high forehead look shorter.</span></li>
+<li><code>M-048</code><span>Put a fine, non-glittery highlighter on top of your cheekbones.</span></li>
+<li><code>M-049</code><span>Don't put highlighter over spots or texture. It magnifies them.</span></li>
+<li><code>M-050</code><span>Highlight your Cupid's bow to make lips look fuller.</span></li>
+</ul>
+<h3 class="lib-sub">Powder</h3><ul class="lib-list">
+<li><code>M-051</code><span>Set with a fine translucent powder that won't change your colour.</span></li>
+<li><code>M-052</code><span>"Bake" only oily areas: press powder on and leave it for a few minutes.</span></li>
+<li><code>M-053</code><span>Dust off baking powder after 3–5 minutes.</span></li>
+<li><code>M-054</code><span>Mature skin? Go light on powder under the eyes.</span></li>
+<li><code>M-055</code><span>Press powder with a puff onto stubborn blemishes.</span></li>
+<li><code>M-056</code><span>Some translucent powders turn white in camera flash. Test before events.</span></li>
+<li><code>M-057</code><span>Set cream contour with a matching powder contour so it lasts.</span></li>
+<li><code>M-058</code><span>Medium to deep skin: set under-eyes with a yellow (banana) powder to avoid a grey cast.</span></li>
+<li><code>M-059</code><span>Press powder around the nostrils to stop shine.</span></li>
+<li><code>M-060</code><span>Don't over-powder the edges of your face. Leave some natural finish.</span></li>
+</ul>
+<h3 class="lib-sub">Bronzer &amp; blush</h3><ul class="lib-list">
+<li><code>M-061</code><span>Put bronzer where the sun naturally hits: forehead, cheekbones, nose.</span></li>
+<li><code>M-062</code><span>Blush goes on the apples of your cheeks.</span></li>
+<li><code>M-063</code><span>Blend blush up towards your temples.</span></li>
+<li><code>M-064</code><span>Deep skin needs rich, saturated blush, like magenta or terracotta, or it disappears.</span></li>
+<li><code>M-065</code><span>Layer a cream blush under a powder blush for a natural look that lasts.</span></li>
+<li><code>M-066</code><span>A little blush across the nose looks sun-kissed.</span></li>
+<li><code>M-067</code><span>Keep blush no closer to your nose than your pupil.</span></li>
+<li><code>M-068</code><span>Blend bronzer into your hairline so there's no harsh edge.</span></li>
+<li><code>M-069</code><span>Match blush and lips: peach with coral, pink with berry.</span></li>
+<li><code>M-070</code><span>Use a fluffy duo-fibre brush for strong blushes.</span></li>
+</ul>
+<h3 class="lib-sub">Brows &amp; eyes</h3><ul class="lib-list">
+<li><code>M-071</code><span>Do your brows first. They frame your whole face.</span></li>
+<li><code>M-072</code><span>Draw fine, hair-like brow strokes in the direction your hair grows.</span></li>
+<li><code>M-073</code><span>Brow map: start in line with the side of the nose, arch above the pupil, end at the outer corner of the eye.</span></li>
+<li><code>M-074</code><span>Use eyeshadow primer so shadow doesn't crease.</span></li>
+<li><code>M-075</code><span>Brown eyes pop with navy, plum and bronze.</span></li>
+<li><code>M-076</code><span>Put the darkest shadow in the outer corner to lengthen the eye.</span></li>
+<li><code>M-077</code><span>A light shimmer in the inner corner opens up the eyes.</span></li>
+<li><code>M-078</code><span>Line your upper waterline (tightlining) for fuller-looking lashes.</span></li>
+<li><code>M-079</code><span>Small eyes? Skip heavy black liner on the lower waterline.</span></li>
+<li><code>M-080</code><span>Curl lashes at the root, middle and tip for a natural curve.</span></li>
+</ul>
+<h3 class="lib-sub">Lips</h3><ul class="lib-list">
+<li><code>M-081</code><span>Prep lips 10 minutes before lipstick: exfoliate and moisturise.</span></li>
+<li><code>M-082</code><span>Use a lip liner one shade darker than your lipstick.</span></li>
+<li><code>M-083</code><span>Overline only at the Cupid's bow and the centre of the lower lip.</span></li>
+<li><code>M-084</code><span>A dab of highlighter on the Cupid's bow makes the upper lip look fuller.</span></li>
+<li><code>M-085</code><span>Work lipstick in with a lip brush so it lasts.</span></li>
+<li><code>M-086</code><span>Put a finger in your mouth, close your lips and pull it out. No more lipstick on your teeth.</span></li>
+<li><code>M-087</code><span>A dab of lighter gloss in the middle of the lower lip makes lips look fuller.</span></li>
+<li><code>M-088</code><span>For long-lasting lipstick: apply, blot, powder through a tissue, apply again.</span></li>
+<li><code>M-089</code><span>Clean up the lip line with a flat brush and a little concealer.</span></li>
+<li><code>M-090</code><span>Balance your look: bold eyes with soft lips, or bold lips with soft eyes.</span></li>
+</ul>
+<h3 class="lib-sub">Make it last</h3><ul class="lib-list">
+<li><code>M-091</code><span>Finish with setting spray.</span></li>
+<li><code>M-092</code><span>Fan your face to dry the setting spray faster.</span></li>
+<li><code>M-093</code><span>Use blotting papers during the day instead of adding more powder.</span></li>
+<li><code>M-094</code><span>Don't keep piling powder on oily skin. It goes cakey.</span></li>
+<li><code>M-095</code><span>Let liquids dry fully before using powders.</span></li>
+<li><code>M-096</code><span>Layer powder over every cream product for staying power.</span></li>
+<li><code>M-097</code><span>Keep your hands off your face once you're done.</span></li>
+<li><code>M-098</code><span>If your face sweats a lot, use an anti-sweat primer.</span></li>
+<li><code>M-099</code><span>Always take makeup off at night: oil cleanser first, then your regular cleanser.</span></li>
+<li><code>M-100</code><span>Take a flash photo before an event to check for white cast.</span></li>
+</ul></section>
+<section class="lib-group" data-area="physique" id="physique">
+<h2><svg class="ico" style="color:var(--accent)"><use href="#i-dumbbell"/></svg> Physique &amp; nutrition <small>100 methods</small></h2>
+<h3 class="lib-sub">Measuring body fat</h3><ul class="lib-list">
+<li><code>PE-001</code><span>Use a proper skinfold caliper (Harpenden or Lange style), not a flimsy plastic one.</span></li>
+<li><code>PE-002</code><span>Always measure skinfolds on the right side of the body, so your numbers stay comparable.</span></li>
+<li><code>PE-003</code><span>Pinch the skinfold about 1 cm above the measuring spot with thumb and finger.</span></li>
+<li><code>PE-004</code><span>Hold the caliper at right angles to the fold and read it 2 seconds after letting go.</span></li>
+<li><code>PE-005</code><span>Measure every site three times, going round in a circle, and use the middle reading.</span></li>
+<li><code>PE-006</code><span>Men, site 1: chest, a diagonal fold halfway between the front of the armpit and the nipple.</span></li>
+<li><code>PE-007</code><span>Men, site 2: abdomen, a vertical fold 2 cm to the right of the belly button.</span></li>
+<li><code>PE-008</code><span>Women, site 1: triceps, a vertical fold on the back of the upper arm, halfway between shoulder and elbow.</span></li>
+<li><code>PE-009</code><span>Women, site 2: just above the hip bone, a diagonal fold.</span></li>
+<li><code>PE-010</code><span>Everyone, thigh: a vertical fold on the front of the thigh, halfway between hip crease and kneecap.</span></li>
+<li><code>PE-011</code><span>7-site version adds: the side of the body, level with the bottom of the breastbone.</span></li>
+<li><code>PE-012</code><span>7-site version adds: just below the shoulder blade, a diagonal fold.</span></li>
+<li><code>PE-013</code><span>Plug your skinfold total and age into a Jackson-Pollock calculator.</span></li>
+<li><code>PE-014</code><span>The calculator turns your result into body fat % using the Siri equation.</span></li>
+<li><code>PE-015</code><span>Measure fasted and normally hydrated. Dehydration throws the numbers off.</span></li>
+<li><code>PE-016</code><span>Never measure right after training. Your skin holds more fluid then.</span></li>
+<li><code>PE-017</code><span>Lean mass = your weight minus your fat mass.</span></li>
+<li><code>PE-018</code><span>Use lean mass (not total weight) for more accurate calorie estimates (the Katch-McArdle formula).</span></li>
+<li><code>PE-019</code><span>FFMI (lean mass in kg divided by height in metres squared) shows how muscular you are for your height.</span></li>
+<li><code>PE-020</code><span>Measure body fat every 4 weeks. More often just picks up water changes.</span></li>
+</ul>
+<h3 class="lib-sub">Other progress markers</h3><ul class="lib-list">
+<li><code>PE-021</code><span>No calipers? Use the US Navy tape method (neck, waist, hips). There's a calculator on the Body page.</span></li>
+<li><code>PE-022</code><span>Measure your waist at the belly button for a standard health check.</span></li>
+<li><code>PE-023</code><span>Waist-to-hip above 0.90 (men) or 0.85 (women) means too much belly fat.</span></li>
+<li><code>PE-024</code><span>A DEXA scan once a year gives the most accurate body fat and bone density.</span></li>
+<li><code>PE-025</code><span>Ignore smart scales that estimate body fat. They swing with water and food.</span></li>
+<li><code>PE-026</code><span>Take progress photos every 2 weeks: same light, same distance, same time of morning.</span></li>
+<li><code>PE-027</code><span>Lifts going up on your main exercises usually means muscle going up.</span></li>
+<li><code>PE-028</code><span>Check your resting heart rate when you wake up. It drops as your fitness improves.</span></li>
+<li><code>PE-029</code><span>Measure your relaxed arm and your thigh once a month.</span></li>
+<li><code>PE-030</code><span>Measure your chest at nipple level with a full breath in.</span></li>
+</ul>
+<h3 class="lib-sub">Desi protein</h3><ul class="lib-list">
+<li><code>PE-031</code><span>Aim for 1.6–2.2 g of protein per kg of lean body mass a day.</span></li>
+<li><code>PE-032</code><span>Spread protein over 4–5 meals. Your body can't store a giant dose for later.</span></li>
+<li><code>PE-033</code><span>Soya chunks have about 52 g of protein per 100 g dry. Cheapest protein there is.</span></li>
+<li><code>PE-034</code><span>Choose low-fat paneer when cutting. Same protein, fewer calories.</span></li>
+<li><code>PE-035</code><span>Eat dal with rice or roti. Together they make a complete protein.</span></li>
+<li><code>PE-036</code><span>Moong dal chilla (about 22 g protein) is a far better breakfast than a paratha.</span></li>
+<li><code>PE-037</code><span>Hung curd before bed is a slow-digesting protein snack.</span></li>
+<li><code>PE-038</code><span>Kala chana gives you protein and fibre together.</span></li>
+<li><code>PE-039</code><span>A scoop of whey after training is an easy protein hit.</span></li>
+<li><code>PE-040</code><span>Add chia or flax seeds to curd or smoothies for extra protein and omega-3.</span></li>
+</ul>
+<h3 class="lib-sub">Meal ideas</h3><ul class="lib-list">
+<li><code>PE-041</code><span>Breakfast idea: a 3-egg paneer masala omelette, about 28 g protein.</span></li>
+<li><code>PE-042</code><span>Swap white rice for quinoa sometimes for more protein and fibre.</span></li>
+<li><code>PE-043</code><span>Dinner idea: dal makhani (lentils and rajma), about 24 g protein per serving.</span></li>
+<li><code>PE-044</code><span>Snack on roasted chana, about 9 g protein a handful.</span></li>
+<li><code>PE-045</code><span>Double the dal, halve the rice.</span></li>
+<li><code>PE-046</code><span>Soya bhurji: minced soya chunks with masala, about 30 g protein.</span></li>
+<li><code>PE-047</code><span>Add 50 g of grated paneer to any sabzi for about 9 g more protein.</span></li>
+<li><code>PE-048</code><span>Tandoori chicken: about 35 g protein, almost no carbs. A cutting staple.</span></li>
+<li><code>PE-049</code><span>Spinach and paneer stuffed rotis have more protein than plain ones.</span></li>
+<li><code>PE-050</code><span>Keema: about 28 g of lean protein per serving.</span></li>
+</ul>
+<h3 class="lib-sub">Tracking food</h3><ul class="lib-list">
+<li><code>PE-051</code><span>Weigh food raw. Cooking changes the weight.</span></li>
+<li><code>PE-052</code><span>Use a digital kitchen scale. Cups and katoris are inaccurate.</span></li>
+<li><code>PE-053</code><span>Log your food in an app like Cronometer or MyFitnessPal.</span></li>
+<li><code>PE-054</code><span>Count your cooking oil. One tablespoon is about 120 kcal.</span></li>
+<li><code>PE-055</code><span>Protein burns 20–30% of its own calories just being digested.</span></li>
+<li><code>PE-056</code><span>Salty meals cause water retention the next day. That's water, not fat.</span></li>
+<li><code>PE-057</code><span>For fat loss, eat 300–500 kcal below maintenance.</span></li>
+<li><code>PE-058</code><span>For a lean bulk, eat 200–300 kcal above maintenance.</span></li>
+<li><code>PE-059</code><span>Eat most of your carbs in the meals around your workout.</span></li>
+<li><code>PE-060</code><span>Track your weekly average weight, not single days.</span></li>
+</ul>
+<h3 class="lib-sub">Supplements</h3><ul class="lib-list">
+<li><code>PE-061</code><span>Creatine monohydrate, 3–5 g a day, makes you stronger.</span></li>
+<li><code>PE-062</code><span>200–300 mg of caffeine 45 minutes before training boosts output. Stay under 400 mg a day.</span></li>
+<li><code>PE-063</code><span>If your vitamin D is low, take 2,000–5,000 IU of D3 a day and retest.</span></li>
+<li><code>PE-064</code><span>400 mg of magnesium bisglycinate before bed can help you sleep.</span></li>
+<li><code>PE-065</code><span>Ashwagandha (KSM-66, 600 mg) may lower stress during hard periods. Check with a doctor; rare liver issues are reported.</span></li>
+<li><code>PE-066</code><span>Skip BCAAs if you already hit your protein. They're a waste of money.</span></li>
+<li><code>PE-067</code><span>3–6 g of L-citrulline before training improves blood flow and pump.</span></li>
+<li><code>PE-068</code><span>Use low-dose melatonin (0.3–1 mg) only to reset your body clock, not as a nightly sleep aid.</span></li>
+<li><code>PE-069</code><span>If you sweat a lot, 15–30 mg of zinc picolinate can cover losses. Not long-term at high doses.</span></li>
+<li><code>PE-070</code><span>Psyllium husk (isabgol) helps you hit 30–40 g of fibre a day.</span></li>
+</ul>
+<h3 class="lib-sub">Training</h3><ul class="lib-list">
+<li><code>PE-071</code><span>Progressive overload: add reps, sets or weight over time.</span></li>
+<li><code>PE-072</code><span>Build your training around big compound lifts: squat, deadlift, presses.</span></li>
+<li><code>PE-073</code><span>End most sets with 1–2 reps left in the tank.</span></li>
+<li><code>PE-074</code><span>Lower the weight slowly, about 3 seconds.</span></li>
+<li><code>PE-075</code><span>Rest 2–3 minutes between hard sets.</span></li>
+<li><code>PE-076</code><span>Adjust training volume to how recovered you feel (some people use HRV for this).</span></li>
+<li><code>PE-077</code><span>Every 4–6 weeks, take a lighter week at about half the volume.</span></li>
+<li><code>PE-078</code><span>Train each muscle twice a week.</span></li>
+<li><code>PE-079</code><span>Add single-leg and single-arm exercises to fix imbalances.</span></li>
+<li><code>PE-080</code><span>Do about 150 minutes of easy Zone 2 cardio a week (you can still talk).</span></li>
+</ul>
+<h3 class="lib-sub">Recovery</h3><ul class="lib-list">
+<li><code>PE-081</code><span>A falling HRV trend over several days is a sign you need more rest.</span></li>
+<li><code>PE-082</code><span>Sleep 8 hours. Short sleep makes you lose muscle and store fat.</span></li>
+<li><code>PE-083</code><span>On rest days, walk and do some mobility work.</span></li>
+<li><code>PE-084</code><span>Hot-cold contrast showers are a nice recovery extra.</span></li>
+<li><code>PE-085</code><span>Rate how hard each session felt, and make sure it stays challenging but doable.</span></li>
+<li class="flag"><code>PE-086</code><span>Avoid taking high-dose painkillers like ibuprofen after every session. They may blunt muscle growth.<span class="note">Mixed evidence: occasional painkillers are fine; the concern is regular high doses.</span></span></li>
+<li><code>PE-087</code><span>After a hard, sweaty session, drink a bit more than you lost.</span></li>
+<li><code>PE-088</code><span>A few minutes of slow belly breathing after training helps you calm down.</span></li>
+<li><code>PE-089</code><span>A sudden big drop in grip strength can be a sign of serious fatigue.</span></li>
+<li><code>PE-090</code><span>Warm up ankle and upper-back mobility before heavy squats and deadlifts.</span></li>
+</ul>
+<h3 class="lib-sub">Advanced training</h3><ul class="lib-list">
+<li><code>PE-091</code><span>Blood-flow restriction training lets you build muscle with light weights when joints can't handle heavy ones.</span></li>
+<li><code>PE-092</code><span>Cluster sets (tiny rests inside a set) keep your reps fast and strong.</span></li>
+<li><code>PE-093</code><span>Bands and chains make lifts harder at the top, where you're strongest.</span></li>
+<li><code>PE-094</code><span>Myo-reps get lots of effective reps in very little time.</span></li>
+<li><code>PE-095</code><span>Plan training in phases: build muscle, then strength, then peak, then rest.</span></li>
+<li><code>PE-096</code><span>Track total volume (sets × reps × weight) per session.</span></li>
+<li><code>PE-097</code><span>Train your weakest area first, when you're freshest.</span></li>
+<li><code>PE-098</code><span>Switch from two-leg to one-leg exercises as you tire, to protect your back.</span></li>
+<li><code>PE-099</code><span>Holding a position at your weakest point strengthens tendons.</span></li>
+<li><code>PE-100</code><span>Log everything in an app or notebook. Memory lies.</span></li>
+</ul></section>
+<section class="lib-group" data-area="study" id="study">
+<h2><svg class="ico" style="color:var(--accent)"><use href="#i-book"/></svg> Study methods <small>100 methods</small></h2>
+<h3 class="lib-sub">Flashcards &amp; spaced repetition</h3><ul class="lib-list">
+<li><code>SM-001</code><span>Use Anki with the FSRS scheduler turned on.</span></li>
+<li><code>SM-002</code><span>Set desired retention to 90%. Higher makes the review load explode.</span></li>
+<li><code>SM-003</code><span>Do your flashcard reviews first thing in the morning.</span></li>
+<li><code>SM-004</code><span>One fact per card.</span></li>
+<li><code>SM-005</code><span>Every card should connect to something you already understand.</span></li>
+<li><code>SM-006</code><span>Use image occlusion cards for diagrams.</span></li>
+<li><code>SM-007</code><span>Use fill-in-the-blank (cloze) cards for formulas and definitions.</span></li>
+<li><code>SM-008</code><span>Grade yourself honestly, or the app schedules cards wrong.</span></li>
+<li><code>SM-009</code><span>Never skip a day of reviews. They pile up fast.</span></li>
+<li><code>SM-010</code><span>A card you've failed more than 4 times is badly written. Rewrite or delete it.</span></li>
+</ul>
+<h3 class="lib-sub">Protecting working memory</h3><ul class="lib-list">
+<li><code>SM-011</code><span>Cut distractions: no music with lyrics, clear desk, no noise.</span></li>
+<li><code>SM-012</code><span>Break hard problems into small steps.</span></li>
+<li><code>SM-013</code><span>Link new ideas to things you already know, using your own analogies.</span></li>
+<li><code>SM-014</code><span>When learning something new, study worked examples first.</span></li>
+<li><code>SM-015</code><span>Then move to half-finished problems, then full ones.</span></li>
+<li><code>SM-016</code><span>Put labels directly on diagrams, not in a separate key.</span></li>
+<li><code>SM-017</code><span>Don't read the same text you're listening to. It overloads you.</span></li>
+<li><code>SM-018</code><span>Write intermediate steps on paper instead of holding them in your head.</span></li>
+<li><code>SM-019</code><span>Keep blocks of brand-new, hard material to about 45 minutes.</span></li>
+<li><code>SM-020</code><span>Pause and rewind lecture videos to match your pace.</span></li>
+</ul>
+<h3 class="lib-sub">Words + pictures</h3><ul class="lib-list">
+<li><code>SM-021</code><span>Pair abstract ideas with concrete pictures, like graphing a function.</span></li>
+<li><code>SM-022</code><span>Draw concept maps linking ideas together.</span></li>
+<li><code>SM-023</code><span>Use a memory palace for lists and sequences.</span></li>
+<li><code>SM-024</code><span>Watch an animation while someone explains it out loud.</span></li>
+<li><code>SM-025</code><span>Turn dense text into flowcharts or decision trees.</span></li>
+<li><code>SM-026</code><span>Use the same colour code everywhere in your notes.</span></li>
+<li><code>SM-027</code><span>Skip decorative pictures that don't explain anything.</span></li>
+<li><code>SM-028</code><span>Draw your own diagrams instead of just looking at the textbook's.</span></li>
+<li><code>SM-029</code><span>Talk through what you're doing out loud while solving a problem.</span></li>
+<li><code>SM-030</code><span>Put historical events on a physical timeline.</span></li>
+</ul>
+<h3 class="lib-sub">Testing yourself</h3><ul class="lib-list">
+<li><code>SM-031</code><span>Stop re-reading. It feels like learning and mostly isn't.</span></li>
+<li><code>SM-032</code><span>Stop highlighting. It does almost nothing for recall.</span></li>
+<li><code>SM-033</code><span>Brain dump: write everything you know on a blank page before checking notes.</span></li>
+<li><code>SM-034</code><span>Practice tests are the learning, not just the final check.</span></li>
+<li><code>SM-035</code><span>Test yourself a couple of hours after learning, when it's slightly hard to recall.</span></li>
+<li><code>SM-036</code><span>Try the questions before you've studied the chapter.</span></li>
+<li><code>SM-037</code><span>Write questions as you read, to answer from memory later.</span></li>
+<li><code>SM-038</code><span>Recall a chapter's outline from memory before reading the details.</span></li>
+<li><code>SM-039</code><span>Struggle for 15 seconds before looking up an answer.</span></li>
+<li><code>SM-040</code><span>Check your answers straight away so you don't lock in mistakes.</span></li>
+</ul>
+<h3 class="lib-sub">Mixing topics</h3><ul class="lib-list">
+<li><code>SM-041</code><span>Don't practise one topic in a block. Mix topics: A, C, B, A, B, C.</span></li>
+<li><code>SM-042</code><span>Mix different types of maths problems in one session.</span></li>
+<li><code>SM-043</code><span>Mix up topics that are easy to confuse, so you learn the difference.</span></li>
+<li><code>SM-044</code><span>Mixing feels slower and harder. That's exactly why it works.</span></li>
+<li><code>SM-045</code><span>Study in different places sometimes.</span></li>
+<li><code>SM-046</code><span>Alternate reading theory and solving problems in the same session.</span></li>
+<li><code>SM-047</code><span>Review audio flashcards while walking.</span></li>
+<li><code>SM-048</code><span>Study history by theme and cause, not just in date order.</span></li>
+<li><code>SM-049</code><span>Mix reading, listening, drawing and doing.</span></li>
+<li><code>SM-050</code><span>Bring back the basics regularly, even when studying advanced topics.</span></li>
+</ul>
+<h3 class="lib-sub">Focus &amp; your space</h3><ul class="lib-list">
+<li><code>SM-051</code><span>Pomodoro (25 min on, 5 off) for light tasks.</span></li>
+<li><code>SM-052</code><span>90 minutes of deep focus, then 20 minutes of real rest, for hard work.</span></li>
+<li><code>SM-053</code><span>Use white or pink noise in loud places.</span></li>
+<li><code>SM-054</code><span>Phone in another room while studying.</span></li>
+<li><code>SM-055</code><span>Keep the room around 20–22°C.</span></li>
+<li><code>SM-056</code><span>Stand for part of your study session if you can.</span></li>
+<li><code>SM-057</code><span>Use a screen that doesn't flicker, to avoid eye strain.</span></li>
+<li><code>SM-058</code><span>Keep a notepad for random thoughts and deal with them later.</span></li>
+<li><code>SM-059</code><span>Open a window. Stuffy rooms make you think worse.</span></li>
+<li><code>SM-060</code><span>Use a site blocker like Cold Turkey or Freedom.</span></li>
+</ul>
+<h3 class="lib-sub">Reading &amp; understanding</h3><ul class="lib-list">
+<li><code>SM-061</code><span>Read the conclusion and headings of a paper first.</span></li>
+<li><code>SM-062</code><span>Keep asking "why?" and "how?" while reading.</span></li>
+<li><code>SM-063</code><span>Try Cornell notes: notes, key cues, and a summary.</span></li>
+<li><code>SM-064</code><span>Find the main point of every paragraph.</span></li>
+<li><code>SM-065</code><span>Rewrite jargon in everyday words as soon as you hit it.</span></li>
+<li><code>SM-066</code><span>Look for places where the text contradicts itself.</span></li>
+<li><code>SM-067</code><span>Learn how a theory developed to understand why it exists.</span></li>
+<li><code>SM-068</code><span>If the last three sentences didn't go in, stop and take a break.</span></li>
+<li><code>SM-069</code><span>Summarise each chapter in exactly three sentences.</span></li>
+<li><code>SM-070</code><span>Teach the hardest topic to a friend.</span></li>
+</ul>
+<h3 class="lib-sub">Body &amp; mind</h3><ul class="lib-list">
+<li><code>SM-071</code><span>Sleep 8 hours. A lot of memory consolidation happens while you sleep.</span></li>
+<li><code>SM-072</code><span>A short walk or some cardio right after learning helps lock it in.</span></li>
+<li><code>SM-073</code><span>L-theanine (about 200 mg) with your coffee gives calm focus without jitters.</span></li>
+<li class="flag"><code>SM-074</code><span>Some people focus better studying on an empty stomach.<span class="note">Weak evidence: fasting for study focus is not well studied, and hunger can hurt concentration.</span></span></li>
+<li><code>SM-075</code><span>Stay hydrated. Even mild dehydration hurts focus and memory.</span></li>
+<li><code>SM-076</code><span>Get morning sunlight to wake up properly.</span></li>
+<li><code>SM-077</code><span>Before an exam, try 4-7-8 breathing: in for 4, hold for 7, out for 8.</span></li>
+<li><code>SM-078</code><span>Tell yourself "I'm excited" instead of "calm down". Studies show it helps.</span></li>
+<li><code>SM-079</code><span>Avoid a heavy carb meal right before studying.</span></li>
+<li><code>SM-080</code><span>Frustration usually means you're learning. Keep going.</span></li>
+</ul>
+<h3 class="lib-sub">Study systems</h3><ul class="lib-list">
+<li><code>SM-081</code><span>Clean out your flashcard deck once a month.</span></li>
+<li><code>SM-082</code><span>Time your study tasks so you can plan future ones realistically.</span></li>
+<li><code>SM-083</code><span>Decide what you must memorise and what you can just look up.</span></li>
+<li><code>SM-084</code><span>Keep old versions of your notes to see how your understanding changed.</span></li>
+<li><code>SM-085</code><span>Use tools that turn your highlights into flashcards automatically.</span></li>
+<li><code>SM-086</code><span>Decide what "done" means before every study session.</span></li>
+<li><code>SM-087</code><span>Check the whole syllabus weekly so daily work points at the goal.</span></li>
+<li><code>SM-088</code><span>Look up criticism of what you're learning, so you don't learn outdated ideas.</span></li>
+<li><code>SM-089</code><span>Use the same terms and abbreviations everywhere in your notes.</span></li>
+<li><code>SM-090</code><span>Take a week completely off now and then to test what really stuck.</span></li>
+</ul>
+<h3 class="lib-sub">Exams</h3><ul class="lib-list">
+<li><code>SM-091</code><span>In exams, do a first pass answering every question you can do instantly.</span></li>
+<li><code>SM-092</code><span>For multiple choice, cover the options and predict the answer first.</span></li>
+<li><code>SM-093</code><span>Options with "always" or "never" are often false.</span></li>
+<li><code>SM-094</code><span>Spend time based on marks. Don't spend 20% of the time on a 2% question.</span></li>
+<li><code>SM-095</code><span>Stuck between two options? The broader principle is usually right.</span></li>
+<li><code>SM-096</code><span>After results, sort every mistake into "didn't know" or "careless".</span></li>
+<li><code>SM-097</code><span>In the final week, practise under real exam conditions.</span></li>
+<li><code>SM-098</code><span>Write key formulas on your rough sheet as soon as the exam starts.</span></li>
+<li class="flag"><code>SM-099</code><span>Change an answer if you have a real reason to. Changed answers go from wrong to right more often than the other way.<span class="note">Corrected: the original said to always trust your first instinct. Research shows changed answers more often go from wrong to right.</span></span></li>
+<li><code>SM-100</code><span>Breathe slowly and sit up straight during the exam.</span></li>
+</ul></section>
+<section class="lib-group" data-area="grind" id="grind">
+<h2><svg class="ico" style="color:var(--accent)"><use href="#i-check"/></svg> The Grind Check-in <small>100 methods</small></h2>
+<h3 class="lib-sub">Daily</h3><ul class="lib-list">
+<li><code>GC-001</code><span>If you have a wearable, check your heart rate variability (HRV) on waking to see how recovered you are.</span></li>
+<li><code>GC-002</code><span>Weigh yourself every morning, same conditions, to build a weekly average.</span></li>
+<li><code>GC-003</code><span>Tick off your hardest task (the "frog") before 11am.</span></li>
+<li><code>GC-004</code><span>Log your protein against your target before bed.</span></li>
+<li><code>GC-005</code><span>Check your screen time daily and note how much went on scrolling.</span></li>
+<li><code>GC-006</code><span>Clear your flashcard reviews every day.</span></li>
+<li><code>GC-007</code><span>Do your skincare routine every day without breaking the streak.</span></li>
+<li><code>GC-008</code><span>Do a quick posture check every time you walk through a doorway.</span></li>
+<li><code>GC-009</code><span>Write three specific things you got done today.</span></li>
+<li><code>GC-010</code><span>Write tomorrow's plan tonight.</span></li>
+</ul>
+<h3 class="lib-sub">Weekly</h3><ul class="lib-list">
+<li><code>GC-011</code><span>Work out your 7-day average weight.</span></li>
+<li><code>GC-012</code><span>Look back at the week's decisions and how they turned out.</span></li>
+<li><code>GC-013</code><span>Empty every loose task and idea into one list.</span></li>
+<li><code>GC-014</code><span>Check your training volume went up this week.</span></li>
+<li><code>GC-015</code><span>Check your diet: were you more than 10% off on any day, and why?</span></li>
+<li><code>GC-016</code><span>Clean and reset your desk.</span></li>
+<li><code>GC-017</code><span>Meal-prep your protein for the week (chicken, soya, eggs, dal).</span></li>
+<li><code>GC-018</code><span>Check next week's calendar and protect your deep-work time.</span></li>
+<li><code>GC-019</code><span>Do the deeper grooming jobs: exfoliation, beard microneedling, haircut.</span></li>
+<li><code>GC-020</code><span>Grade the week from 1 to 10. If it's under 8, write down why.</span></li>
+</ul>
+<h3 class="lib-sub">Monthly</h3><ul class="lib-list">
+<li><code>GC-021</code><span>Measure your body fat (calipers or tape).</span></li>
+<li><code>GC-022</code><span>Take progress photos in the same light, distance and time.</span></li>
+<li><code>GC-023</code><span>Recalculate your calories from your new weight and body fat.</span></li>
+<li><code>GC-024</code><span>Check your daily work still points at your long-term goals.</span></li>
+<li><code>GC-025</code><span>Clear out your wardrobe: one in, one out.</span></li>
+<li><code>GC-026</code><span>Photograph skin marks to track whether they're fading.</span></li>
+<li><code>GC-027</code><span>Check your money: savings and spending.</span></li>
+<li><code>GC-028</code><span>Take a lighter training week every 4–6 weeks.</span></li>
+<li class="flag"><code>GC-029</code><span>Take one day with no screens and no junk food to reset.<span class="note">Reworded: 'dopamine fasting' doesn't literally reset brain receptors, but a screen-free day is still a good reset.</span></span></li>
+<li><code>GC-030</code><span>Clean up your digital life: files, downloads, backups.</span></li>
+</ul>
+<h3 class="lib-sub">Body warning signs</h3><ul class="lib-list">
+<li><code>GC-031</code><span>If your morning resting heart rate is 5+ beats above normal, you may be getting ill or overtrained.</span></li>
+<li><code>GC-032</code><span>If you use a sleep tracker, check you're getting decent deep sleep (trackers are only rough guides).</span></li>
+<li><code>GC-033</code><span>A sudden big drop in grip strength means you need rest.</span></li>
+<li><code>GC-034</code><span>If ankle or upper-back mobility drops, fix it before lifting heavy.</span></li>
+<li><code>GC-035</code><span>Notice your digestion. It tells you if your fibre and food are working.</span></li>
+<li><code>GC-036</code><span>Pale urine and springy skin mean you're hydrated.</span></li>
+<li><code>GC-037</code><span>A drop in sex drive can mean too much stress, too little sleep or eating too little.</span></li>
+<li><code>GC-038</code><span>Check your fasting blood sugar at least yearly. Normal is under 100 mg/dL. South Asians should test earlier and more often.</span></li>
+<li><code>GC-039</code><span>Never train through tendon or joint pain.</span></li>
+<li><code>GC-040</code><span>Keep your bedroom cool so your body can cool down for deep sleep.</span></li>
+</ul>
+<h3 class="lib-sub">Mind warning signs</h3><ul class="lib-list">
+<li><code>GC-041</code><span>Rate your motivation 1–5 daily. Constantly low scores mean burnout or the wrong goals.</span></li>
+<li><code>GC-042</code><span>Getting irritable? Usually sleep debt or a diet that's too harsh.</span></li>
+<li><code>GC-043</code><span>Brain fog means you're overloaded. Ease off.</span></li>
+<li><code>GC-044</code><span>When small habits start slipping, a bigger collapse usually follows. Catch it early.</span></li>
+<li><code>GC-045</code><span>Take ownership. Reject the "it's not my fault" story, even when it isn't.</span></li>
+<li><code>GC-046</code><span>If you never feel "in the zone", your work is either too easy or too hard.</span></li>
+<li><code>GC-047</code><span>Swap "I'm bad at this" for "I'm still learning this".</span></li>
+<li><code>GC-048</code><span>Don't let the grind cut you off from people. You need them.</span></li>
+<li><code>GC-049</code><span>Craving scrolling, sugar or gambling is a sign your willpower is drained.</span></li>
+<li><code>GC-050</code><span>When you're tired of it all, reread why you started.</span></li>
+</ul>
+<h3 class="lib-sub">Habit tricks</h3><ul class="lib-list">
+<li><code>GC-051</code><span>Habit stacking: attach a new habit to one you already do every day.</span></li>
+<li><code>GC-052</code><span>Temptation bundling: only allow your favourite podcast during cardio.</span></li>
+<li><code>GC-053</code><span>Design your space so the good choice is the easy one. No junk food at home.</span></li>
+<li><code>GC-054</code><span>Two-minute rule: if it takes under two minutes, do it now.</span></li>
+<li><code>GC-055</code><span>Never miss twice.</span></li>
+<li><code>GC-056</code><span>Plan it exactly: "I will do X at time Y in place Z."</span></li>
+<li><code>GC-057</code><span>Make good habits easy: lay out gym clothes, fill your water bottle the night before.</span></li>
+<li><code>GC-058</code><span>Make bad habits hard: delete social apps, unplug the TV, block websites.</span></li>
+<li><code>GC-059</code><span>Decide in advance, when you're calm, not when you're tired or hungry.</span></li>
+<li><code>GC-060</code><span>Forgive slips fast. Guilt just slows the comeback.</span></li>
+</ul>
+<h3 class="lib-sub">Goals</h3><ul class="lib-list">
+<li><code>GC-061</code><span>Set SMART goals: specific, measurable, achievable, relevant, with a deadline.</span></li>
+<li><code>GC-062</code><span>Focus on what you control (hours studied), not just the result (marks).</span></li>
+<li><code>GC-063</code><span>Break big goals into yearly, monthly and daily steps.</span></li>
+<li><code>GC-064</code><span>Write down what you're deliberately not doing.</span></li>
+<li><code>GC-065</code><span>Celebrate small wins. They keep you going.</span></li>
+<li><code>GC-066</code><span>Keep goals hard enough to be interesting, easy enough not to crush you.</span></li>
+<li><code>GC-067</code><span>Pick goals you actually want, not just for money or status.</span></li>
+<li><code>GC-068</code><span>Read your goals daily so you notice chances to act on them.</span></li>
+<li><code>GC-069</code><span>Don't announce goals too early. Talking about it can feel like doing it.</span></li>
+<li><code>GC-070</code><span>Drop a goal if you learn it was the wrong one.</span></li>
+</ul>
+<h3 class="lib-sub">Saving time</h3><ul class="lib-list">
+<li><code>GC-071</code><span>Check messages and email in two set windows a day.</span></li>
+<li><code>GC-072</code><span>Use text shortcuts for things you type often.</span></li>
+<li><code>GC-073</code><span>Watch lectures and videos at 1.5x to 2x.</span></li>
+<li><code>GC-074</code><span>Pay for help with tasks that aren't worth your time, when you can.</span></li>
+<li><code>GC-075</code><span>Give tasks a tight deadline. Work expands to fill the time you give it.</span></li>
+<li><code>GC-076</code><span>Eat the same few meals on workdays to cut decisions.</span></li>
+<li><code>GC-077</code><span>Learn keyboard shortcuts.</span></li>
+<li><code>GC-078</code><span>Keep a not-to-do list of your biggest time-wasters.</span></li>
+<li><code>GC-079</code><span>Focus on the 20% of work that gets 80% of the result.</span></li>
+<li><code>GC-080</code><span>Automate savings and bills.</span></li>
+</ul>
+<h3 class="lib-sub">Experimenting on yourself</h3><ul class="lib-list">
+<li><code>GC-081</code><span>Treat yourself like an experiment. Test, measure, adjust.</span></li>
+<li><code>GC-082</code><span>Change one thing at a time so you know what worked.</span></li>
+<li><code>GC-083</code><span>Give anything new 4–6 weeks before judging it.</span></li>
+<li><code>GC-084</code><span>Write down your starting numbers before you change anything.</span></li>
+<li><code>GC-085</code><span>Learn from people who've already solved your problem.</span></li>
+<li><code>GC-086</code><span>Read outside your field. The best ideas often come from elsewhere.</span></li>
+<li><code>GC-087</code><span>Expect plateaus. Progress comes in steps, not a smooth line.</span></li>
+<li><code>GC-088</code><span>Expect a dip when you switch to a better method. It passes.</span></li>
+<li><code>GC-089</code><span>Drop routines you love if the numbers say they stopped working.</span></li>
+<li><code>GC-090</code><span>Assume your current routine has a weak spot, and go looking for it.</span></li>
+</ul>
+<h3 class="lib-sub">The non-negotiables</h3><ul class="lib-list">
+<li><code>GC-091</code><span>Never cut sleep below 7–8 hours.</span></li>
+<li><code>GC-092</code><span>Stay hydrated.</span></li>
+<li><code>GC-093</code><span>Get daily sunlight and fresh air.</span></li>
+<li><code>GC-094</code><span>Move your body every day.</span></li>
+<li><code>GC-095</code><span>Eat enough. Crash diets backfire.</span></li>
+<li><code>GC-096</code><span>Look after your skin barrier.</span></li>
+<li><code>GC-097</code><span>Don't let chronic stress run unchecked.</span></li>
+<li><code>GC-098</code><span>Keep good posture to protect your spine.</span></li>
+<li><code>GC-099</code><span>Treat your time as your most valuable resource.</span></li>
+<li><code>GC-100</code><span>Do the work even when you don't feel like it. Discipline beats motivation.</span></li>
+</ul></section>
+<p class="lib-empty muted" hidden>Nothing matches that. Try a simpler word.</p>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="big">BTB</div>
+      <p>Becoming the Best. Willful self-reconstruction, primarily focused on brown people and open to everyone: brain, behaviour, looks and body.</p>
+      <p style="font-size:.85rem">Nothing here is medical advice. Talk to a doctor before starting supplements or medication, especially if you have a health condition or take other medicines.</p>
+    </div>
+    <div>
+      <h5>Pillars</h5>
+      <ul>
+        <li><a href="/brain">01 Brain</a></li>
+        <li><a href="/behaviour">02 Behaviour</a></li>
+        <li><a href="/looks">03 Looks</a></li>
+        <li><a href="/body">04 Body</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/protocols">Protocol library</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Credits</h5>
+      <ul>
+        <li>Brain and self-control routines adapted from the Project Chimera brain-training community</li>
+        <li>Photos from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>: Ashish Sangai, Nandkishore Sahu, Safia Shakil, Vikas Makwana, Fotos, Aditya Sethia, @nonresident, @edwardhowellphotography, @bskmadhu_15, @thevictorbarrios</li>
+        <li>A GZ Media project &middot; &copy; <span data-year>2026</span> BTB</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

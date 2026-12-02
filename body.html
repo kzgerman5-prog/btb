@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,63 +8,125 @@
 <meta property="og:title" content="Body — BTB">
 <meta property="og:description" content="The foundation for every pillar: sleep, training, food, hydration, supplements and blood work, written for South Asian bodies.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0d0c0a">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%23f2a40c'/%3E%3Ctext x='32' y='47' font-family='Impact,Arial Black,sans-serif' font-size='40' font-weight='900' text-anchor='middle' fill='%230d0c0a'%3EB%3C/text%3E%3C/svg%3E">
+<meta property="og:image" content="https://becomingthebest.vercel.app/og.png">
+<meta property="og:url" content="https://becomingthebest.vercel.app/body">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://becomingthebest.vercel.app/og.png">
+<link rel="canonical" href="https://becomingthebest.vercel.app/body">
+<meta name="theme-color" content="#0b0a08">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2a40c'/%3E%3Ctext x='32' y='47' font-family='Impact,Arial Black,sans-serif' font-size='40' font-weight='900' text-anchor='middle' fill='%230d0c0a'%3EB%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem("btb-look");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="/styles.css">
 <script src="/main.js"></script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V4.5A2.5 2.5 0 0 0 9 4z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/><path d="M12 8h2M12 13h3"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+  <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-egg" viewBox="0 0 24 24"><path d="M12 3c3.5 0 7 6 7 10.5A7 7 0 0 1 5 13.5C5 9 8.5 3 12 3z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 1 2-2h13v2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/><path d="M3 3l18 18"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.5 7-12 7-12z"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-3a2 2 0 0 0-4 0"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v7M8 22l4-7 4 7M7 11h10"/></symbol>
+  <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8 3l4 3 4-3 5 4-3 4-2-1v11H8V10l-2 1-3-4z"/></symbol>
+  <symbol id="i-steps" viewBox="0 0 24 24"><path d="M4 16c0-3 1-6 3-6s2 3 2 5-1 4-3 4-2-1-2-3zM15 9c0-3 1-6 3-6s2 3 2 5-1 4-3 4-2-1-2-3z"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h1M12 12h1M16 12h0M8 16h1M12 16h1M16 16h0"/></symbol>
+</svg>
 <a class="sr-skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="/" aria-label="BTB home"><span class="mark">BT<b>B</b></span><span class="sub">Becoming the Best</span></a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Pillars">
       <a href="/brain">Brain</a>
       <a href="/behaviour">Behaviour</a>
       <a href="/looks">Looks</a>
       <a href="/body" aria-current="page">Body</a>
+      <a href="/blog">Blog</a>
     </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch between dark and light look">
+      <span class="when-dark"><svg class="ico"><use href="#i-sun"/></svg><span class="label">Light look</span></span>
+      <span class="when-light"><svg class="ico"><use href="#i-moon"/></svg><span class="label">Dark look</span></span>
+    </button>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
   </div>
 </header>
 <main id="main">
 <section class="page-hero">
   <div class="wrap">
-    <p class="eyebrow">Pillar 04 &middot; The foundation</p>
-    <h1>Build the<br><em>body</em></h1>
-    <p class="lead">Zyzz rebuilt himself in the gym. But the body isn't only about looking aesthetic: it's the engine for your brain, your mood and your discipline. Get this right and every other pillar gets easier.</p>
-    <span class="num" aria-hidden="true">04</span>
+    <div>
+      <span class="eyebrow">Pillar 04</span>
+      <h1>Build the<br><em>body</em></h1>
+      <p class="lead">Zyzz rebuilt himself in the gym. But the body isn't only about looking aesthetic: it's the engine for your brain, your mood and your discipline.</p>
+    </div>
+    <figure><img src="/img/gym-bench-lg.jpg" alt="Man resting on a gym bench" fetchpriority="high"><span class="badge">04</span><figcaption>Photo: Nandkishore Sahu / Unsplash</figcaption></figure>
   </div>
 </section>
+
+<div class="wrap page-intro">
+  <div class="qs">
+    <div>
+      <span class="eyebrow">Quick start &middot; Beginner</span>
+      <h2>Stronger in 5 moves</h2>
+      <p>Short on time? Do these five things first. Everything below goes deeper.</p>
+    </div>
+    <ol>
+      <li><svg class="ico"><use href="#i-moon"/></svg><b>Sleep 7&ndash;9 hours</b><span>Same bedtime and wake time, weekends included.</span></li>
+      <li><svg class="ico"><use href="#i-dumbbell"/></svg><b>Lift 3 days a week</b><span>The <a href="#training">beginner full-body plan</a>.</span></li>
+      <li><svg class="ico"><use href="#i-egg"/></svg><b>1.6 g protein per kg</b><span>Spread over 4&ndash;5 meals. <a href="#food">Desi options</a></span></li>
+      <li><svg class="ico"><use href="#i-steps"/></svg><b>8,000&ndash;10,000 steps</b><span>Walk after meals. It matters more for South Asians.</span></li>
+      <li><svg class="ico"><use href="#i-calc"/></svg><b>Find your calories</b><span>Use the <a href="#calories">calculator</a>, then adjust weekly.</span></li>
+    </ol>
+  </div>
+  <div class="level-bar">
+    <p><span class="chip beg">Beginner</span> sections are where to start. <span class="chip adv">Advanced</span> sections go deeper when you're ready.</p>
+    <div class="seg" data-level-filter role="group" aria-label="Show sections">
+      <button type="button" data-mode="all" aria-pressed="true">Show everything</button>
+      <button type="button" data-mode="beginner" aria-pressed="false">Beginner only</button>
+    </div>
+  </div>
+</div>
 
 <div class="wrap article">
   <aside class="toc" aria-label="On this page">
     <p>On this page</p>
     <ol>
-      <li><a href="#sleep">1. Sleep</a></li>
-      <li><a href="#training">2. Exercise</a></li>
-      <li><a href="#food">3. Diet</a></li>
-      <li><a href="#calories">Calories &amp; fat loss</a></li>
-      <li><a href="#diets">Choosing a diet</a></li>
-      <li><a href="#bodyfat">Measure body fat</a></li>
-      <li><a href="#water">4. Hydration</a></li>
-      <li><a href="#supplements">5. Supplements</a></li>
-      <li><a href="#recovery">Recovery</a></li>
-      <li><a href="#meditation">6. Meditation</a></li>
-      <li><a href="#brown">South Asian bodies</a></li>
-      <li><a href="#sports">Sports routine</a></li>
+      <li class="beg"><a href="#sleep">1. Sleep</a></li>
+      <li class="beg"><a href="#training">2. Exercise</a></li>
+      <li class="beg"><a href="#food">3. Diet</a></li>
+      <li class="beg"><a href="#calories">Calories &amp; fat loss</a></li>
+      <li class="adv"><a href="#diets">Choosing a diet</a></li>
+      <li class="adv"><a href="#bodyfat">Measure body fat</a></li>
+      <li class="beg"><a href="#water">4. Hydration</a></li>
+      <li class="adv"><a href="#supplements">5. Supplements</a></li>
+      <li class="beg"><a href="#recovery">Recovery</a></li>
+      <li class="beg"><a href="#meditation">6. Meditation</a></li>
+      <li class="beg"><a href="#brown">South Asian bodies</a></li>
+      <li class="beg"><a href="#women">Women's health</a></li>
+      <li class="adv"><a href="#sports">Sports routine</a></li>
     </ol>
   </aside>
 
   <div class="prose">
     <p class="muted" style="font-size:1rem">Is breathwork useful? How much should you sleep, train, meditate? This page is how to set up your lifestyle so you're smarter, more disciplined and less tired. It's the precursor to everything else on BTB, so give it priority.</p>
 
-    <section id="sleep">
+    <section id="sleep" data-level="beginner">
       <p class="eyebrow">Fundamental 1</p>
-      <h2>Sleep</h2>
+      <h2>Sleep <span class="chip beg">Beginner</span></h2>
       <p>The most important single thing you can do in your life, and the most demonised. People will tell you to sleep less and work more. Ignore them.</p>
       <p>Cut 4 hours of sleep and the 4 hours you gain are nothing compared to the energy, focus and brainpower you lose for the rest of the day. Keep it up long enough and you'll feel like it no longer affects you, when really you've just got used to performing worse. Don't make sleeping less your advantage. <strong>Make sleeping perfectly every night your advantage.</strong> You won't regret it.</p>
       <h4>How to do it</h4>
@@ -76,9 +138,9 @@
       </ul>
     </section>
 
-    <section id="training">
+    <section id="training" data-level="beginner">
       <p class="eyebrow">Fundamental 2</p>
-      <h2>Exercise daily</h2>
+      <h2>Exercise daily <span class="chip beg">Beginner</span></h2>
       <p>Exercise improves blood flow to the brain, raises dopamine and other neurotransmitters, and increases BDNF, which helps you learn faster and get more from brain training. It improves mood, self-control, creativity and emotional regulation, and certainly improves parts of how your brain works.</p>
       <ul>
         <li><strong>Walk as much as possible.</strong> Don't sit for too long. Aim for 8,000&ndash;10,000 steps.</li>
@@ -120,9 +182,10 @@
       </div>
     </section>
 
-    <section id="food">
+    <section id="food" data-level="beginner">
       <p class="eyebrow">Fundamental 3</p>
-      <h2>Diet</h2>
+      <h2>Diet <span class="chip beg">Beginner</span></h2>
+      <figure class="fig"><img src="/img/tandoori-lg.jpg" alt="Tray of tandoori chicken" loading="lazy"><figcaption>Tandoori chicken: about 35 g of protein and almost no carbs. Photo: @bskmadhu_15 / Unsplash</figcaption></figure>
       <p>Pretty simple: eat healthy, get enough protein and healthy fats. The MIND diet and its variants are worth a look, but this really isn't complicated. You don't need to count calories.</p>
       <ul>
         <li><strong>80% of meals healthy.</strong> Every healthy meal has a good source of protein and a good source of fat.</li>
@@ -183,8 +246,8 @@
       </ul>
     </section>
 
-    <section id="calories">
-      <h2>Calories &amp; fat loss</h2>
+    <section id="calories" data-level="beginner">
+      <h2>Calories &amp; fat loss <span class="chip beg">Beginner</span></h2>
       <p>Whether you gain or lose weight comes down to <strong>energy balance</strong>, often called "calories in, calories out". Picture a scale: food on one side, the energy you burn on the other.</p>
       <h4>What you burn in a day (TDEE)</h4>
       <ul>
@@ -242,8 +305,8 @@
       </div>
     </section>
 
-    <section id="diets">
-      <h2>Choosing a diet</h2>
+    <section id="diets" data-level="advanced">
+      <h2>Choosing a diet <span class="chip adv">Advanced</span></h2>
       <p>Every diet that works does it the same way: it puts you in a deficit. The best diet is the one you can stick to. Here's how the popular ones compare.</p>
       <div class="table-wrap">
         <table>
@@ -266,8 +329,8 @@
       <p class="muted" style="font-size:.95rem">Calorie, diet and muscle sections adapted from the education posts of the Sets N Reps fitness community.</p>
     </section>
 
-    <section id="bodyfat">
-      <h2>Measure body fat</h2>
+    <section id="bodyfat" data-level="advanced">
+      <h2>Measure body fat <span class="chip adv">Advanced</span></h2>
       <p>The scale only tells you total weight. Building muscle while losing fat can leave it unchanged while you look completely different. Track body fat and measurements too.</p>
       <div class="table-wrap">
         <table>
@@ -336,15 +399,15 @@
       </ul>
     </section>
 
-    <section id="water">
+    <section id="water" data-level="beginner">
       <p class="eyebrow">Fundamental 4</p>
-      <h2>Hydration</h2>
+      <h2>Hydration <span class="chip beg">Beginner</span></h2>
       <p>Keep a filled water bottle next to you at all times and you'll intuitively drink enough. Don't overthink it. In South Asian heat, or if you're training or taking creatine, drink more.</p>
     </section>
 
-    <section id="supplements">
+    <section id="supplements" data-level="advanced">
       <p class="eyebrow">Fundamental 5</p>
-      <h2>Supplements</h2>
+      <h2>Supplements <span class="chip adv">Advanced</span></h2>
       <p><strong>First, look at your diet</strong> and see what you regularly miss and can't or don't want to get from food. Supplement that, in a form that's potent and absorbs well (D3 for vitamin D, triglyceride-form omega-3, and so on). Store them properly, ideally somewhere cool and dark.</p>
       <p>For performance, there aren't many supplements that work without side effects. The things that really work, like Adderall, can also ruin lives. Many others are placebo or don't work for most people. Fix your deficiencies; beyond that most of it isn't worth the money. These are the ones most likely to work with low risk:</p>
       <div class="table-wrap">
@@ -375,8 +438,8 @@
       </div>
     </section>
 
-    <section id="recovery">
-      <h2>Recovery</h2>
+    <section id="recovery" data-level="beginner">
+      <h2>Recovery <span class="chip beg">Beginner</span></h2>
       <p>Muscle grows when you rest, not when you train. Recovery is part of the program.</p>
       <ul>
         <li><strong>Sleep 7&ndash;8 hours, always.</strong> Short sleep pushes your body towards losing muscle and storing fat.</li>
@@ -392,14 +455,14 @@
       </ul>
     </section>
 
-    <section id="meditation">
+    <section id="meditation" data-level="beginner">
       <p class="eyebrow">Fundamental 6</p>
-      <h2>Meditation</h2>
+      <h2>Meditation <span class="chip beg">Beginner</span></h2>
       <p>Should you meditate? Depends why. Most of what people meditate for is already covered by the routines on this site, especially the <a href="/behaviour#inner">inner-control training</a>. If you have spiritual goals, an existing habit, or a goal the routines don't cover, add it, but be careful. Starting too much at once makes you less consistent and kills motivation. <strong>Consistency is more important than everything else.</strong></p>
     </section>
 
-    <section id="brown">
-      <h2>South Asian bodies</h2>
+    <section id="brown" data-level="beginner">
+      <h2>South Asian bodies <span class="chip beg">Beginner</span></h2>
       <p>South Asians develop type 2 diabetes and heart disease at a lower body weight and younger age than many other groups. A "normal" BMI on a Western chart can still mean too much fat around your organs. That doesn't make it fate. It just means you should use the right numbers.</p>
       <div class="stat-row">
         <div class="stat"><b>23+</b><span>BMI where health risk rises for Asians (vs 25 on standard charts)</span></div>
@@ -418,8 +481,41 @@
       <p>Strength training, walking after meals and getting your waist down are the strongest tools you have against all of this.</p>
     </section>
 
-    <section id="sports">
-      <h2>Sports routine</h2>
+    <section id="women" data-level="beginner">
+      <h2>Women's health <span class="chip beg">Beginner</span></h2>
+      <p>Everything on this page applies to women too. A few things matter extra, especially for South Asian women.</p>
+      <h3>Check your iron</h3>
+      <p>In India's last national family health survey (NFHS-5), more than half of women aged 15&ndash;49 were anaemic. Low iron shows up as tiredness, breathlessness on stairs, pale skin, hair fall and brittle nails, and it quietly wrecks your training and focus.</p>
+      <ul>
+        <li>Ask for <strong>haemoglobin and ferritin</strong> in your blood test. Ferritin shows your iron stores before you're fully anaemic.</li>
+        <li>Eat iron-rich food (red meat, eggs, chicken liver, rajma, chana, spinach) with something containing vitamin C, like lemon, amla or tomato.</li>
+        <li>Keep chai and coffee away from meals by an hour or so. They block iron absorption.</li>
+        <li>Only take iron tablets if a test shows you need them, and follow the dose your doctor gives.</li>
+      </ul>
+      <h3>PCOS</h3>
+      <p>Polycystic ovary syndrome is common in South Asian women and closely tied to insulin resistance. Signs include irregular or missed periods, acne along the jaw, extra facial or body hair, thinning hair on the head, and weight gain around the waist.</p>
+      <ul>
+        <li>See a gynaecologist if you recognise yourself here. It's diagnosed with a scan and blood tests, and it's very manageable.</li>
+        <li>Strength training, walking after meals and plenty of protein all improve insulin sensitivity, which is the core problem.</li>
+        <li>Losing even 5&ndash;10% of body weight, if you're above a healthy weight, often brings periods back to normal.</li>
+      </ul>
+      <h3>Training</h3>
+      <ul>
+        <li><strong>Lifting won't make you bulky.</strong> Women build muscle much more slowly than men. What you'll get is a firmer, stronger shape and better posture.</li>
+        <li><strong>Same protein target:</strong> about 1.6 g per kg of body weight.</li>
+        <li><strong>You can train through your period.</strong> Go lighter on days you feel rough, but there's no need to stop.</li>
+        <li><strong>Protect your bones:</strong> lifting, calcium (curd, paneer, milk, ragi) and vitamin D all count, and South Asian women often run low on vitamin D.</li>
+      </ul>
+      <h3>Hair fall</h3>
+      <p>Common causes are low ferritin, thyroid problems, PCOS, crash dieting and stress. Shedding for a few months after having a baby is normal. Get the blood tests from the <a href="#brown">list above</a> before buying hair products.</p>
+      <div class="callout warn">
+        <span class="tag">Pregnant or trying?</span>
+        <p>Talk to your doctor before taking any supplement, and avoid retinoids, minoxidil and high-dose vitamin A.</p>
+      </div>
+    </section>
+
+    <section id="sports" data-level="advanced">
+      <h2>Sports routine <span class="chip adv">Advanced</span></h2>
       <p>For athletes who want more endurance (mental and physical, without doing more push-ups), faster reactions and better coordination. It overlaps with the <a href="/brain#routine">Brain routine</a>.</p>
       <div class="routine">
         <div class="routine-head"><h4>"I want to be better at sports"</h4><span>6 days / week, Sunday off</span></div>
@@ -445,7 +541,6 @@
       <div class="big">BTB</div>
       <p>Becoming the Best. Willful self-reconstruction, primarily focused on brown people and open to everyone: brain, behaviour, looks and body.</p>
       <p style="font-size:.85rem">Nothing here is medical advice. Talk to a doctor before starting supplements or medication, especially if you have a health condition or take other medicines.</p>
-      <button class="theme-btn" type="button">Switch light / dark</button>
     </div>
     <div>
       <h5>Pillars</h5>
@@ -454,14 +549,16 @@
         <li><a href="/behaviour">02 Behaviour</a></li>
         <li><a href="/looks">03 Looks</a></li>
         <li><a href="/body">04 Body</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/protocols">Protocol library</a></li>
       </ul>
     </div>
     <div>
       <h5>Credits</h5>
       <ul>
         <li>Brain and self-control routines adapted from the Project Chimera brain-training community</li>
-        <li>A GZ Media project</li>
-        <li>&copy; <span data-year>2026</span> BTB</li>
+        <li>Photos from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>: Ashish Sangai, Nandkishore Sahu, Safia Shakil, Vikas Makwana, Fotos, Aditya Sethia, @nonresident, @edwardhowellphotography, @bskmadhu_15, @thevictorbarrios</li>
+        <li>A GZ Media project &middot; &copy; <span data-year>2026</span> BTB</li>
       </ul>
     </div>
   </div>

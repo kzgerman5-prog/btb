@@ -1,57 +1,29 @@
 # BTB — Becoming the Best
 
-A static website with five pages: Home, Brain, Behaviour, Looks and Body. No build step and no dependencies.
+Live: https://becomingthebest.vercel.app
+
+A static site: home, four pillar pages (Brain, Behaviour, Looks, Body), a blog, and a searchable protocol library.
+Two looks (dark and light) switch with the button in the header.
+
+## How it deploys
+
+Pushing to the `main` branch of GitHub (kzgerman5-prog/btb) redeploys automatically on Vercel.
+During the deploy, `scripts/build.sh` copies the site into `dist/` and downloads the photos listed in
+`images.txt` from Unsplash into `dist/img/`, so the live site serves its own copies.
 
 ## Files
 
 | File | What it is |
 | --- | --- |
-| `index.html` | Home: manifesto, why BTB, the four pillars, the rules |
-| `brain.html` | Pillar 01: brain-training routine, tools, evidence, supplements |
-| `behaviour.html` | Pillar 02: inner-control training, discipline, speaking, presence, social, family |
-| `looks.html` | Pillar 03: skin, even tone, hair, beard, grooming, face, style |
-| `body.html` | Pillar 04: sleep, exercise, diet, hydration, supplements, South Asian health, sports |
-| `404.html` | Page-not-found page |
-| `styles.css` | Shared styles for every page |
-| `main.js` | Mobile menu, light/dark switch, copy buttons, table-of-contents highlighting |
-| `vercel.json` | Vercel settings (clean URLs like `/brain` instead of `/brain.html`) |
+| `index.html` | Home |
+| `brain.html`, `behaviour.html`, `looks.html`, `body.html` | The four pillars |
+| `blog/` | Blog index and posts |
+| `protocols.html` | All 700 methods, searchable |
+| `styles.css` | Styles for both looks |
+| `main.js` | Look toggle, Beginner filter, calculators, library search |
+| `images.txt` | Photo list (name + Unsplash photo id) |
+| `og.png` | Image shown when the link is shared |
 
-## Deploy to Vercel
+## Previewing locally
 
-### Option A: Vercel CLI (fastest)
-
-You need Node.js installed. In a terminal, from this folder:
-
-```
-npx vercel login
-npx vercel
-npx vercel --prod
-```
-
-The first `npx vercel` asks a few questions. Accept the defaults; there is no build command and the output directory is the folder itself. `--prod` gives you the live URL.
-
-### Option B: GitHub + Vercel dashboard
-
-1. Create a new GitHub repository and upload every file in this folder.
-2. Go to vercel.com, choose **Add New → Project**, and import the repository.
-3. Leave Framework Preset as **Other**, no build command, then **Deploy**.
-
-Every push to the repository redeploys the site automatically.
-
-## Editing
-
-Each page is plain HTML. To change text, open the page in any editor and edit it. The header and footer are repeated in each page, so a change there needs making in all five pages.
-
-## Preview locally
-
-Pages use links like `/brain`, which need a local server rather than double-clicking the file:
-
-```
-npx vercel dev
-```
-
-or
-
-```
-npx serve .
-```
+Photos only appear after the build step. Run `bash scripts/build.sh`, then `npx serve dist`.
