@@ -18,15 +18,15 @@
       });
     }
 
-    // Look toggle: dark (bold) <-> light (magazine)
+    // Mode toggle: dark (default) <-> light. Same design, different colours.
     var themeBtn = document.querySelector(".theme-toggle");
     if (themeBtn) {
       themeBtn.addEventListener("click", function () {
         var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
         root.setAttribute("data-theme", next);
-        store.set("btb-look", next);
+        store.set("btb-mode", next);
         var meta = document.querySelector('meta[name="theme-color"]');
-        if (meta) meta.setAttribute("content", next === "light" ? "#f7f2ea" : "#0b0a08");
+        if (meta) meta.setAttribute("content", next === "light" ? "#f6f1e7" : "#0b0a08");
       });
     }
 
