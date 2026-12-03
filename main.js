@@ -47,8 +47,8 @@
     // Money: three tracks, tap or swipe to switch, remembered per visitor
     var tracks = document.querySelector("[data-tracks]");
     if (tracks) {
-      var tabs = Array.prototype.slice.call(tracks.querySelectorAll('[role="tab"]'));
-      var panels = Array.prototype.slice.call(tracks.querySelectorAll('[role="tabpanel"]'));
+      var tabs = Array.prototype.slice.call(tracks.querySelectorAll('.track-tabs [role="tab"]'));
+      var panels = Array.prototype.slice.call(tracks.querySelectorAll('.track-panel'));
       var order = tabs.map(function (t) { return t.dataset.track; });
       var current = order[0];
       var show = function (name, dir, focus) {
@@ -97,6 +97,34 @@
       });
       show(store.get("btb-track") || order[0], 0);
     }
+
+    // Money: student / job sub-tabs inside the "short on time" track
+    document.querySelectorAll("[data-subtabs]").forEach(function (bar) {
+      var btns = Array.prototype.slice.call(bar.querySelectorAll("[data-sub]"));
+      var subs = Array.prototype.slice.call(bar.parentElement.querySelectorAll(".subpanel[data-sub]"));
+      var pick = function (name, focus) {
+        if (!btns.some(function (b) { return b.dataset.sub === name; })) name = btns[0].dataset.sub;
+        btns.forEach(function (b) {
+          var on = b.dataset.sub === name;
+          b.setAttribute("aria-selected", on ? "true" : "false");
+          b.tabIndex = on ? 0 : -1;
+          if (on && focus) b.focus();
+        });
+        subs.forEach(function (s) { s.hidden = s.dataset.sub !== name; });
+        store.set("btb-sub", name);
+      };
+      btns.forEach(function (b, i) {
+        b.addEventListener("click", function () { pick(b.dataset.sub); });
+        b.addEventListener("keydown", function (e) {
+          if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+            e.preventDefault(); e.stopPropagation();
+            var j = (i + (e.key === "ArrowRight" ? 1 : -1) + btns.length) % btns.length;
+            pick(btns[j].dataset.sub, true);
+          }
+        });
+      });
+      pick(store.get("btb-sub") || btns[0].dataset.sub);
+    });
 
     // Nav dropdown: tap to open on touch screens
     document.querySelectorAll(".nav-group > a").forEach(function (a) {

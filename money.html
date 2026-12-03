@@ -113,6 +113,7 @@
     <ol>
       <li class="beg"><a href="#tracks">Pick your track</a></li>
       <li class="beg"><a href="#skills">Skills that pay</a></li>
+      <li class="beg"><a href="#setup">Get set up: PAN, bank, broker</a></li>
       <li class="beg"><a href="#budget">Know where it goes</a></li>
       <li class="beg"><a href="#emergency">Emergency fund</a></li>
       <li class="beg"><a href="#debt">Debt traps</a></li>
@@ -138,7 +139,7 @@
       <div class="tracks" data-tracks>
         <div class="track-tabs" role="tablist" aria-label="Money tracks">
           <button type="button" role="tab" id="tab-zero" aria-controls="panel-zero" aria-selected="true" data-track="zero"><b>Starting from zero</b><span>No job, little money, but time</span></button>
-          <button type="button" role="tab" id="tab-time" aria-controls="panel-time" aria-selected="false" data-track="time"><b>Short on time</b><span>Student or full-time job</span></button>
+          <button type="button" role="tab" id="tab-time" aria-controls="panel-time" aria-selected="false" data-track="time"><b>Short on time</b><span>Student, or working a job</span></button>
           <button type="button" role="tab" id="tab-earning" aria-controls="panel-earning" aria-selected="false" data-track="earning"><b>Already earning a bit</b><span>Part-time job, want more</span></button>
         </div>
         <p class="swipe-hint">Swipe to switch tracks</p>
@@ -186,42 +187,93 @@
 
         <!-- Track B -->
         <div class="track-panel" role="tabpanel" id="panel-time" aria-labelledby="tab-time" data-track="time" hidden>
-          <p class="track-for"><strong>This is you if:</strong> you're a student or have a full-time job. You don't have many spare hours, but you need or want more money.</p>
-          <p>Your limit is time, not opportunity. So the goal is different: <strong>earn more per hour, and grow your main income first.</strong> For most people, the main job or degree is the biggest lever by far.</p>
-          <ol class="steps">
-            <li>
-              <h3>Grow your main income first</h3>
-              <ul>
-                <li><strong>Students:</strong> your degree plus real skills plus internships is your income engine. One good internship beats a year of random gig work. Apply early and widely, including to startups that don't advertise.</li>
-                <li><strong>Working:</strong> the biggest raises usually come from switching jobs or getting promoted, not side hustles. Learn the one skill that makes you more valuable in your field, and update your CV and LinkedIn every few months.</li>
-                <li><strong>Ask for more.</strong> Most brown kids accept the first offer. See <a href="#ask">how to negotiate</a> below.</li>
-              </ul>
-            </li>
-            <li>
-              <h3>Do a time audit</h3>
-              <p>For one week, write down where your hours actually go. Most people find 1&ndash;2 hours a day hiding in scrolling and YouTube. That's 7&ndash;14 hours a week, which is plenty for a side gig.</p>
-            </li>
-            <li>
-              <h3>One small side gig, 5&ndash;8 hours a week</h3>
-              <p>Pick something close to what you already know, so you're not starting from zero:</p>
-              <ul>
-                <li>Tutoring in your strong subject (online or offline). Pays well per hour and needs no setup.</li>
-                <li>A freelance version of your degree skill: coding, CAD design, writing, design.</li>
-                <li>A <strong>productised service</strong>: one fixed offer at one fixed price, like "a 5-page website in 7 days for ₹15,000". Easier to sell and fit into evenings than open-ended work.</li>
-              </ul>
-            </li>
-            <li>
-              <h3>Protect what matters</h3>
-              <p>If the side gig is wrecking your sleep, grades or main job, it's costing you more than it pays. Cap it, and drop it during exams or crunch time.</p>
-            </li>
-            <li>
-              <h3>Automate the money</h3>
-              <p>On the day money comes in, move a fixed amount to savings and to a monthly SIP automatically. If you never see it, you don't spend it.</p>
-            </li>
-          </ol>
-          <div class="callout ok">
-            <span class="tag">For students</span>
-            <p>Hackathons, open-source contributions, campus ambassador roles, research assistant work and summer freelancing all build your CV <em>and</em> pay sometimes. Prioritise things that make next year's opportunities bigger.</p>
+          <p class="track-for"><strong>This is you if:</strong> most of your day already goes to something: college, school, or a job. But these are two very different situations, so pick yours.</p>
+          <div class="subtabs" data-subtabs role="tablist" aria-label="Student or working">
+            <button type="button" role="tab" aria-selected="true" data-sub="student"><b>I'm a student</b><span>My time earns a degree, not money</span></button>
+            <button type="button" role="tab" aria-selected="false" data-sub="job"><b>I have a job</b><span>My time already earns money</span></button>
+          </div>
+
+          <div class="subpanel" data-sub="student">
+            <p>Your days go to a degree, which pays later, not now. That's fine, but it's a trap if it's the <em>only</em> thing you build. Plenty of toppers graduate with good marks and zero skills anyone pays for.</p>
+            <div class="callout">
+              <span class="tag">The rule</span>
+              <p><strong>Academics first, but not academics only.</strong> Good marks open doors: placements, scholarships, a master's abroad. But marks alone rarely make you money. Any spare time, even an hour a day, should go into one skill that does.</p>
+            </div>
+            <ol class="steps">
+              <li>
+                <h3>Keep your grades solid, not perfect</h3>
+                <p>Aim for "comfortably good", not topper at any cost. The difference between an 8 and a 9 CGPA rarely changes your life. The difference between having a real skill and not having one often does.</p>
+              </li>
+              <li>
+                <h3>Find your spare hours</h3>
+                <p>For one week, write down where your hours actually go. Commutes, free periods, the hour after dinner, weekends. Most students find 10&ndash;15 hours a week without touching study time or sleep.</p>
+              </li>
+              <li>
+                <h3>Learn one money skill on the side</h3>
+                <p>Pick something from the <a href="#skills">skills list</a>, ideally one that connects to your degree (coding for CS, CAD for mechanical, design for architecture, writing for arts). One hour a day for a year is over 350 hours. That's enough to get genuinely good.</p>
+              </li>
+              <li>
+                <h3>Get paid internships early</h3>
+                <p>Don't wait for final year. Many companies and startups take students from second year. Check Internshala, LinkedIn and your college placement cell, and email startups directly. Paid internships give you money, a CV line and a reference at the same time.</p>
+              </li>
+              <li>
+                <h3>Earn in ways that fit around classes</h3>
+                <ul>
+                  <li><strong>Tutoring:</strong> the most common student income in India. School students in your strong subject, at home or online.</li>
+                  <li><strong>Freelancing on weekends:</strong> small projects in your skill. Start with seniors, relatives and local businesses.</li>
+                  <li><strong>Campus work:</strong> research assistant for a professor, lab help, teaching assistant, campus ambassador programmes, event work.</li>
+                  <li><strong>Competitions:</strong> hackathons, case competitions and design contests often have cash prizes, and look great on a CV.</li>
+                  <li><strong>Scholarships:</strong> money you don't have to earn. Check the National Scholarship Portal, your state's portal and private scholarships every year.</li>
+                </ul>
+              </li>
+              <li>
+                <h3>Part-time jobs: uncommon, but possible</h3>
+                <p>Unlike in the US or UK, part-time jobs alongside college are rare in India, and many families see them as a distraction. But they exist, especially in bigger cities: retail stores, cafes, sports stores, call centres, events, and delivery apps if you're 18+. If you can do one without hurting your studies or sleep, it teaches you things classrooms don't: dealing with customers, showing up on time, handling pressure.</p>
+              </li>
+              <li>
+                <h3>Know when to pause</h3>
+                <p>Exam season, placements and big project deadlines come first. Pause side work then, and pick it back up after. A side income that costs you your degree isn't worth it.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="subpanel" data-sub="job" hidden>
+            <p>Your time already earns money. Your limit is hours, not opportunity. So the goal is to <strong>grow your main income first, then add a small side stream</strong>. For most people, the main job is by far the biggest lever.</p>
+            <ol class="steps">
+              <li>
+                <h3>Understand your salary</h3>
+                <p>CTC (cost to company) isn't what reaches your bank. Look at your payslip: basic pay, allowances, PF deductions, tax. Know your actual in-hand amount, and pick the income tax regime that works out better for you each year.</p>
+              </li>
+              <li>
+                <h3>Grow the main income</h3>
+                <ul>
+                  <li><strong>Get better at the job.</strong> Learn the one skill your boss values most and that's hard to replace.</li>
+                  <li><strong>Make your work visible.</strong> Keep a list of results with numbers ("cut report time by 40%"). Bring it to appraisals.</li>
+                  <li><strong>Switch jobs when it makes sense.</strong> The biggest jumps in pay usually come from moving to a new company, not yearly appraisals. Update your CV and LinkedIn every few months, even when you're happy.</li>
+                  <li><strong>Negotiate every offer.</strong> See <a href="#ask">how to ask for more</a>.</li>
+                </ul>
+              </li>
+              <li>
+                <h3>Do a time audit</h3>
+                <p>For one week, write down where your free hours go. Most people find 1&ndash;2 hours a day in scrolling and YouTube. That's 7&ndash;14 hours a week.</p>
+              </li>
+              <li>
+                <h3>Add one small side stream, 5&ndash;8 hours a week</h3>
+                <ul>
+                  <li>A freelance version of your job skill.</li>
+                  <li>Weekend tutoring or coaching.</li>
+                  <li>A <strong>productised service</strong>: one fixed offer at one fixed price, like "a 5-page website in 7 days for ₹15,000". Easier to fit into evenings than open-ended work.</li>
+                </ul>
+              </li>
+              <li>
+                <h3>Check your contract first</h3>
+                <p>Some companies, especially in IT, don't allow side work ("moonlighting") or ban work that competes with them. Read your employment contract before taking on clients.</p>
+              </li>
+              <li>
+                <h3>Automate on salary day</h3>
+                <p>Set up an automatic transfer to savings and a monthly SIP for the day after your salary arrives. If you never see it, you don't spend it.</p>
+              </li>
+            </ol>
           </div>
         </div>
 
@@ -292,6 +344,69 @@
         <li><strong>Then stop talking.</strong> Silence is fine.</li>
         <li>If salary can't move, ask about other things: joining bonus, learning budget, faster review, remote days.</li>
       </ul>
+    </section>
+
+    <section id="setup" data-level="beginner">
+      <h2>Get set up: PAN, bank, broker <span class="chip beg">Beginner</span></h2>
+      <p>Before you can earn properly, get paid by clients or invest a single rupee, you need the basic paperwork. Do this once, early.</p>
+
+      <h3>1. A bank account in your name</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Your age</th><th>What you can have</th></tr></thead>
+          <tbody>
+            <tr><td>Under 10</td><td>A minor account run by a parent or guardian.</td></tr>
+            <tr><td>10 to 17</td><td>Since July 2025, RBI lets banks allow you to run your own account, within limits the bank sets (no overdraft). Not every bank offers it, so ask. Otherwise a guardian runs it with you.</td></tr>
+            <tr><td>18+</td><td>A normal account fully in your name. If you had a minor account, the bank updates it with your new signature and details.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>You'll need Aadhaar and PAN for KYC. Turn on UPI and keep this account separate from your spending if you can.</p>
+
+      <h3>2. A PAN card</h3>
+      <p>PAN is your income tax ID, and you need it for almost everything money-related: opening a demat or trading account, mutual fund KYC, getting paid by many clients, filing taxes, and large deposits and purchases.</p>
+      <ul>
+        <li><strong>18+:</strong> apply yourself. If your Aadhaar is linked to your mobile number, you can get an instant e-PAN free on the income tax website.</li>
+        <li><strong>Under 18:</strong> a parent or guardian applies on your behalf. You'll get a PAN in your name, and you update it with your photo and signature when you turn 18.</li>
+        <li><strong>Link PAN with Aadhaar.</strong> An unlinked PAN can become inoperative.</li>
+      </ul>
+
+      <h3>3. A broker (demat and trading account)</h3>
+      <p>To invest in index funds, mutual funds or shares, you need an account with a SEBI-registered broker. The big names in India:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Broker</th><th>Why people use it</th></tr></thead>
+          <tbody>
+            <tr><td>Zerodha</td><td>Many investors' first recommendation: low costs, a clean no-nonsense app, and Zerodha Varsity, a free course on investing. Mutual funds through its Coin app are direct plans with no commission.</td></tr>
+            <tr><td>Groww</td><td>India's biggest broker by active clients. Very beginner-friendly, especially for mutual funds and SIPs.</td></tr>
+            <tr><td>Angel One</td><td>The second-biggest by active clients. Lots of research and tools.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>For a simple monthly SIP into an index fund, any of these works fine. Pick one, keep it simple, and don't let any app talk you into trading F&amp;O.</p>
+
+      <h3>Under 18? Here's how investing works</h3>
+      <ul>
+        <li>A parent or guardian opens a <strong>minor account</strong> for you. You both need a PAN, and you need a bank account in your name.</li>
+        <li>At Zerodha, a minor account can invest in <strong>mutual funds</strong> (including index funds). Minors can't place F&amp;O or intraday trades, and can't buy shares directly. Shares can only be transferred in, for example as a gift from a parent.</li>
+        <li>When you turn 18, you complete a fresh KYC and convert it into a normal account in your own name.</li>
+        <li>Until then, you can also ask a parent to start a SIP for you in their name. Just agree on whose money it is.</li>
+      </ul>
+
+      <h3>Not in India?</h3>
+      <p>The idea is the same everywhere: a tax-friendly account, low-cost index funds, a regulated broker.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Country</th><th>Look into</th></tr></thead>
+          <tbody>
+            <tr><td>USA</td><td>Fidelity, Charles Schwab or Vanguard for low-cost index funds. Fidelity has a Youth Account for 13&ndash;17 year olds with a parent. A Roth IRA is worth learning about once you have earned income.</td></tr>
+            <tr><td>UK</td><td>A Stocks &amp; Shares ISA (tax-free growth) with Vanguard UK, Trading 212 or Freetrade. Under 18: a Junior ISA opened by a parent.</td></tr>
+            <tr><td>Canada</td><td>A TFSA (tax-free savings account) with Wealthsimple or Questrade.</td></tr>
+            <tr><td>Elsewhere</td><td>Use a broker regulated by your country's financial regulator, and look for low-cost index funds or ETFs.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="font-size:.9rem">In India and want US stocks? Platforms like INDmoney and Vested let you invest abroad under RBI's Liberalised Remittance Scheme. Get comfortable with Indian index funds first.</p>
     </section>
 
     <section id="budget" data-level="beginner">
@@ -437,18 +552,85 @@
 
     <section id="zero-to-one" data-level="advanced">
       <h2>Zero to One <span class="chip adv">Advanced</span></h2>
-      <p><em>Zero to One</em>, by PayPal co-founder Peter Thiel, isn't about personal money. It's about building companies that create something genuinely new. Read it once you're thinking beyond freelancing. The core ideas:</p>
+      <p><em>Zero to One</em> (2014) is by Peter Thiel, who co-founded PayPal and Palantir and was the first outside investor in Facebook. It grew out of a class he taught at Stanford, written up by his student Blake Masters. It isn't a personal finance book. It's about how to build a company that creates something genuinely new. Read it once you're thinking beyond freelancing.</p>
+      <div class="callout">
+        <span class="tag">The one-line version</span>
+        <p>Don't compete. Build something so new and so much better that nobody else is really doing it, start in a tiny market you can own, and plan seriously for the long term.</p>
+      </div>
+
+      <h3>The big ideas, chapter by chapter</h3>
       <ol class="steps">
-        <li><h3>0 to 1 beats 1 to n</h3><p>Copying what already works (1 to n) adds a bit more of the same. Creating something new (0 to 1) is where outsized value comes from.</p></li>
-        <li><h3>Competition is for losers</h3><p>Businesses fighting in crowded markets compete their profits away. Aim to be so good at one thing that you have no real competitor.</p></li>
-        <li><h3>Start small, then dominate</h3><p>Own a tiny market completely, then expand. Amazon started with only books.</p></li>
-        <li><h3>Build something hard to copy</h3><p>Technology roughly 10 times better than the alternative, network effects (more valuable as more people use it), economies of scale, and a strong brand.</p></li>
-        <li><h3>Find a secret</h3><p>Ask yourself: "What important truth do very few people agree with me on?" The best opportunities come from things others haven't noticed yet.</p></li>
-        <li><h3>Have a definite plan</h3><p>Don't just keep options open and hope. Pick a direction and commit to it.</p></li>
-        <li><h3>Respect the power law</h3><p>A few bets produce almost all the results, in startups, investing and careers. Focus on the one thing that could matter most.</p></li>
-        <li><h3>Distribution matters as much as the product</h3><p>Great products fail if nobody knows how to sell them. Sales is a skill, not a dirty word.</p></li>
-        <li><h3>Get the foundations right</h3><p>Who you start with and how you split ownership is nearly impossible to fix later. Choose co-founders carefully.</p></li>
+        <li><h3>Zero to one vs one to n</h3><p>Doing what already works, in more places (one to n), is copying. It spreads things around. Doing something new (zero to one) creates something that didn't exist. Thiel's point: most real progress, and most real wealth, comes from the second.</p><p class="muted"><strong>For you:</strong> another generic agency or clothing brand is "one to n". Ask what you could do that nobody's doing yet.</p></li>
+        <li><h3>The contrarian question</h3><p>His favourite interview question: <em>"What important truth do very few people agree with you on?"</em> It's hard because the answer has to be both true and unpopular. Good businesses are built on an answer to it.</p></li>
+        <li><h3>Lessons from the dot-com crash</h3><p>After 2000, Silicon Valley learned four lessons: move in small steps, stay flexible, improve on competitors, focus on product not sales. Thiel argues the opposite is usually closer to the truth: bold plans beat tiny steps, a definite plan beats endless flexibility, a new market beats a crowded one, and sales matters as much as product.</p></li>
+        <li><h3>Competition is for losers</h3><p>In a perfectly competitive market, everyone makes roughly zero profit. Every restaurant on a busy street is fighting for the same customers. A company with a "monopoly" (being the only real option for what it does) can earn profits, plan long term, pay people well and invest in new things. Google is his example.</p><p><strong>The lies companies tell:</strong> competitive businesses pretend their market is tiny and special ("the only British restaurant in Palo Alto"). Monopolies pretend their market is huge and crowded, to avoid looking like monopolies.</p></li>
+        <li><h3>What makes a business hard to copy</h3>
+          <div class="table-wrap"><table><thead><tr><th>Trait</th><th>What it means</th></tr></thead><tbody>
+            <tr><td>Proprietary technology</td><td>About 10 times better than the next best option, not slightly better.</td></tr>
+            <tr><td>Network effects</td><td>More valuable as more people use it, like WhatsApp or a marketplace.</td></tr>
+            <tr><td>Economies of scale</td><td>Gets cheaper to run per customer as it grows, like software.</td></tr>
+            <tr><td>Branding</td><td>A strong, real brand, built on something underneath it.</td></tr>
+          </tbody></table></div>
+        </li>
+        <li><h3>Start small, then expand</h3><p>Pick a market so small you can dominate it quickly, then widen in circles. Amazon started with books. Facebook started with one university. PayPal started with eBay power sellers. Don't "disrupt" big players head on; you'll just attract a fight.</p></li>
+        <li><h3>Last mover advantage</h3><p>Being first doesn't matter. Being the last one standing, the one that's still dominant years later, does. Most of a great company's value comes from profits far in the future, so durability is everything.</p></li>
+        <li><h3>You are not a lottery ticket</h3><p>Thiel splits attitudes to the future into four boxes:</p>
+          <div class="table-wrap"><table><thead><tr><th></th><th>Definite (has a plan)</th><th>Indefinite (no plan)</th></tr></thead><tbody>
+            <tr><td>Optimistic</td><td>"The future will be better, and here's how we'll build it." Thiel's ideal.</td><td>"Things will work out somehow." Keep options open, hope.</td></tr>
+            <tr><td>Pessimistic</td><td>"The future will be worse, so prepare carefully."</td><td>"Things will get worse, and there's nothing to do."</td></tr>
+          </tbody></table></div>
+          <p>He argues success isn't mainly luck. Plans matter. Treating your life as a pile of random options (study a bit of everything, keep every door open) is "indefinite" thinking.</p>
+          <p class="muted"><strong>For you:</strong> pick a direction and commit to it, instead of collecting half-finished skills.</p></li>
+        <li><h3>Follow the money: the power law</h3><p>Results aren't spread evenly. In venture capital, one investment often returns more than all the others combined. So investors should only back companies that could return the whole fund. The same applies to life: a few decisions (career, city, partner, company) matter far more than everything else, so think hard about them.</p></li>
+        <li><h3>Secrets</h3><p>Great companies are built on "secrets": important truths that others haven't noticed yet. Some are about nature (what's possible scientifically), some about people (what they want but won't say). Most people stopped looking for secrets because they assume everything's already been discovered. Thiel thinks there are plenty left.</p></li>
+        <li><h3>Foundations</h3><p>"Thiel's law": a startup messed up at its foundation cannot be fixed. So get the basics right:</p>
+          <ul>
+            <li>Choose co-founders you have history with, and who complement your skills.</li>
+            <li>Keep the board small (three people is ideal).</li>
+            <li>Everyone should be full-time. Part-time people and consultants have different incentives.</li>
+            <li>Low cash salaries and meaningful ownership. A CEO who pays themselves a lot has less reason to build value.</li>
+            <li>Ownership that vests over years, so people stay committed.</li>
+          </ul></li>
+        <li><h3>The mechanics of mafia</h3><p>The early PayPal team (later called the "PayPal Mafia") went on to found or fund YouTube, LinkedIn, Tesla, SpaceX and more. Thiel's lesson: build a team that's close-knit and believes in the same mission. Give each person one clear responsibility, so nobody fights over the same turf. Recruit people who are excited about <em>your</em> specific mission, not just perks.</p></li>
+        <li><h3>If you build it, will they come?</h3><p>No. Distribution (how you get customers) matters as much as the product. The basic maths: <strong>what a customer is worth over time must be more than what it costs to get them.</strong></p>
+          <div class="table-wrap"><table><thead><tr><th>Deal size</th><th>How you sell</th></tr></thead><tbody>
+            <tr><td>Huge (crores)</td><td>Complex sales: the founder personally sells to a few big clients.</td></tr>
+            <tr><td>Medium (lakhs)</td><td>A sales team, one customer at a time.</td></tr>
+            <tr><td>Small-ish</td><td>A "dead zone": too expensive for a salesperson, too pricey for ads to work.</td></tr>
+            <tr><td>Small (hundreds)</td><td>Marketing and advertising.</td></tr>
+            <tr><td>Free or very cheap</td><td>Viral growth, where users bring in other users.</td></tr>
+          </tbody></table></div>
+          <p class="muted"><strong>For you:</strong> pricing and selling aren't afterthoughts. If you hate selling, partner with someone who's good at it.</p></li>
+        <li><h3>Man and machine</h3><p>Computers are best when they help people rather than replace them. At PayPal, the fraud-detection software flagged suspicious payments and humans made the final call. That beat either alone. With AI everywhere today, this is the chapter that's aged most interestingly.</p></li>
+        <li><h3>Seeing green: the seven questions</h3><p>Thiel explains why most clean-energy startups of the 2000s failed. Every business should be able to answer these seven questions:</p>
+          <div class="table-wrap"><table><thead><tr><th>Question</th><th>Ask yourself</th></tr></thead><tbody>
+            <tr><td>Engineering</td><td>Is our product a breakthrough, or just slightly better?</td></tr>
+            <tr><td>Timing</td><td>Is now the right time to start this?</td></tr>
+            <tr><td>Monopoly</td><td>Are we starting with a big share of a small market?</td></tr>
+            <tr><td>People</td><td>Do we have the right team?</td></tr>
+            <tr><td>Distribution</td><td>Do we have a way to actually reach customers, not just make the product?</td></tr>
+            <tr><td>Durability</td><td>Will we still be strong in 10 and 20 years?</td></tr>
+            <tr><td>Secret</td><td>Have we spotted a unique opportunity others don't see?</td></tr>
+          </tbody></table></div></li>
+        <li><h3>The founder's paradox</h3><p>Founders are often extreme, unusual people, both admired and criticised far more than normal. Thiel thinks a company needs someone like that to make big decisions, but warns founders not to start believing their own myth.</p></li>
+        <li><h3>Stagnation or singularity</h3><p>He ends by asking which future we'll get: recovery after collapse, a plateau where nothing much changes, extinction, or a leap to something much better. His answer: the good future isn't automatic. Someone has to build it.</p></li>
       </ol>
+
+      <h3>Criticisms worth knowing</h3>
+      <ul>
+        <li><strong>The monopoly idea is controversial.</strong> Monopolies can also mean high prices and less choice for customers. Thiel's argument is about creating new markets, not crushing competitors, but critics say the line blurs.</li>
+        <li><strong>It's written for Silicon Valley tech startups</strong> chasing huge scale with investor money. Most businesses (a salon, an agency, a café) don't work that way, and that's fine.</li>
+        <li><strong>Survivorship bias.</strong> It draws heavily on a few huge successes like PayPal and Facebook. Plenty of companies followed similar ideas and failed.</li>
+        <li><strong>Thiel himself is a divisive figure.</strong> You can take the business ideas without taking on his wider views.</li>
+      </ul>
+      <h3>How to use it</h3>
+      <ul class="checklist">
+        <li>Write down your answer to the contrarian question. Revisit it every six months.</li>
+        <li>For any business idea, find the smallest market you could completely own.</li>
+        <li>Check your idea against the seven questions before spending real money.</li>
+        <li>Work out what a customer is worth to you, and what it costs to get one.</li>
+        <li>Stop keeping every option open. Pick one direction for the next 2&ndash;3 years.</li>
+      </ul>
     </section>
 
     <a class="next-pillar" href="/mind"><span><small>Back to</small><strong>01 Mind</strong></span><span class="arrow">&rarr;</span></a>
