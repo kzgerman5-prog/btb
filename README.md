@@ -1,6 +1,6 @@
 # BTB — Becoming the Best
 
-Live: https://becomingthebest.vercel.app
+Live: https://becomingthebest.cv
 
 A static site: home, four pillar pages (Brain, Behaviour, Looks, Body), a blog, and a searchable protocol library.
 Two looks (dark and light) switch with the button in the header.
