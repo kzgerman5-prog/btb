@@ -6,6 +6,7 @@ rm -rf dist
 mkdir -p dist/img
 cp ./*.html styles.css main.js og.png dist/ 2>/dev/null || true
 [ -d blog ] && cp -r blog dist/
+[ -d money ] && cp -r money dist/
 while read -r name id; do
   [ -z "${name:-}" ] && continue
   for spec in sm:800 lg:1400; do
