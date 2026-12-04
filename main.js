@@ -146,6 +146,35 @@
       });
     });
 
+
+    // Course progress (per page, remembered on this device)
+    var days = document.querySelectorAll(".day[data-day]");
+    if (days.length) {
+      var pkey = "btb-prog-" + location.pathname, saved = {};
+      try { saved = JSON.parse(localStorage.getItem(pkey) || "{}"); } catch (e) {}
+      var txt = document.querySelector("[data-prog-text]"), fill = document.querySelector("[data-prog-bar]");
+      var upd = function () {
+        var n = 0; days.forEach(function (d) { if (d.classList.contains("is-done")) n++; });
+        if (txt) txt.textContent = n + " of " + days.length + " days done";
+        if (fill) fill.style.width = (n / days.length * 100) + "%";
+        try { localStorage.setItem(pkey, JSON.stringify(saved)); } catch (e) {}
+      };
+      days.forEach(function (d) {
+        var cb = d.querySelector(".d-check input"), id = d.getAttribute("data-day");
+        if (saved[id]) { d.classList.add("is-done"); cb.checked = true; }
+        cb.addEventListener("change", function () {
+          d.classList.toggle("is-done", cb.checked);
+          if (cb.checked) saved[id] = 1; else delete saved[id];
+          upd();
+        });
+      });
+      var rs = document.querySelector("[data-prog-reset]");
+      if (rs) rs.addEventListener("click", function () {
+        saved = {}; days.forEach(function (d) { d.classList.remove("is-done"); d.querySelector(".d-check input").checked = false; }); upd();
+      });
+      upd();
+    }
+
     // Table of contents: highlight the section in view
     var tocLinks = Array.prototype.slice.call(document.querySelectorAll(".toc a"));
     if (tocLinks.length && "IntersectionObserver" in window) {
