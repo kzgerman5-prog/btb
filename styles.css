@@ -614,3 +614,9 @@ tbody tr { background: var(--surface); }
 .diagram .t-mono { font-family: var(--mono); }
 .diagram .t-acc { fill: var(--accent); }
 .fig.course-photo img { aspect-ratio: 21 / 9; }
+.diagram .dg-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+@media (max-width: 700px) {
+  .diagram { padding: 14px 12px 10px; }
+  .diagram svg { min-width: 600px; }
+  .diagram .dg-scroll::after { content: "Swipe to see the whole diagram \2192"; display: block; font-size: .72rem; color: var(--muted); padding-top: 6px; position: sticky; left: 0; }
+}
