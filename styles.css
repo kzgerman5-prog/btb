@@ -582,3 +582,35 @@ tbody tr { background: var(--surface); }
 .progress .bar { margin-top: 8px; height: 6px; }
 .prose section[id] { scroll-margin-top: 150px; }
 .day { scroll-margin-top: 150px; }
+
+/* ---------- Reference diagrams ---------- */
+.diagram { margin: 22px 0; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); padding: 18px 18px 12px; }
+.diagram svg { display: block; width: 100%; height: auto; font-family: var(--body); }
+.diagram figcaption { font-size: .84rem; color: var(--muted); margin-top: 10px; line-height: 1.5; }
+.diagram figcaption b { color: var(--ink-2); }
+.diagram .s-bg { fill: var(--surface-2); }
+.diagram .s-box { fill: var(--surface); stroke: var(--line); stroke-width: 2; }
+.diagram .s-box2 { fill: var(--surface-2); stroke: var(--line); stroke-width: 2; }
+.diagram .s-acc { fill: var(--fill); }
+.diagram .s-accs { fill: none; stroke: var(--fill); stroke-width: 3; }
+.diagram .s-accsoft { fill: var(--accent-soft); stroke: var(--fill); stroke-width: 2; }
+.diagram .s-ok { fill: var(--ok); }
+.diagram .s-okb { fill: var(--ok-bg); stroke: var(--ok); stroke-width: 2; }
+.diagram .s-warn { fill: var(--warn); }
+.diagram .s-adv { fill: var(--adv); }
+.diagram .s-advb { fill: var(--adv-bg); stroke: var(--adv); stroke-width: 2; }
+.diagram .s-ln { stroke: var(--line); stroke-width: 2; fill: none; }
+.diagram .s-lnd { stroke: var(--muted); stroke-width: 2; fill: none; stroke-dasharray: 6 6; }
+.diagram .s-ink { fill: var(--ink); }
+.diagram .s-ink2 { fill: var(--ink-2); }
+.diagram .s-mut { fill: var(--muted); }
+.diagram .s-inks { stroke: var(--ink); stroke-width: 3; fill: none; }
+.diagram .s-red { fill: #e5484d; }
+.diagram .s-reds { stroke: #e5484d; stroke-width: 3; fill: none; }
+.diagram text { font-size: 22px; }
+.diagram .t-s { font-size: 18px; }
+.diagram .t-l { font-size: 28px; font-weight: 700; }
+.diagram .t-b { font-weight: 700; }
+.diagram .t-mono { font-family: var(--mono); }
+.diagram .t-acc { fill: var(--accent); }
+.fig.course-photo img { aspect-ratio: 21 / 9; }
