@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="YIt9F1TkkpaaKrWc_a9ytA3uqk6_gbXxM4QDgMFmVtU">
+<title>N-back — BTB</title>
+<meta name="description" content="Free n-back trainer: position, sound, shape and colour streams, adaptive level, any combination from single to quad n-back.">
+<meta property="og:title" content="N-back — BTB">
+<meta property="og:description" content="Free n-back trainer: position, sound, shape and colour streams, adaptive level, any combination from single to quad n-back.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://becomingthebest.cv/og.png">
+<meta property="og:url" content="https://becomingthebest.cv/train/nback">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://becomingthebest.cv/og.png">
+<link rel="canonical" href="https://becomingthebest.cv/train/nback">
+<meta name="theme-color" content="#0b0a08">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2a40c'/%3E%3Ctext x='32' y='47' font-family='Impact,Arial Black,sans-serif' font-size='40' font-weight='900' text-anchor='middle' fill='%230d0c0a'%3EB%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem("btb-mode");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script src="/main.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V4.5A2.5 2.5 0 0 0 9 4z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/><path d="M12 8h2M12 13h3"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+  <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-egg" viewBox="0 0 24 24"><path d="M12 3c3.5 0 7 6 7 10.5A7 7 0 0 1 5 13.5C5 9 8.5 3 12 3z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 1 2-2h13v2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/><path d="M3 3l18 18"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.5 7-12 7-12z"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-3a2 2 0 0 0-4 0"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v7M8 22l4-7 4 7M7 11h10"/></symbol>
+  <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8 3l4 3 4-3 5 4-3 4-2-1v11H8V10l-2 1-3-4z"/></symbol>
+  <symbol id="i-steps" viewBox="0 0 24 24"><path d="M4 16c0-3 1-6 3-6s2 3 2 5-1 4-3 4-2-1-2-3zM15 9c0-3 1-6 3-6s2 3 2 5-1 4-3 4-2-1-2-3z"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h1M12 12h1M16 12h0M8 16h1M12 16h1M16 16h0"/></symbol>
+</svg>
+<a class="sr-skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/home" aria-label="BTB home"><span class="mark">BT<b>B</b></span><span class="sub">Becoming the Best</span></a>
+    <nav class="nav" id="site-nav" aria-label="Pillars">
+      <div class="nav-group">
+        <a href="/mind" aria-haspopup="true" aria-current="page">Mind<svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="nav-drop">
+          <a href="/brain" aria-current="page"><b>Brain</b><span>Chapter 1 &middot; learning, memory, focus</span></a>
+          <a href="/behaviour"><b>Behaviour</b><span>Chapter 2 &middot; discipline, speaking, presence</span></a>
+        </div>
+      </div>
+      <a href="/body">Body</a>
+      <a href="/looks">Looks</a>
+      <a href="/money">Money</a>
+      <a href="/blog">Blog</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch between dark and light mode">
+      <span class="when-dark"><svg class="ico"><use href="#i-sun"/></svg><span class="label">Light mode</span></span>
+      <span class="when-light"><svg class="ico"><use href="#i-moon"/></svg><span class="label">Dark mode</span></span>
+    </button>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  </div>
+</header>
+<main id="main">
+<link rel="stylesheet" href="/train/train.css">
+<section class="page-hero solo">
+  <div class="wrap">
+    <div>
+      <p class="crumb"><a href="/mind">Mind</a> &rsaquo; <a href="/brain">Brain</a> &rsaquo; <a href="/train">Trainers</a></p>
+      <span class="eyebrow">Trainer &middot; Brain</span>
+      <h1>N-<em>back</em></h1>
+      <p class="lead">Remember what you saw and heard a few steps back. Pick one stream or stack up to four.</p>
+    </div>
+  </div>
+</section>
+<section class="tr-wrap">
+  <div class="wrap">
+    <div id="app"><noscript><p>This trainer needs JavaScript.</p></noscript></div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap prose">
+    <h2>How to play</h2>
+    <p>Each item shows a square in the grid and says a letter. Press the matching key when the current item is the same as the one <em>n</em> steps back:</p>
+    <ul><li><span class="kbd">A</span> position matches</li><li><span class="kbd">L</span> letter (sound) matches</li><li><span class="kbd">S</span> shape matches</li><li><span class="kbd">K</span> colour matches</li></ul>
+    <p>Start with position and sound (dual n-back, the version used in most studies). Fewer than three mistakes in every stream moves you up a level; more than five in any stream moves you down.</p>
+    <p>Don't rehearse the list in your head ("C, H, C…"). Just hold the last few items in mind and let the match jump out.</p>
+    <p class="muted">Free, built into BTB, and runs entirely in your browser. Your progress is saved on this device; see it on the <a href="/train">training page</a>.</p>
+  </div>
+</section>
+<script src="/train/train.js"></script><script>BT.NBack(document.getElementById("app"),{game:"nback",title:"N-back",intro:"Watch the grid and listen. Press when the current item matches the one n steps back.",offer:["position","audio","shape","colour"],streams:["position","audio"],n:2,ms:3000,mins:20})</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="big">BTB</div>
+      <p>Becoming the Best. Willful self-reconstruction, primarily focused on brown people and open to everyone: brain, behaviour, looks and body.</p>
+      <p style="font-size:.85rem">Nothing here is medical advice. Talk to a doctor before starting supplements or medication, especially if you have a health condition or take other medicines.</p>
+    </div>
+    <div>
+      <h5>Pillars</h5>
+      <ul>
+        <li><a href="/mind">01 Mind</a> &middot; <a href="/brain">Brain</a> &middot; <a href="/behaviour">Behaviour</a></li>
+        <li><a href="/body">02 Body</a></li>
+        <li><a href="/looks">03 Looks</a></li>
+        <li><a href="/money">04 Money</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/protocols">Protocol library</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Credits</h5>
+      <ul>
+        <li>Brain and self-control routines adapted from the Project Chimera brain-training community</li>
+        <li>Photos from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>: Ashish Sangai, Nandkishore Sahu, Safia Shakil, Vikas Makwana, Fotos, Aditya Sethia, @nonresident, @edwardhowellphotography, @bskmadhu_15, @thevictorbarrios, Peter Stumpf, Swello, Balázs Kétyi, Florian Olivo</li>
+        <li>A GZ Media project &middot; &copy; <span data-year>2026</span> BTB</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

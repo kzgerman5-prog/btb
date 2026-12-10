@@ -80,4 +80,40 @@
     <loc>https://becomingthebest.cv/home</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
+  <url>
+    <loc>https://becomingthebest.cv/train</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://becomingthebest.cv/train/mot</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://becomingthebest.cv/train/rrt</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://becomingthebest.cv/train/nback</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://becomingthebest.cv/train/words</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://becomingthebest.cv/train/cct</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://becomingthebest.cv/train/ewmt</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://becomingthebest.cv/train/att</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://becomingthebest.cv/train/stop</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
 </urlset>
