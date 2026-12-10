@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="YIt9F1TkkpaaKrWc_a9ytA3uqk6_gbXxM4QDgMFmVtU">
 <title>Emotional n-back (eWMT) — BTB</title>
-<meta name="description" content="Free emotional working memory training: n-back with position, colour, emotional words and faces.">
+<meta name="description" content="Free emotional working memory training: n-back with position, colour, emotional words and faces, plus dichotic and 3D grid modes.">
 <meta property="og:title" content="Emotional n-back (eWMT) — BTB">
-<meta property="og:description" content="Free emotional working memory training: n-back with position, colour, emotional words and faces.">
+<meta property="og:description" content="Free emotional working memory training: n-back with position, colour, emotional words and faces, plus dichotic and 3D grid modes.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://becomingthebest.cv/og.png">
 <meta property="og:url" content="https://becomingthebest.cv/train/ewmt">
@@ -80,7 +80,7 @@
       <p class="crumb"><a href="/mind">Mind</a> &rsaquo; <a href="/behaviour">Behaviour</a> &rsaquo; <a href="/train">Trainers</a></p>
       <span class="eyebrow">Trainer &middot; Behaviour</span>
       <h1>Emotional<br><em>n-back</em></h1>
-      <p class="lead">N-back with an emotional load: negative words and faces. Holding focus while they pull at you is the training.</p>
+      <p class="lead">N-back with an emotional load: distressing words and faces. Holding focus while they pull at you is the training.</p>
     </div>
   </div>
 </section>
@@ -94,12 +94,15 @@
     <h2>How to play</h2>
     <p>Same rules as n-back: press when an item matches the one <em>n</em> steps back.</p>
     <ul><li><span class="kbd">A</span> position</li><li><span class="kbd">K</span> colour</li><li><span class="kbd">L</span> spoken word</li><li><span class="kbd">S</span> face</li></ul>
-    <p>Start with position + colour + words. When that's comfortable, add faces. The words are negative on purpose ("failure", "worthless"). Notice the reaction, let it pass, stay on task. If it's too much, switch to neutral words in Settings.</p>
-    <div class="callout warn"><span class="tag">If it gets heavy</span><p>This is meant to be hard, not harmful. If a session leaves you feeling low for a long time, stop and talk to someone you trust.</p></div>
+    <p>Start with position + colour + words. When that's comfortable, add faces. Notice the reaction to each word, let it pass, and stay on task.</p>
+    <h3>Harder modes</h3>
+    <ul><li><strong>Dichotic mode:</strong> with headphones on, you hear a different word in each ear at the same time and track only one ear. The banner at the top tells you which. Set it to switch ears every block for extra difficulty.</li>
+    <li><strong>3D grid:</strong> 27 positions in three stacked layers instead of 9.</li></ul>
+    <div class="callout warn"><span class="tag">Content warning</span><p>eWMT uses distressing words as stimuli, including words about sexual violence, because that's what the original studies used and the tool follows the research. If that would be harmful for you, use the custom word list setting to swap in your own words, or train with standard <a href="/train/nback">n-back</a> instead.</p></div>
     <p class="muted">Free, built into BTB, and runs entirely in your browser. Your progress is saved on this device; see it on the <a href="/train">training page</a>.</p>
   </div>
 </section>
-<script src="/train/train.js"></script><script>BT.NBack(document.getElementById("app"),{game:"ewmt",title:"Emotional n-back",intro:"Watch the grid and colours, and listen to the words. Press when an item matches the one n steps back.",offer:["position","colour","word","face"],streams:["position","colour","word"],n:2,ms:3000,mins:15,beep:true})</script>
+<script src="/train/train.js"></script><script src="/train/audio.js"></script><script>BT.NBack(document.getElementById("app"),{game:"ewmt",title:"Emotional n-back",intro:"Watch the grid and colours, and listen to the words. Press when an item matches the one n steps back.",offer:["position","colour","word","face"],streams:["position","colour","word"],n:2,ms:3000,mins:15,beep:true})</script>
 </main>
 <footer class="site-footer">
   <div class="wrap">
