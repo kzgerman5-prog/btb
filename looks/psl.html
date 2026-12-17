@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-course="body">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="YIt9F1TkkpaaKrWc_a9ytA3uqk6_gbXxM4QDgMFmVtU">
+<title>Face proportions check (PSL-style) — BTB</title>
+<meta name="description" content="A private, in-browser face proportions check that gives a rough PSL-style estimate, with the maths shown. Nothing is uploaded.">
+<meta property="og:title" content="Face proportions check (PSL-style) — BTB">
+<meta property="og:description" content="A private, in-browser face proportions check that gives a rough PSL-style estimate, with the maths shown. Nothing is uploaded.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://becomingthebest.cv/og.png">
+<meta property="og:url" content="https://becomingthebest.cv/looks/psl">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://becomingthebest.cv/og.png">
+<link rel="canonical" href="https://becomingthebest.cv/looks/psl">
+<meta name="theme-color" content="#0b0a08">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2a40c'/%3E%3Ctext x='32' y='47' font-family='Impact,Arial Black,sans-serif' font-size='40' font-weight='900' text-anchor='middle' fill='%230d0c0a'%3EB%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem("btb-mode");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script src="/main.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V4.5A2.5 2.5 0 0 0 9 4z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/><path d="M12 8h2M12 13h3"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+  <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-egg" viewBox="0 0 24 24"><path d="M12 3c3.5 0 7 6 7 10.5A7 7 0 0 1 5 13.5C5 9 8.5 3 12 3z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 1 2-2h13v2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/><path d="M3 3l18 18"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.5 7-12 7-12z"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-3a2 2 0 0 0-4 0"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v7M8 22l4-7 4 7M7 11h10"/></symbol>
+  <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8 3l4 3 4-3 5 4-3 4-2-1v11H8V10l-2 1-3-4z"/></symbol>
+  <symbol id="i-steps" viewBox="0 0 24 24"><path d="M4 16c0-3 1-6 3-6s2 3 2 5-1 4-3 4-2-1-2-3zM15 9c0-3 1-6 3-6s2 3 2 5-1 4-3 4-2-1-2-3z"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h1M12 12h1M16 12h0M8 16h1M12 16h1M16 16h0"/></symbol>
+</svg>
+<a class="sr-skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/body" aria-label="BTB Body &amp; Looks course home"><span class="mark">BT<b>B</b></span><span class="sub">Body &amp; Looks course</span></a>
+    <nav class="nav" id="site-nav" aria-label="Body &amp; Looks course">
+      <a href="/body">Overview</a>
+      <a href="/body/program">28-day program</a>
+      <a href="/fitness">Fitness</a>
+      <a href="/looks" aria-current="page">Looks</a>
+      <a href="/body/protocols">Protocols</a>
+      <a href="/body/articles">Articles</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch between dark and light mode">
+      <span class="when-dark"><svg class="ico"><use href="#i-sun"/></svg><span class="label">Light mode</span></span>
+      <span class="when-light"><svg class="ico"><use href="#i-moon"/></svg><span class="label">Dark mode</span></span>
+    </button>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  </div>
+</header>
+<main id="main">
+<style>
+.psl-tool{background:var(--surface);border:1px solid var(--line);border-radius:var(--r,14px);padding:clamp(16px,3vw,28px);display:grid;gap:20px}
+.psl-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.psl-controls label{display:grid;gap:6px;font-size:.85rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.psl-controls select{padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font:inherit;text-transform:none;letter-spacing:0}
+.psl-file{position:relative}
+.psl-file input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.psl-file span{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:700;pointer-events:none}
+.psl-stage{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+@media(min-width:860px){.psl-stage{grid-template-columns:minmax(0,420px) minmax(0,1fr)}}
+.psl-canvas-wrap{background:var(--surface-2);border:1px dashed var(--line);border-radius:12px;min-height:240px;display:grid;place-items:start center;align-content:start;overflow:hidden;position:relative;align-self:start}
+.psl-canvas-wrap canvas{max-width:100%;height:auto;display:none}
+.psl-empty{padding:24px;text-align:center;color:var(--muted);font-size:.95rem}
+#psl-status{min-height:1.4em;font-size:.95rem;color:var(--muted)}
+.psl-score{display:flex;flex-wrap:wrap;gap:16px;align-items:baseline}
+.psl-score b{font-family:var(--display);font-size:clamp(3.2rem,9vw,5rem);line-height:.9;color:var(--accent)}
+.psl-score span{color:var(--muted)}
+.psl-metrics{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.psl-metrics li{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:.92rem}
+.psl-metrics .m-name{font-weight:600}
+.psl-metrics .m-val{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right}
+.psl-metrics .m-bar{grid-column:1/-1;height:6px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.psl-metrics .m-bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.psl-metrics .m-note{grid-column:1/-1;color:var(--muted);font-size:.82rem}
+.psl-warn{display:none;border-left:3px solid var(--warn);background:var(--adv-bg);padding:10px 14px;border-radius:8px;font-size:.92rem}
+</style>
+<section class="page-hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Course 02 &middot; Looks &middot; Tool</span>
+      <h1>Face<br><em>proportions</em></h1>
+      <p class="lead">Measure your face from one photo and get a rough PSL-style number, with every step of the maths shown. It runs in your browser. Your photo never leaves your phone or computer.</p>
+    </div>
+  </div>
+</section>
+<div class="wrap article">
+  <aside class="toc" aria-label="On this page">
+    <p>On this page</p>
+    <ol>
+      <li><a href="#tool">The tool</a></li>
+      <li><a href="#maths">How the maths works</a></li>
+      <li><a href="#cant">What it can't see</a></li>
+      <li><a href="#what">What PSL is</a></li>
+      <li><a href="#levers">What you can change</a></li>
+      <li><a href="/looks">&larr; Back to Looks</a></li>
+    </ol>
+  </aside>
+  <div class="prose">
+    <section id="tool">
+      <p class="eyebrow">Try it</p>
+      <h2>Upload a front-facing photo</h2>
+      <div class="callout">
+        <span class="tag">Read this first</span>
+        <p>This is a <strong>rough proportions estimate, not a real PSL rating</strong>. Real PSL scores are other people's opinions. Camera angle, lens and lighting change the numbers a lot. A number says nothing about your worth, your charm or how people see you. If rating your face makes you anxious or low, skip this page.</p>
+      </div>
+      <div class="psl-tool">
+        <div class="psl-controls">
+          <label>Compare against
+            <select id="psl-sex"><option value="m">Male ranges</option><option value="f">Female ranges</option></select>
+          </label>
+          <div class="psl-file"><input id="psl-file" type="file" accept="image/*"><span>Choose a photo</span></div>
+        </div>
+        <p class="muted" style="font-size:.92rem;margin:0">Best photo: straight at the camera at eye level, from arm's length or further (zoom in, don't use a close wide-angle selfie), neutral face, mouth closed, hair off the forehead and ears, even light.</p>
+        <div id="psl-warn" class="psl-warn" role="status"></div>
+        <div class="psl-stage">
+          <div class="psl-canvas-wrap">
+            <div class="psl-empty" id="psl-empty">Your photo appears here, with the points the tool measured.</div>
+            <canvas id="psl-canvas" aria-label="Your photo with measured face points"></canvas>
+          </div>
+          <div>
+            <p id="psl-status" aria-live="polite">Waiting for a photo.</p>
+            <div id="psl-out" hidden>
+              <div class="psl-score"><b id="psl-num">&ndash;</b><span id="psl-range"></span></div>
+              <p id="psl-band" style="margin:.4em 0 1em"></p>
+              <ul class="psl-metrics" id="psl-list"></ul>
+            </div>
+          </div>
+        </div>
+        <p class="muted" style="font-size:.88rem;margin:0">Private: the model (about 0.5 MB) is loaded from this site and the photo is analysed on your device. Nothing is sent to a server. Face points come from the open-source face-api.js library (MIT licence).</p>
+      </div>
+    </section>
+
+    <section id="maths">
+      <p class="eyebrow">The method</p>
+      <h2>How the maths works</h2>
+      <ol class="steps">
+        <li><h3>Find 68 points</h3><p>A small face-landmark model marks 68 points: jaw outline, brows, nose, eyes and mouth. Everything after this is geometry on those points.</p></li>
+        <li><h3>Straighten the head</h3><p>The points are rotated so the line from your chin to the bridge of your nose is vertical. That removes head tilt (roll).</p></li>
+        <li><h3>Measure nine things</h3><p>Each is a ratio or an angle, so photo size doesn't matter.</p></li>
+        <li><h3>Score each one 0 to 100</h3><p>If a value is inside its target range it scores 100. Outside the range it loses points in a straight line: <code>score = 100 &times; (1 &minus; distance outside range &divide; tolerance)</code>, never below 0.</p></li>
+        <li><h3>Weighted average</h3><p><code>S = &Sigma; (weight &times; score) &divide; 100</code>. Symmetry has the biggest weight (22), then face width-to-height, canthal tilt and jaw width (12 each), eye spacing and midface (10 each), the two thirds ratios (8 each) and mouth-to-nose (6).</p></li>
+        <li><h3>Turn S into a PSL-style number</h3><p><code>PSL-style = 1.5 + 5 &times; (S &divide; 100)<sup>1.3</sup></code>, kept between 1 and 7. The curve is chosen so an S of about 50 lands near 3.5 and an S of about 85 near 5.5. It is a mapping I picked, not a scientific law.</p></li>
+      </ol>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Measure</th><th>How it's calculated</th><th>Target (male / female)</th></tr></thead>
+          <tbody>
+            <tr><td>Face width-to-height</td><td>Cheek width &divide; (mid-brow to upper lip)</td><td>1.85&ndash;2.10 / 1.75&ndash;2.00</td></tr>
+            <tr><td>Canthal tilt</td><td>Angle of the line from inner to outer eye corner, above horizontal</td><td>+2&deg; to +8&deg; / +3&deg; to +9&deg;</td></tr>
+            <tr><td>Eye spacing</td><td>Gap between inner corners &divide; eye width</td><td>0.90&ndash;1.10</td></tr>
+            <tr><td>Midface</td><td>Eye-line to mouth &divide; distance between eye centres</td><td>0.85&ndash;1.05</td></tr>
+            <tr><td>Lower third</td><td>Nose base to mouth &divide; mouth to chin</td><td>0.42&ndash;0.58</td></tr>
+            <tr><td>Middle vs lower</td><td>Brow to nose base &divide; nose base to chin</td><td>0.85&ndash;1.10</td></tr>
+            <tr><td>Jaw width</td><td>Width at the jaw corners &divide; cheek width</td><td>0.80&ndash;0.95 / 0.72&ndash;0.88</td></tr>
+            <tr><td>Mouth-to-nose</td><td>Mouth width &divide; nose width</td><td>1.40&ndash;1.70</td></tr>
+            <tr><td>Symmetry</td><td>Average left-right mismatch of matching points &divide; face width</td><td>Under 2% scores 100, 7% scores 0</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="font-size:.95rem">The target ranges are heuristics popular in looks communities. They are not proven standards, and many attractive faces sit outside them. The landmark model is accurate to a few pixels, which is enough to move canthal tilt by a couple of degrees on its own.</p>
+    </section>
+
+    <section id="cant">
+      <p class="eyebrow">Limits</p>
+      <h2>What it can't see</h2>
+      <ul>
+        <li><strong>Skin, hair, grooming, body fat and style.</strong> These matter far more in real life, see <a href="#levers">What you can change</a>.</li>
+        <li><strong>Forehead and hairline.</strong> The 68 points stop at the brows, so the top third isn't measured.</li>
+        <li><strong>Bone structure from the side.</strong> A front photo can't show jaw projection, chin position or nose profile.</li>
+        <li><strong>Lens and distance.</strong> A close phone selfie widens the middle of the face and shrinks the ears and jaw. Take two photos from different distances and see how much the number moves.</li>
+        <li><strong>Expression and head turn.</strong> A smile, raised brows or a slight turn change the result.</li>
+        <li><strong>Charisma, voice, movement.</strong> Most of what makes someone attractive in person.</li>
+      </ul>
+    </section>
+
+    <section id="what">
+      <p class="eyebrow">Background</p>
+      <h2>What PSL is</h2>
+      <p>PSL is a rating scale from the PUA Skeptic Lounge forum, running from about 1 to 8. A face gets the average of what members vote. It's opinion, so two photos of the same person can score differently. There's no formula behind it, and no one has shown the scale predicts real-life attraction. Tools like this one only imitate the scale with geometry.</p>
+      <p>Research on attractiveness does find that averageness, symmetry and a healthy look (clear skin, good body composition) help a little. They are small effects next to grooming, confidence, fitness and how you treat people.</p>
+    </section>
+
+    <section id="levers">
+      <p class="eyebrow">Do something with it</p>
+      <h2>What you can change</h2>
+      <ul>
+        <li><strong>Body fat.</strong> The biggest lever on how defined the face looks. <a href="/fitness#bodyfat">Measure body fat</a> and <a href="/fitness/diet#calories">set your calories</a>.</li>
+        <li><strong>Skin.</strong> A routine and sunscreen. <a href="/looks#skin">Skin</a> and <a href="/looks/diet">Diet for looks</a>.</li>
+        <li><strong>Hair and brows.</strong> A cut that fits your face shape. <a href="/looks#hair">Hair</a>.</li>
+        <li><strong>Posture and sleep.</strong> <a href="/looks#posture">Posture</a> and <a href="/fitness#sleep">Sleep</a> change how your whole face reads.</li>
+      </ul>
+      <a class="next-pillar" href="/body/program"><span><small>Put it into practice</small><strong>28-day Body &amp; Looks program</strong></span><span class="arrow">&rarr;</span></a>
+    </section>
+  </div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var loaded=null;
+function loadLib(){
+  if(loaded) return loaded;
+  loaded=new Promise(function(res,rej){
+    if(window.faceapi) return res();
+    var s=document.createElement('script');s.src='/looks/faceapi/face-api.js';
+    s.onload=res;s.onerror=function(){rej(new Error('Could not load the face model.'))};document.head.appendChild(s);
+  }).then(function(){
+    return Promise.all([faceapi.nets.tinyFaceDetector.loadFromUri('/looks/faceapi/models'),faceapi.nets.faceLandmark68Net.loadFromUri('/looks/faceapi/models')]);
+  });
+  return loaded;
+}
+function D(a,b){return Math.hypot(a.x-b.x,a.y-b.y)}
+function mid(a,b){return {x:(a.x+b.x)/2,y:(a.y+b.y)/2}}
+function rot(P,al){var c=Math.cos(al),s=Math.sin(al);return P.map(function(p){return {x:p.x*c-p.y*s,y:p.x*s+p.y*c}})}
+function score(v,lo,hi,tol){var d=v<lo?lo-v:(v>hi?v-hi:0);return Math.max(0,100*(1-d/tol))}
+var RANGES={
+ m:{fwhr:[1.85,2.10],tilt:[2,8],jaw:[0.80,0.95]},
+ f:{fwhr:[1.75,2.00],tilt:[3,9],jaw:[0.72,0.88]}
+};
+function analyse(pts,sex){
+  // straighten: make chin(8)->nose bridge(27) vertical
+  var v={x:pts[27].x-pts[8].x,y:pts[27].y-pts[8].y};
+  var al=Math.atan2(v.x,-v.y); // angle of the midline from "up"
+  var P=rot(pts,al);
+  var chk=Math.abs(P[27].x-P[8].x); if(chk>1){P=rot(pts,-al)}
+  var W=D(P[1],P[15]);
+  var brow=mid(P[19],P[24]), eyeR=mid(P[36],P[39]), eyeL=mid(P[42],P[45]), eyeMid=mid(eyeR,eyeL);
+  var R=RANGES[sex];
+  var out=[];
+  function add(key,name,val,fmt,lo,hi,tol,w,note){out.push({key:key,name:name,val:val,fmt:fmt,lo:lo,hi:hi,s:score(val,lo,hi,tol),w:w,note:note})}
+  var fwhr=W/D(brow,P[51]);
+  add('fwhr','Face width-to-height',fwhr,fwhr.toFixed(2),R.fwhr[0],R.fwhr[1],0.5,12,'Cheek width over mid-brow to upper lip.');
+  var tR=Math.atan2(P[39].y-P[36].y,Math.abs(P[39].x-P[36].x))*180/Math.PI;
+  var tL=Math.atan2(P[42].y-P[45].y,Math.abs(P[42].x-P[45].x))*180/Math.PI;
+  var tilt=(tR+tL)/2;
+  add('tilt','Canthal tilt',tilt,(tilt>=0?'+':'')+tilt.toFixed(1)+'\u00b0',R.tilt[0],R.tilt[1],8,12,'Outer eye corner higher than the inner one is positive.');
+  var ew=(D(P[36],P[39])+D(P[42],P[45]))/2, gap=D(P[39],P[42])/ew;
+  add('gap','Eye spacing',gap,gap.toFixed(2),0.90,1.10,0.4,10,'Gap between the eyes in eye widths.');
+  var mf=D(eyeMid,P[62])/D(eyeR,eyeL);
+  add('mid','Midface',mf,mf.toFixed(2),0.85,1.05,0.5,10,'Eye-line to mouth over eye distance. Lower is more compact.');
+  var low=D(P[33],P[62])/D(P[62],P[8]);
+  add('low','Lower third',low,low.toFixed(2),0.42,0.58,0.25,8,'Nose base to mouth over mouth to chin.');
+  var ml=D(brow,P[33])/D(P[33],P[8]);
+  add('ml','Middle vs lower',ml,ml.toFixed(2),0.85,1.10,0.5,8,'Brow to nose base over nose base to chin.');
+  var jaw=D(P[4],P[12])/W;
+  add('jaw','Jaw width',jaw,jaw.toFixed(2),R.jaw[0],R.jaw[1],0.3,12,'Width at the jaw corners over cheek width.');
+  var mn=D(P[48],P[54])/D(P[31],P[35]);
+  add('mn','Mouth-to-nose',mn,mn.toFixed(2),1.40,1.70,0.8,6,'Mouth width over nose width.');
+  var xc=(P[27].x+P[30].x+P[8].x)/3, pairs=[[0,16],[1,15],[2,14],[3,13],[4,12],[5,11],[6,10],[7,9],[17,26],[18,25],[19,24],[20,23],[21,22],[36,45],[37,44],[38,43],[39,42],[40,47],[41,46],[31,35],[32,34],[48,54],[49,53],[50,52],[60,64],[61,63],[59,55],[58,56]];
+  var tot=0;
+  pairs.forEach(function(q){var a=P[q[0]],b=P[q[1]];tot+=Math.abs((xc-a.x)-(b.x-xc))/W+Math.abs(a.y-b.y)/W});
+  var asym=tot/pairs.length*100;
+  add('sym','Symmetry (mismatch)',asym,asym.toFixed(1)+'%',0,2,5,22,'Left-right difference of matching points.');
+  var S=0;out.forEach(function(m){S+=m.w*m.s/100});
+  var psl=Math.min(7,Math.max(1,1.5+5*Math.pow(S/100,1.3)));
+  // warnings
+  var W2=[];
+  var yaw=Math.abs((P[30].x-P[1].x)-(P[15].x-P[30].x))/W;
+  if(yaw>0.14)W2.push('Your head looks turned. Retake the photo looking straight at the camera, since turning also fakes asymmetry.');
+  if(D(P[62],P[66])/W>0.05)W2.push('Your mouth looks open or you are smiling. A neutral closed mouth gives a fairer result.');
+  if(Math.abs(al)*180/Math.PI>12)W2.push('Your head was tilted a lot. It was straightened in the maths, but a level photo is better.');
+  return {list:out,S:S,psl:psl,warn:W2};
+}
+function band(p){
+  if(p<3)return 'Below the typical range for this scale, though lighting and angle matter a lot.';
+  if(p<4)return 'A little under the typical range.';
+  if(p<5)return 'Around the typical range for this scale.';
+  if(p<6)return 'Above the typical range.';
+  return 'High on this scale. Remember it is a proportions estimate only.';
+}
+function draw(img,pts,box){
+  var c=$('psl-canvas'),x=c.getContext('2d');
+  var maxw=900,sc=Math.min(1,maxw/img.width);
+  c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);
+  x.drawImage(img,0,0,c.width,c.height);
+  return sc;
+}
+function overlay(pts){
+  var c=$('psl-canvas'),x=c.getContext('2d');
+  x.fillStyle='#f2a40c';
+  pts.forEach(function(p){x.beginPath();x.arc(p.x,p.y,Math.max(2,c.width/260),0,6.283);x.fill()});
+  x.strokeStyle='rgba(242,164,12,.6)';x.lineWidth=Math.max(1,c.width/500);
+  x.beginPath();x.moveTo(pts[8].x,pts[8].y);x.lineTo(pts[27].x,pts[27].y);x.stroke();
+}
+function setStatus(t){$('psl-status').textContent=t}
+function render(r){
+  $('psl-out').hidden=false;
+  $('psl-num').textContent=r.psl.toFixed(1);
+  $('psl-range').textContent='PSL-style estimate (about \u00b10.5) \u00b7 proportions score '+Math.round(r.S)+'/100';
+  $('psl-band').textContent=band(r.psl);
+  var ul=$('psl-list');ul.innerHTML='';
+  r.list.slice().sort(function(a,b){return a.s-b.s}).forEach(function(m){
+    var li=document.createElement('li');
+    li.innerHTML='<span class="m-name"></span><span class="m-val"></span><span class="m-bar"><i></i></span><span class="m-note"></span>';
+    li.querySelector('.m-name').textContent=m.name;
+    li.querySelector('.m-val').textContent=m.fmt+' \u00b7 target '+(m.key==='sym'?'under 2%':(m.key==='tilt'?m.lo+'\u00b0 to '+m.hi+'\u00b0':m.lo.toFixed(2)+'\u2013'+m.hi.toFixed(2)))+' \u00b7 '+Math.round(m.s)+'/100';
+    li.querySelector('.m-bar i').style.width=Math.round(m.s)+'%';
+    li.querySelector('.m-note').textContent=m.note;
+    ul.appendChild(li);
+  });
+  var w=$('psl-warn');
+  if(r.warn.length){w.style.display='block';w.textContent=r.warn.join(' ')}else{w.style.display='none'}
+}
+var lastImg=null;
+function run(img){
+  setStatus('Loading the face model (first time only)\u2026');
+  $('psl-out').hidden=true;
+  loadLib().then(function(){
+    setStatus('Finding your face\u2026');
+    var sc=draw(img);
+    var c=$('psl-canvas');c.style.display='block';$('psl-empty').style.display='none';
+    return faceapi.detectSingleFace(c,new faceapi.TinyFaceDetectorOptions({inputSize:512,scoreThreshold:0.4})).withFaceLandmarks();
+  }).then(function(det){
+    if(!det){setStatus('No face found. Use a clear, front-facing photo with good light.');return}
+    var pts=det.landmarks.positions.map(function(p){return {x:p.x,y:p.y}});
+    overlay(pts);
+    var r=analyse(pts,$('psl-sex').value);
+    setStatus('Done. Your photo was not uploaded anywhere.');
+    render(r);
+    window.__pslLast=r;
+  }).catch(function(e){setStatus('Something went wrong: '+(e&&e.message?e.message:e))});
+}
+$('psl-file').addEventListener('change',function(){
+  var f=this.files&&this.files[0];if(!f)return;
+  var url=URL.createObjectURL(f),img=new Image();
+  img.onload=function(){lastImg=img;run(img);URL.revokeObjectURL(url)};
+  img.onerror=function(){setStatus('That file could not be opened as an image.')};
+  img.src=url;
+});
+$('psl-sex').addEventListener('change',function(){if(lastImg)run(lastImg)});
+})();
+</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="big">BTB &middot; Body &amp; Looks</div>
+      <p>The Body &amp; Looks course: fitness and looks, each with its own diet guide.</p>
+      <p style="font-size:.85rem">Nothing here is medical advice. Talk to a doctor before starting supplements or medication, especially if you have a health condition or take other medicines.</p>
+    </div>
+    <div>
+      <h5>Body &amp; Looks course</h5>
+      <ul>
+        <li><a href="/body">Overview</a></li>
+        <li><a href="/body/program">28-day program</a></li>
+        <li><a href="/fitness">Fitness</a></li>
+        <li><a href="/looks">Looks</a></li>
+        <li><a href="/body/protocols">Protocols</a></li>
+        <li><a href="/body/articles">Articles</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Credits</h5>
+      <ul>
+        <li>Brain and self-control routines adapted from the Project Chimera brain-training community</li>
+        <li>Photos from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>: Ashish Sangai, Nandkishore Sahu, Safia Shakil, Vikas Makwana, Fotos, Aditya Sethia, @nonresident, @edwardhowellphotography, @bskmadhu_15, @thevictorbarrios, Peter Stumpf, Swello, Balázs Kétyi, Florian Olivo</li>
+        <li>A GZ Media project &middot; &copy; <span data-year>2026</span> BTB &middot; <a href="/">All BTB courses</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
