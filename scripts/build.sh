@@ -8,6 +8,8 @@ cp ./*.html styles.css main.js og.png robots.txt sitemap.xml dist/ 2>/dev/null |
 [ -d blog ] && cp -r blog dist/
 [ -d money ] && cp -r money dist/
 [ -d train ] && cp -r train dist/
+[ -d mind ] && cp -r mind dist/
+[ -d body ] && cp -r body dist/
 while read -r name id; do
   [ -z "${name:-}" ] && continue
   for spec in sm:800 lg:1400; do

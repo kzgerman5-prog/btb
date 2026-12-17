@@ -620,3 +620,11 @@ tbody tr { background: var(--surface); }
   .diagram svg { min-width: 600px; }
   .diagram .dg-scroll::after { content: "Swipe to see the whole diagram \2192"; display: block; font-size: .72rem; color: var(--muted); padding-top: 6px; position: sticky; left: 0; }
 }
+
+/* ---------- Course colours: each course has its own accent ---------- */
+:root[data-course="body"] { --fill: #5b9dff; --accent-soft: rgba(91, 157, 255, .13); --accent-ink: #06101f; }
+:root[data-theme="dark"][data-course="body"] { --accent: #7db2ff; }
+:root[data-theme="light"][data-course="body"] { --accent: #1f5fd1; --accent-soft: rgba(91, 157, 255, .16); }
+:root[data-course="money"] { --fill: #34c38f; --accent-soft: rgba(52, 195, 143, .13); --accent-ink: #04140d; }
+:root[data-theme="dark"][data-course="money"] { --accent: #4fd6a3; }
+:root[data-theme="light"][data-course="money"] { --accent: #13784f; --accent-soft: rgba(52, 195, 143, .16); }
