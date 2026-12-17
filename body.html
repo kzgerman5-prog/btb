@@ -92,7 +92,7 @@
     <ol>
       <li><svg class="ico"><use href="#i-moon"/></svg><b>Sleep 7&ndash;9 hours</b><span>Same bedtime and wake time, weekends included.</span></li>
       <li><svg class="ico"><use href="#i-dumbbell"/></svg><b>Lift 3 days a week</b><span>The <a href="#training">beginner full-body plan</a>.</span></li>
-      <li><svg class="ico"><use href="#i-egg"/></svg><b>1.6 g protein per kg</b><span>Spread over 4&ndash;5 meals. <a href="#protein">Desi options</a></span></li>
+      <li><svg class="ico"><use href="#i-egg"/></svg><b>1.6 g protein per kg</b><span>Spread over 4&ndash;5 meals. <a href="#split">See the split</a></span></li>
       <li><svg class="ico"><use href="#i-steps"/></svg><b>8,000&ndash;10,000 steps</b><span>Walk after meals. It matters more for South Asians.</span></li>
       <li><svg class="ico"><use href="#i-calc"/></svg><b>Find your calories</b><span>Use the <a href="#calories">calculator</a>, then adjust weekly.</span></li>
     </ol>
@@ -119,6 +119,7 @@
       <li class="beg"><a href="#parents">When parents cook</a></li>
       <li class="beg"><a href="#bulk">Lean bulk</a></li>
       <li class="beg"><a href="#protein">Protein &amp; desi food</a></li>
+      <li><a href="#split">Split your protein</a></li>
       <li class="adv"><a href="#bodyfat">Measure body fat</a></li>
       <li class="beg"><a href="#water">4. Hydration</a></li>
       <li class="adv"><a href="#supplements">5. Supplements</a></li>
@@ -449,6 +450,97 @@
         <li>Protein burns 20&ndash;30% of its own calories just being digested, one more reason to eat plenty.</li>
       </ul>
       <p class="muted" style="font-size:.95rem">Diet framework in this section follows the video <a href="https://www.youtube.com/watch?v=t_mGvTXTFMU" rel="noopener">&ldquo;The only diet advice you need&rdquo;</a> by Nicolas Berndt, rewritten and adapted for South Asian food, with the video&rsquo;s sponsored product omitted. Some of its claims (such as body-fat targets) are optimistic, and we've said so above.</p>
+    </section>
+
+    <section id="split">
+      <p class="eyebrow">The food part</p>
+      <h2>Split your protein across foods</h2>
+      <p>Don't try to get all your protein from one thing. Spread it over <strong>eggs, chicken, milk or curd, dal and roti, and one flexible slot</strong> (whey or paneer). It is cheaper, it is easier on your stomach, you get more vitamins and minerals, and you won't get bored of it by week two.</p>
+
+      <h3>Which part of the chicken?</h3>
+      <p>The cut changes the calories a lot while the protein barely moves. Typical figures per 100 g:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Cut</th><th>Protein</th><th>Calories</th><th>Fat</th><th>Use it when</th></tr></thead>
+          <tbody>
+            <tr><td>Breast</td><td>28 g</td><td>130</td><td>2 g</td><td>Cutting, or when you want the most protein per calorie.</td></tr>
+            <tr><td>Thigh</td><td>20 g</td><td>145</td><td>9 g</td><td>Bulking. Juicier, cheaper, harder to dry out.</td></tr>
+            <tr><td>Drumstick</td><td>19 g</td><td>161</td><td>11 g</td><td>Budget meals and curry on the bone.</td></tr>
+            <tr><td>Wing</td><td>18 g</td><td>200</td><td>13 g</td><td>Treat only. Most calories for the least protein.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="font-size:.95rem">Approximate, from a common nutrition chart. Exact numbers change with raw vs cooked weight and with skin on or off (cooked breast is often closer to 31 g). Use them to compare cuts, not as lab values.</p>
+
+      <h3>A day of protein, split</h3>
+      <p>Example for about 70 kg (target around 110&ndash;115 g at 1.6 g per kg). Each food covers a slice, so no single meal has to do everything.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Source</th><th>Amount</th><th>Protein</th></tr></thead>
+          <tbody>
+            <tr><td>Whole eggs</td><td>4 whole</td><td>24 g</td></tr>
+            <tr><td>Toned milk</td><td>500 ml (about 3 to 3.5 steel glasses, 1 glass is roughly 4.5&ndash;5.5 g)</td><td>17 g</td></tr>
+            <tr><td>Chicken breast</td><td>150 g</td><td>42 g</td></tr>
+            <tr><td>Dal, roti, rice, vegetables</td><td>normal meals</td><td>about 12 g</td></tr>
+            <tr><td>Flexible slot: whey</td><td>1 scoop</td><td>24 g</td></tr>
+            <tr><td><strong>Total</strong></td><td></td><td><strong>about 119 g</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>No supplement?</strong> Swap the whey for 50 g more chicken (+14 g) and 100 g hung curd (+9 g). Still about 118 g. Vegetables and fruit add a little more on top.</p>
+
+      <h4>Spread it over the day</h4>
+      <ul>
+        <li><strong>Breakfast:</strong> eggs (3&ndash;4) and a glass of milk.</li>
+        <li><strong>Lunch:</strong> chicken, dal and roti, with the flipped plate.</li>
+        <li><strong>Evening or after training:</strong> whey with milk, or curd and roasted chana.</li>
+        <li><strong>Dinner:</strong> chicken or paneer, vegetables, one or two rotis.</li>
+        <li><strong>Before bed (optional):</strong> a glass of milk or hung curd.</li>
+      </ul>
+
+      <h3>Work out your own split</h3>
+      <div class="calc" id="split-calc">
+        <div class="routine-head"><h4>Protein split calculator</h4><span>1.6&ndash;2.0 g per kg</span></div>
+        <div class="calc-grid">
+          <label>Body weight (kg)
+            <input id="sp-kg" type="number" min="35" max="200" value="70" inputmode="numeric">
+          </label>
+          <label class="wide">Goal
+            <select id="sp-goal">
+              <option value="1.6">Build or maintain (1.6 g per kg)</option>
+              <option value="1.8">Cutting (1.8 g per kg)</option>
+              <option value="2.0">Hard training, lean bulk (2.0 g per kg)</option>
+            </select>
+          </label>
+        </div>
+        <div class="calc-out" aria-live="polite">
+          <div class="hl"><b id="sp-total">&ndash;</b><span>Protein target (g/day)</span></div>
+          <div><b id="sp-eggs">&ndash;</b><span>Eggs (about 20%)</span></div>
+          <div><b id="sp-chicken">&ndash;</b><span>Chicken breast (about 35%)</span></div>
+          <div><b id="sp-milk">&ndash;</b><span>Milk or curd (about 15%)</span></div>
+          <div><b id="sp-staple">&ndash;</b><span>Dal, roti, rice (about 10%)</span></div>
+          <div><b id="sp-flex">&ndash;</b><span>Whey or paneer (about 20%)</span></div>
+        </div>
+      </div>
+      <script>
+      (function(){
+        var kg=document.getElementById('sp-kg'),goal=document.getElementById('sp-goal');
+        if(!kg||!goal)return;
+        function set(id,t){document.getElementById(id).textContent=t}
+        function run(){
+          var w=parseFloat(kg.value);if(!(w>0)){return}
+          var t=Math.round(w*parseFloat(goal.value));
+          set('sp-total',t+' g');
+          set('sp-eggs',Math.round(t*.2/6)+' eggs');
+          set('sp-chicken',Math.round(t*.35/28*100/10)*10+' g');
+          set('sp-milk',Math.round(t*.15/3.4*100/50)*50+' ml milk');
+          set('sp-staple',Math.round(t*.1)+' g');
+          set('sp-flex',Math.round(t*.2/24*10)/10+' scoops');
+        }
+        kg.addEventListener('input',run);goal.addEventListener('change',run);run();
+      })();
+      </script>
+      <p class="muted" style="font-size:.95rem">Egg = about 6 g each, milk = about 3.4 g per 100 ml, chicken breast = about 28 g per 100 g, whey = about 24 g per scoop. Round to what you can actually cook. If you have kidney disease or take medication, check protein amounts with a doctor.</p>
     </section>
 
     <section id="bodyfat" data-level="advanced">
