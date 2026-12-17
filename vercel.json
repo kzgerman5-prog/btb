@@ -18,6 +18,11 @@
       "source": "/blog",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/body/diet",
+      "destination": "/fitness/diet",
+      "permanent": false
     }
   ]
 }
